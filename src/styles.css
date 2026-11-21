@@ -906,6 +906,8 @@ button {
 }
 
 .lib-search {
+  display: flex;
+  align-items: stretch;
   padding: 0;
   /* Fecha a zona do cabecalho tambem na biblioteca: no sumario quem fazia
      isso era a borda de cima do botao APARENCIA, e um painel ficava com
@@ -928,6 +930,26 @@ button {
 }
 
 .lib-search input:focus-visible {
+  outline: 2px solid var(--ui-foco);
+  outline-offset: -2px;
+}
+
+/* O ✕ nativo do navegador sai: o app desenha o próprio (LibraryDrawer). */
+.lib-search input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.lib-search-limpar {
+  flex-shrink: 0;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  font-size: 1.2rem;
+  color: var(--color-accent);
+}
+
+.lib-search-limpar:focus-visible {
   outline: 2px solid var(--ui-foco);
   outline-offset: -2px;
 }

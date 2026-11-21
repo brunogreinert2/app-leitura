@@ -59,6 +59,7 @@ export function LibraryDrawer({
   useDialogoAcessivel(open && !fixo, onClose, caixaRef)
   const t = useT()
   const [query, setQuery] = useState('')
+  const campoRef = useRef<HTMLInputElement>(null)
   const fileInputRef = useRef<HTMLInputElement>(null)
   const backupInputRef = useRef<HTMLInputElement>(null)
 
@@ -117,14 +118,40 @@ export function LibraryDrawer({
             ✕
           </button>
         </div>
+        {/* O ✕ DE LIMPAR É DO APP, não do navegador. O do navegador só existe
+            no computador: o Safari do iPhone não desenha nenhum, e lá não havia
+            como apagar a pesquisa senão apagando letra por letra. Um botão só,
+            igual em todo aparelho — o do navegador é escondido no CSS para não
+            aparecerem dois. Esc no campo também limpa, como o do navegador
+            fazia (e só um segundo Esc fecha o painel). */}
         <div className="lib-search">
           <input
+            ref={campoRef}
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape' && query) {
+                e.preventDefault()
+                e.stopPropagation()
+                setQuery('')
+              }
+            }}
             placeholder={t('biblioteca.pesquisarDica')}
             aria-label={t('biblioteca.pesquisar')}
           />
+          {query && (
+            <button
+              className="lib-search-limpar"
+              onClick={() => {
+                setQuery('')
+                campoRef.current?.focus()
+              }}
+              aria-label={t('biblioteca.limparPesquisa')}
+            >
+              ✕
+            </button>
+          )}
         </div>
         <div className="lib-import">
           <button
