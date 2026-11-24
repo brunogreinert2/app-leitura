@@ -23,7 +23,7 @@ license: CC-BY-SA-4.0
 
 # Metaphysics
 
-### Livro 1
+### Livro 1 · Α
 
 [1.1.1] All men naturally desire knowledge. An indication of this is our esteem for the senses; for apart from their use we esteem them for their own sake, and most of all the sense of sight. Not only with a view to action, but even when no action is contemplated, we prefer sight, generally speaking, to all the other senses.
 
@@ -379,7 +379,7 @@ The same will apply too if anyone posits more than one, as e.g. Empedocles says 
 
 These and similar points have been explained already. We will now return to the difficulties which might be raised about these same questions, for they may throw some light upon subsequent difficulties.[^147]
 
-### Livro 2
+### Livro 2 · α
 
 [2.1.1] The study of Truth is in one sense difficult, in another easy. This is shown by the fact that whereas no one person can obtain an adequate grasp of it, we cannot all fail in the attempt; each thinker makes some statement about the natural world, and as an individual contributes little or nothing to the inquiry; but a combination of all conjectures results in something considerable.
 
@@ -435,7 +435,7 @@ Again, if the kinds of causes were infinite in number it would still be impossib
 
 [2.3.4] Hence this method is not that of natural science, because presumably all nature is concerned with matter. Hence we should first inquire what nature is; for in this way it will become clear what the objects of natural science are [and whether it belongs to one science or more than one to study the causes and principles of things].[^159]
 
-### Livro 3
+### Livro 3 · Β
 
 [3.1.1] It is necessary, with a view to the science which we are investigating, that we first describe the questions which should first be discussed. These consist of all the divergent views which are held about the first principles; and also of any other view apart from these which happens to have been overlooked.
 
@@ -703,7 +703,7 @@ The foregoing remarks may suffice to show that the principles cannot be the same
 
 [3.6.9] These then are the consequences if the principles are universal. If on the other hand they are not universal but like particulars, they will not be knowable; for the knowledge of everything is universal. Hence there will have to be other universally predicated principles prior to the first principles, if there is to be any knowledge of them.[^229]
 
-### Livro 4
+### Livro 4 · Γ
 
 [4.1.1] There is a science which studies Being qua Being, and the properties inherent in it in virtue of its own nature. This science is not the same as any of the so-called particular sciences, for none of the others contemplates Being generally qua Being; they divide off some portion of it and study the attribute of this portion, as do for example the mathematical sciences.
 
@@ -1029,7 +1029,7 @@ Again, when a man is asked whether a thing is white and says “no,” he has de
 
 [4.8.8] Again, it must be that which is that changes, for change is from something into something. And further, neither is it true that all things are at rest or in motion sometimes, but nothing continuously; for there is something [^277] which always moves that which is moved, and the “prime mover” is itself unmoved.[^278]
 
-### Livro 5
+### Livro 5 · Δ
 
 [5.1.1] “Beginning”[^279] means: (a) That part of a thing from which one may first move; eg., a line or a journey has one beginning here, and another at the opposite extremity. (b) The point from which each thing may best come into being; e.g., a course of study should sometimes be begun not from what is primary or from the starting-point of the subject, but from the point from which it is easiest to learn. (c) That thing as a result of whose presence something first comes into being; e.g., as the keel is the beginning of a ship, and the foundation that of a house, and as in the case of animals some thinkers suppose the heart[^280] to be the “beginning,” others the brain,[^281] and others something similar, whatever it may be. (d) That from which, although not present in it, a thing first comes into being, and that from which motion and change naturally first begin, as the child comes from the father and mother, and fighting from abuse. (e) That in accordance with whose deliberate choice that which is moved is moved, and that which is changed is changed; such as magistracies, authorities, monarchies and despotisms.
 
@@ -1417,7 +1417,7 @@ These are the senses of “potent” which do not correspond to “potency.” T
 
 “Accident” has also another sense,[^326] namely, whatever belongs to each thing in virtue of itself, but is not in its essence; e.g. as having the sum of its angles equal to two right angles belongs to the triangle. Accidents of this kind may be eternal, but none of the former kind can be. There is an account of this elsewhere.[^327]
 
-### Livro 6
+### Livro 6 · Ε
 
 [6.1.1] It is the principles and causes of the things which are that we are seeking; and clearly of the things which are qua being. There is a cause of health and physical fitness; and mathematics has principles and elements and causes; and in general every intellectual science or science which involves intellect deals with causes and principles, more or less exactly or simply considered.
 
@@ -1487,7 +1487,7 @@ We must take this as our starting-point: Is everything either “always” or �
 
 [6.4.4] For the cause of the one is indeterminate and of the other an affection of thought; and both are connected with the remaining genus of “being,” and do not indicate any objective reality. Let us therefore dismiss them, and consider the causes and principles of Being itself qua Being. [We have made it clear in our distinction of the number of senses in which each term is used that “being” has several senses.][^340]
 
-### Livro 7
+### Livro 7 · Ζ
 
 [7.1.1] The term “being” has several senses, which we have classified in our discussion[^341] of the number of senses in which terms are used. It denotes first the “ what” of a thing, i.e. the individuality; and then the quality or quantity or any other such category. Now of all these senses which “being” has, the primary sense is clearly the “what,” which denotes the substance
 
@@ -1901,7 +1901,7 @@ Clearly then in the case of simple entities[^404] inquiry and explanation are im
 
 [7.17.12] And this is the substance of each thing, for it is the primary cause of its existence. And since, although some things are not substances, all substances are constituted in accordance with and by nature, substance would seem to be this “nature,” which is not an element but a principle.[^406] An element is that which is present as matter in a thing, and into which the thing is divided; e.g., A and B are the elements of the syllable.
 
-### Livro 8
+### Livro 8 · Η
 
 [8.1.1] We must now draw our conclusions from what has been said, and after summing up the result, bring our inquiry to a close. We have said[^407] that the objects of our inquiry are the causes and principles and elements of substances. Now some substances are agreed upon by all; but about others certain thinkers have stated individual theories.
 
@@ -2027,7 +2027,7 @@ What is it, then, that makes “man” one thing, and why does it make him one t
 
 [8.6.10] But, as we have said,[^443] the proximate matter and the shape are one and the same; the one existing potentially, and the other actually. Therefore to ask the cause of their unity is like asking the cause of unity in general; for each individual thing is one, and the potential and the actual are in a sense one. Thus there is no cause other than whatever initiates the development from potentiality to actuality. And such things as have no matter are all, without qualification, essential unities.
 
-### Livro 9
+### Livro 9 · Θ
 
 [9.1.1] We have now dealt with Being in the primary sense, to which all the other categories of being are related; i.e. substance. For it is from the concept of substance that all the other modes of being take their meaning; both quantity and quality and all other such terms; for they will all involve the concept of substance, as we stated it in the beginning of our discussion.[^444]
 
@@ -2245,7 +2245,7 @@ As for being in the sense of truth, and not-being in the sense of falsity, a uni
 
 [9.10.9] E.g., if we suppose that the triangle is immutable, we shall not suppose that it sometimes contains two right angles and sometimes does not, for this would imply that it changes; but we may suppose that one thing has a certain property and another has not; e.g., that no even number is a prime, or that some are primes and others are not. But about a single number we cannot be mistaken even in this way, for we can no longer suppose that one instance is of such a nature, and another not, but whether we are right or wrong, the fact is always the same.
 
-### Livro 10
+### Livro 10 · Ι
 
 [10.1.1] That “one” has several meanings has been already stated[^483] in our distinction of the various meanings of terms. But although it has a number of senses, the things which are primarily and essentially called one, and not in an accidental sense, may be summarized under four heads:
 
@@ -2475,7 +2475,7 @@ We have now stated what “to be other in species” means, and why some things 
 
 [10.10.5] Thus it is obvious that there cannot be Forms such as some thinkers maintain; for then there would be both a perishable and an imperishable “man.” [^519] Yet the Forms are said to be the same in species as the particulars, and not merely to share a common predicate with them; but things which are other in genus differ more widely than things which are other in species.
 
-### Livro 11
+### Livro 11 · Κ
 
 [11.1.1] That wisdom is a science of first principles is clear from our Introductory remarks,[^520] in which we of raised objections to the statements of other thinkers about the first principles. It might be asked, however, whether we should regard Wisdom as one science or as more than one.[^521] If as one, it may be objected that the objects of one science are always contraries; but the first principles are not contraries. And if it is not one, what sort of sciences are we to suppose them to be?
 
@@ -2807,7 +2807,7 @@ Clearly “successive” is the most ultimate term; for the successive need not 
 
 [11.12.15] and where there is no contact there is no coalescence. Therefore a point is not the same as a unit; for points admit of contact, whereas units do not, but only of succession; and between points there is something intermediate, but between units there is not.
 
-### Livro 12
+### Livro 12 · Λ
 
 [12.1.1] Our inquiry is concerned with substance; for it is the principles and causes of substances that we are investigating. Indeed if the universe is to be regarded as a whole, substance is its first part; and if it is to be regarded as a succession,[^616] even so substance is first, then quality, then quantity. Moreover, the latter hardly exist at all in the full sense, but are merely qualifications and affections of Being. Otherwise “not-white” and “not-straight” would also exist; at any rate we say that they too “are,” e.g., “it is not white.”
 
@@ -3035,7 +3035,7 @@ Further, in virtue of what the numbers, or soul and body, or in general the form
 
 The rule of many is not good; let one be the ruler.[^722]
 
-### Livro 13
+### Livro 13 · Μ
 
 [13.1.1] We have already explained what the substance of sensible things is, dealing in our treatise on physics[^723] with the material substrate, and subsequently with substance as actuality.[^724]
 
@@ -3413,7 +3413,7 @@ But if, as in the case of the phonetic elements, there is no reason why there sh
 
 [13.10.9] It is only accidentally that sight sees universal color, because the particular color which it sees is color; and the particular A which the grammarian studies is an A. For if the first principles must be universal, that which is derived from them must also be universal, as in the case of logical proofs[^840]; and if this is so there will be nothing which has a separate existence; i.e. no substance. But it is clear that although in one sense knowledge is universal, in another it is not.
 
-### Livro 14
+### Livro 14 · Ν
 
 [14.1.1] With regard to this kind of substance,[^841] then, let the foregoing account suffice. All thinkers make the first principles contraries; as in the realm of natural objects, so too in respect of the unchangeable substances.
 
