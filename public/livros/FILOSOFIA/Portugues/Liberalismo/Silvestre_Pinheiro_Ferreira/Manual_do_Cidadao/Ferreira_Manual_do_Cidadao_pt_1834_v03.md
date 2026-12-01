@@ -25,7 +25,7 @@ project: pedra_angular
 related:
 - ferreira-manual-do-cidadao-pt-1834-v01
 - ferreira-manual-do-cidadao-pt-1834-v02
-scope: 'Prologo, «Projecto de codigo geral de leis fundamentaes e constitutivas para uma monarchia representativa» (títulos I a IX, artigos 1 a 497) e as 22 Notas addicionaes. Ficam para uma segunda leva os mapas demonstrativos em tabela (eleições, organisação das estações do serviço publico, promoções, divisão dos estados portuguezes) e o índice alfabético (págs. 189–240 do PDF), que o OCR não leu bem; o sumário do impresso também ficou de fora.'
+scope: 'Prologo, «Projecto de codigo geral de leis fundamentaes e constitutivas para uma monarchia representativa» (títulos I a IX, artigos 1 a 497), as 22 Notas addicionaes, os mapas demonstrativos do fim do volume (método de eleições por lista, votação sobre projectos e pareceres, organização das estações do serviço público, ordem das promoções, divisão dos estados portuguezes e do cantão de Lisboa) e o «Indice alphabetico do Projecto de Codigo» (págs. 189–240 do PDF). O sumário do impresso ficou de fora.'
 urn_work: urn:cts:pedraAngular:pa0025.pa003
 urn: urn:cts:pedraAngular:pa0025.pa003.pa-por1
 source: 'Ferreira, Silvestre Pinheiro. Manual do Cidadão em um Governo Representativo, ou Principios de Direito Constitucional, Administrativo e das Gentes. Tomo III: Projecto de Codigo Geral. Paris: Rey e Gravier; J. P. Aillaud, 1834. Biblioteca Digital do Senado Federal, https://www2.senado.leg.br/bdsf/handle/id/555729'
@@ -33,7 +33,7 @@ license: public-domain
 pa_exclusive: true
 physical_source: 'Exemplar da Biblioteca do Senado Federal, obra rara, com a assinatura de posse «Dr. Bandeira de Mello» na folha de rosto. Digitalização da Biblioteca Digital do Senado Federal: 000016525_Manual_cidadao_T3.pdf, 240 páginas.'
 ocr_engine: olmOCR-2-7B-1025-GGUF
-processing: 'OCR (olmOCR-2-7B-1025-GGUF) e limpeza no Corretor do Ateliê (perfil 000016525_Manual_cidadao_T3_agrupado.corretor.yaml): Διαφορεύς. Restauro da ortografia de 1834 e estrutura: Claude Opus 5.5, 2026-10-13 — o OCR tinha modernizado grafias e acentos; cada palavra foi cotejada com a camada de texto do PDF e conferida por amostra no scan (128 palavras sorteadas do texto final, 128 conformes). O acento é o do impresso, que não usa agudo: grave para vogal aberta (serà, sò, pòde), circunflexo para fechada (emprêgo, podêres). Onde o próprio livro oscila (ja/jà, pode/pòde), a presença do acento segue o OCR. Os itálicos do impresso não foram transcritos. As notas de rodapé passaram a [^n]; o artigo do código, que no livro é só o número, está escrito «Art. N.», e o parágrafo «§ N.» como no livro; <!-- pa:pagina N --> marca a página N do PDF (fólio impresso = N − 16 no corpo do código (a pág. 017 do PDF é a página 1); o Prologo tem numeração romana).'
+processing: 'OCR (olmOCR-2-7B-1025-GGUF) e limpeza no Corretor do Ateliê (perfil 000016525_Manual_cidadao_T3_agrupado.corretor.yaml): Διαφορεύς. Restauro da ortografia de 1834 e estrutura: Claude Opus 5.5, 2026-10-13 — o OCR tinha modernizado grafias e acentos; cada palavra foi cotejada com a camada de texto do PDF e conferida por amostra no scan (128 palavras sorteadas do texto final, 128 conformes). O acento é o do impresso, que não usa agudo: grave para vogal aberta (serà, sò, pòde), circunflexo para fechada (emprêgo, podêres). Onde o próprio livro oscila (ja/jà, pode/pòde), a presença do acento segue o OCR. Os itálicos do impresso não foram transcritos. As notas de rodapé passaram a [^n]; o artigo do código, que no livro é só o número, está escrito «Art. N.», e o parágrafo «§ N.» como no livro; <!-- pa:pagina N --> marca a página N do PDF (fólio impresso = N − 16 no corpo do código (a pág. 017 do PDF é a página 1); o Prologo tem numeração romana). Mapas e índice (segunda leva, Claude Opus 5.5, 2026-12-01): transcritos à vista do scan, com o Tesseract por coluna só como apoio. Os mapas de votação viraram tabelas (a casa de pontos do impresso ficou vazia); os de estações do serviço público, que no livro são chaves, viraram listas; os de promoções e de divisão do território, tabelas com uma linha por emprego ou cantão. Nas tabelas a marca de página fica antes de cada tabela, e o cabeçalho se repete como no livro. No índice, a cabeça de verbete, em versalete no livro, está em maiúsculas; o resto segue o impresso, inclusive os números errados. Leitura duvidosa: «Rio de Gaeba» (mapa da divisão, Africa).'
 ---
 
 <!-- pa:pagina 001 -->
@@ -2163,6 +2163,2027 @@ Assim lei nenhuma pòde subtrahir em nenhum tempo o reo entregue ao poder judici
 Trazido a juizo, ver-se-ha se sahe condemnado ou absolvido; se condemnado, ao jury compete certificar, pelo que o reo fizer constar do seo comportamento anterior e posterior à culpa, se offerece sufficiente garantia de verdadeira emenda, no caso da infracção não ter excedido os limites de simples contravenção. A decisão do jury deve ser mais circunspecta se reconhecer no facto caracteres de delicto. Mas sentenciado por crime, a ninguem pòde ser licito dar por emendado o reo que o juiz declara comprehendido na categoria daquelles de quem se não pòde afiançar nem mesmo a probabilidade da emenda.
 
 Conforme a estes principios he que, excluindo o crime de toda e qualquer sorte de prescripção, limitamos esta, quanto às contravenções e delictos, sò à inteira applicação da pena, presuppondo porem que o poder judicial tenha tomado conhecimento do facto, ja para o fim de se certificar que elle não passa de contravenção ou de delicto, ja para o jury apreciar se o tempo decorrido deixa presumir emenda no culpado: condicão essencial para lhe poder ser applicada a presumpção de que, tendo decorrido o tempo da estimativa da lei, por exemplo o que arbitramos no § 1 do art. 497, sem haver reincidido, merece se considere como sinceramente arrependido.
+
+<!-- pa:pagina 189 -->
+
+## MAPPA DEMONSTRATIVO do methodo de eleições por via de lista, conforme ao disposto no artigo 474 do Projecto de Codigo geral.
+
+LISTA DOS CANDIDATOS.
+
+SS. ALVARO BARBOSA. — DUARTE DE PINA. — JOSÈ DE LIMA.
+
+LISTA DOS ELEITORES.
+
+SS. 1. AFFONSO LIBANIO. — 2. ALVARO BARBOSA. — 3. ANTONIO DE MELLO. — 4. BENTO DE CASTRO. — 5. BRUNO D'AVELAR. — 6. DUARTE DE PINA. — 7. FILIPPE D'ABREU. — 8. JOSÈ DE LIMA.
+
+LISTA Nº 1 do eleitor AFFONSO LIBANIO, por elle votada na forma da lei.
+
+| CANDIDATOS. | SUPERIORES. | MEDIANOS. | INFERIORES. | INHIBIDOS. | DUVIDOSOS. | INADMISSIVEIS. |
+|---|---|---|---|---|---|---|
+| SS. | | | | | | |
+| ALVARO BARBOSA. |  | 1 |  |  |  |  |
+| DUARTE DE PINA. | 1 |  |  |  |  |  |
+| JOSÈ DE LIMA. |  |  |  |  | 1 |  |
+
+<!-- pa:pagina 190 -->
+
+LISTA Nº 2 do eleitor ALVARO BARBOSA, por elle votada na forma da lei.
+
+| CANDIDATOS. | SUPERIORES. | MEDIANOS. | INFERIORES. | INHIBIDOS. | DUVIDOSOS. | INADMISSIVEIS. |
+|---|---|---|---|---|---|---|
+| SS. | | | | | | |
+| ALVARO BARBOSA. |  |  |  |  |  |  |
+| DUARTE DE PINA. | 2 |  |  |  |  |  |
+| JOSÈ DE LIMA. |  |  | 2 |  |  |  |
+
+LISTA Nº 3 do eleitor ANTONIO DE MELLO, por elle votada na forma da lei.
+
+| CANDIDATOS. | SUPERIORES. | MEDIANOS. | INFERIORES. | INHIBIDOS. | DUVIDOSOS. | INADMISSIVEIS. |
+|---|---|---|---|---|---|---|
+| SS. | | | | | | |
+| ALVARO BARBOSA. | 3 |  |  |  |  |  |
+| DUARTE DE PINA. |  | 3 |  |  |  |  |
+| JOSÈ DE LIMA. |  |  |  |  |  | 3 |
+
+LISTA Nº 4 do eleitor BENTO DE CASTRO, por elle votada na forma da lei.
+
+| CANDIDATOS. | SUPERIORES. | MEDIANOS. | INFERIORES. | INHIBIDOS. | DUVIDOSOS. | INADMISSIVEIS. |
+|---|---|---|---|---|---|---|
+| SS. | | | | | | |
+| ALVARO BARBOSA. |  |  |  | 4 |  |  |
+| DUARTE DE PINA. |  |  | 4 |  |  |  |
+| JOSÈ DE LIMA. |  | 4 |  |  |  |  |
+
+<!-- pa:pagina 191 -->
+
+LISTA Nº 5 do eleitor BRUNO D'AVELAR, por elle votada na forma da lei.
+
+| CANDIDATOS. | SUPERIORES. | MEDIANOS. | INFERIORES. | INHIBIDOS. | DUVIDOSOS. | INADMISSIVEIS. |
+|---|---|---|---|---|---|---|
+| SS. | | | | | | |
+| ALVARO BARBOSA. |  |  | 5 |  |  |  |
+| DUARTE DE PINA. |  |  |  | 5 |  |  |
+| JOSÈ DE LIMA. | 5 |  |  |  |  |  |
+
+LISTA Nº 6 do eleitor DUARTE DE PINA, por elle votada na forma da lei.
+
+| CANDIDATOS. | SUPERIORES. | MEDIANOS. | INFERIORES. | INHIBIDOS. | DUVIDOSOS. | INADMISSIVEIS. |
+|---|---|---|---|---|---|---|
+| SS. | | | | | | |
+| ALVARO BARBOSA. | 6 |  |  |  |  |  |
+| DUARTE DE PINA. |  |  |  |  |  |  |
+| JOSÈ DE LIMA. |  |  |  |  |  | 6 |
+
+LISTA Nº 7 do eleitor FILIPPE D'ABREU, por elle votada na forma da lei.
+
+| CANDIDATOS. | SUPERIORES. | MEDIANOS. | INFERIORES. | INHIBIDOS. | DUVIDOSOS. | INADMISSIVEIS. |
+|---|---|---|---|---|---|---|
+| SS. | | | | | | |
+| ALVARO BARBOSA. |  | 7 |  |  |  |  |
+| DUARTE DE PINA. | 7 |  |  |  |  |  |
+| JOSÈ DE LIMA. |  |  |  |  | 7 |  |
+
+LISTA Nº 8 do eleitor JOSÈ DE LIMA, por elle votada na forma da lei.
+
+| CANDIDATOS. | SUPERIORES. | MEDIANOS. | INFERIORES. | INHIBIDOS. | DUVIDOSOS. | INADMISSIVEIS. |
+|---|---|---|---|---|---|---|
+| SS. | | | | | | |
+| ALVARO BARBOSA. |  | 8 |  |  |  |  |
+| DUARTE DE PINA. |  |  | 8 |  |  |  |
+| JOSÈ DE LIMA. |  |  |  |  |  |  |
+
+<!-- pa:pagina 192 -->
+
+LISTA DO ESCRUTINIO. Artigo 474, § 5.
+
+| CANDIDATOS. | SUPERIORES. | MEDIANOS. | INFERIORES. | INHIBIDOS. | DUVIDOSOS. | INADMISSIVEIS. |
+|---|---|---|---|---|---|---|
+| SS. | | | | | | |
+| ALVARO BARBOSA. | 3, 6 | 1, 7, 8 | 5 | 4 |  |  |
+| DUARTE DE PINA. | 1, 2, 7 | 3 | 4, 8 | 5 |  |  |
+| JOSÈ DE LIMA. | 5 | 4 | 2 |  | 1, 7 | 3, 6 |
+
+SOMMAS da lista do escrutinio.
+
+| CANDIDATOS. | SUPERIORES. | MEDIANOS. | INFERIORES. | INHIBIDOS. | DUVIDOSOS. | INADMISSIVEIS. |
+|---|---|---|---|---|---|---|
+| SS. | | | | | | |
+| ALVARO BARBOSA. | 2 | 3 | 1 | 1 |  |  |
+| DUARTE DE PINA. | 3 | 1 | 2 | 1 |  |  |
+| JOSÈ DE LIMA. | 1 | 1 | 1 |  | 2 | 2 |
+
+LISTA de reducção. Artigo 474, § 8.
+
+| CANDIDATOS. | SUPERIORES. | MEDIANOS. | INFERIORES. | INHIBIDOS. | DUVIDOSOS. | INADMISSIVEIS. |
+|---|---|---|---|---|---|---|
+| SS. | | | | | | |
+| ALVARO BARBOSA. | 8 | 6 | 1 | 1 |  |  |
+| DUARTE DE PINA. | 12 | 2 | 2 | 1 |  |  |
+| JOSÈ DE LIMA. | 4 | 2 | 1 |  | 4 | 8 |
+
+<!-- pa:pagina 193 -->
+
+LISTA de liquidação.
+
+| CANDIDATOS. | VOTOS FAVORAVEIS. | VOTOS DESFAVORAVEIS. | VALORES TOTAES. |
+|---|---|---|---|
+| SS. | | | |
+| ALVARO BARBOSA. | 15 | 1 | 14 (votos de maioria a favor) |
+| DUARTE DE PINA. | 16 | 1 | 15 (votos de maioria a favor) |
+| JOSÈ DE LIMA. | 7 | 12 | 5 (votos de maioria contra) |
+
+LISTA DEFINITIVA.
+
+DUARTE DE PINA. . . . . Effectivo.
+
+ALVARO BARBOSA. . . . . Substituto (\*).
+
+(\*) Havendo depois destes mais candidatos lançados n'esta lista definitiva, conforme a maioria de votos que cada um delles tiver obtido, serão do mesmo modo considerados como substitutos dos precedentes, por seo turno, segundo o logar que occuparem n'esta lista.
+
+<!-- pa:pagina 194 -->
+
+## MAPPA DEMONSTRATIVO do methodo de votação sobre os projectos de leis ou os pareceres de juizes, conforme ao disposto nos artigos 210 e 327.
+
+PARECERES.
+
+A. Absolvido.
+
+B. Condemnado a seis mezes de reclusão.
+
+C. Um anno de desterro para fora da provincia.
+
+LISTA Nº 1 do vogal IGNACIO LOPEZ.
+
+| PARECERES. | SUPERIORES. | MEDIANOS. | INFERIORES. | INADMISSIVEIS. |
+|---|---|---|---|---|
+| A. | 1 |  |  |  |
+| B. |  |  |  | 1 |
+| C. |  |  | 1 |  |
+
+LISTA Nº 2 do vogal MARCOS LEÇA.
+
+| PARECERES. | SUPERIORES. | MEDIANOS. | INFERIORES. | INADMISSIVEIS. |
+|---|---|---|---|---|
+| A. |  | 2 |  |  |
+| B. | 2 |  |  |  |
+| C. |  |  |  | 2 |
+
+<!-- pa:pagina 195 -->
+
+LISTA Nº 3 do vogal NICOLAO MENDES.
+
+| PARECERES. | SUPERIORES. | MEDIANOS. | INFERIORES. | INADMISSIVEIS. |
+|---|---|---|---|---|
+| A. | 3 |  |  |  |
+| B. |  |  |  | 3 |
+| C. |  | 3 |  |  |
+
+LISTA Nº 4 do vogal PEDRO D'ALMEIDA.
+
+| PARECERES. | SUPERIORES. | MEDIANOS. | INFERIORES. | INADMISSIVEIS. |
+|---|---|---|---|---|
+| A. |  | 4 |  |  |
+| B. |  |  | 4 |  |
+| C. | 4 |  |  |  |
+
+LISTA Nº 5 do vogal PRUDENCIO GONÇALVEZ.
+
+| PARECERES. | SUPERIORES. | MEDIANOS. | INFERIORES. | INADMISSIVEIS. |
+|---|---|---|---|---|
+| A. | 5 |  |  |  |
+| B. |  | 5 |  |  |
+| C. |  |  |  | 5 |
+
+LISTA Nº 6 do vogal SEVERIANO MELENDES.
+
+| PARECERES. | SUPERIORES. | MEDIANOS. | INFERIORES. | INADMISSIVEIS. |
+|---|---|---|---|---|
+| A. |  | 6 |  |  |
+| B. | 6 |  |  |  |
+| C. |  |  |  | 6 |
+
+<!-- pa:pagina 196 -->
+
+LISTA do escrutinio.
+
+| PARECERES. | SUPERIORES. | MEDIANOS. | INFERIORES. | INADMISSIVEIS. |
+|---|---|---|---|---|
+| A. | 1, 3, 5 | 2, 4, 6 |  |  |
+| B. | 2, 6 | 5 | 4 | 1, 3 |
+| C. | 4 | 3 | 1 | 2, 5, 6 |
+
+SOMMAS da lista precedente.
+
+| PARECERES. | SUPERIORES. | MEDIANOS. | INFERIORES. | INADMISSIVEIS. |
+|---|---|---|---|---|
+| A. | 3 | 3 |  |  |
+| B. | 2 | 1 | 1 | 2 |
+| C. | 1 | 1 | 1 | 3 |
+
+LISTA de reducção.
+
+| PARECERES. | SUPERIORES. | MEDIANOS. | INFERIORES. | INADMISSIVEIS. |
+|---|---|---|---|---|
+| A. | 12 | 6 |  |  |
+| B. | 8 | 2 | 1 | 2 |
+| C. | 4 | 2 | 1 | 3 |
+
+<!-- pa:pagina 197 -->
+
+LISTA de liquidação.
+
+| PARECERES. | VOTOS A FAVOR. | VOTOS CONTRA. | VALORES TOTAES. |
+|---|---|---|---|
+| A. | 18 |  | 18 |
+| B. | 11 | 2 | 9 |
+| C. | 7 | 3 | 4 |
+
+LISTA DEFINITIVA.
+
+A.
+
+B.
+
+C.
+
+<!-- pa:pagina 198 -->
+
+## MAPPA DEMONSTRATIVO DA ORGANISAÇÃO GERAL DAS ESTAÇÕES DO SERVIÇO PUBLICO.
+
+### NA CAPITAL DO ESTADO.
+
+- O congresso nacional: Artigo 162.
+  - A camara dos senadores. 35 senadores.
+  - A camara dos tribunos. 84 tribunos.
+- O concelho supremo d'inspecção e censura constitucional: Art. 224.
+  - A regedoria mor. . . . 12 fiscaes: presidente o regedor mor.
+  - A chancellaria mor. . . 12 guardamores: presidente o chanceller mor.
+  - A contadoria mor. . . . 12 contadores: presidente o contador mor.
+  - A inspecção geral do exercito e obras publicas. 12 inspectores: chefe o marechal general.
+  - A inspecção geral do commercio e navegação. 12 inspectores: chefe o almirante general.
+- Tribunal supremo de justiça: Art. 274.
+  - Juizes: os jurys.
+  - Officiaes do juizo: o presidente do tribunal e as mesas que precisas forem, compostas d'um presidente, um secretario e um assessor.
+- Concelho dos ministros: Art. 373.
+  - Presidente o monarcha.
+  - Membros os ministros e subministros d'estado das repartições..... 1º da justiça..... 2º da fazenda..... 3º da estadistica..... 4º do exercito e obras publicas..... 5º do commercio e navegação..... 6º da correspondencia geral e negocios estrangeiros.
+- Concelho d'estado: Art. 376.
+  - Presidente o monarcha.
+  - Membros os ministros e subministros d'estado e os directores, superintendentes e intendentes das juntas supremas.
+- Juntas supremas administrativas: <!-- pa:pagina 199 --> Art. 386. Nota XX, pag. 163.
+  - 1º Da justiça: 3 superintendentes e 5 intendentes..... 2º da fazenda: 4 superintendentes e 7 intendentes..... 3º do commercio: 5 superintendentes e 11 intendentes..... 4º da industria: 5 superintendentes e 11 intendentes..... 5º da agricultura: 3 superintendentes e 9 intendentes..... 6º das minas: 3 superintendentes e 6 intendentes..... 7º da marinha: 4 superintendentes e 10 intendentes..... 8º do exercito: 3 superintendentes e 6 intendentes.... 9º das obras publicas: 3 superintendentes e 7 intendentes.... 10º da instrucção publica: 4 superintendentes e 5 intendentes..... 11º da saúde publica: 4 superintendentes e 10 intendentes..... 12º da estadistica: 5 superintendentes e 9 intendentes.
+
+Cada uma destas juntas presidida por um director.
+
+O procurador geral da justiça, o thesoireiro mor, o vice-almirante chefe da armada, e o general commandante em chefe do exercito, sam os directores das juntas da justiça, da fazenda, do exercito e da marinha.
+
+Às ordens immediatas dos intendentes haverà o numero de vice-intendentes que parecerem necessarios e for determinado por lei.
+
+### NAS CAPITAES DAS PROVINCIAS.
+
+- A assemblea geral: Art. 231.
+  - Composta dos senadores e tribunos que representam a provincia no congresso nacional.
+- O concelho d'inspecção e censura constitucional.
+  - Composto, como o respectivo concelho supremo, com o numero de subalternos que parecerem precisos e forem determinados por lei.
+- O tribunal superior de justiça.
+  - Composto como o tribunal supremo.
+- O concelho do governo.
+  - Composto de seis directores, e seos substitutos, correspondentes aos ministros e subministros d'estado; presidente o governador da provincia.
+- Concelho da provincia.
+  - Composto dos directores, superintendentes e intendentes das juntas administrativas da provincia, e presidido pelo governador.
+- Juntas administrativas. <!-- pa:pagina 200 -->
+  - As que precisas forem, compostas do director presidente, e de tantos intendentes e superintendentes, quantos forem os superintendentes e intendentes da respectiva junta suprema, cujos regulamentos lhes serão applicados.
+- Força armada. . . .
+  - Uma divisão, de todas as armas do exercito nacional, commandada pelo tenente-general director da junta militar.
+- Departamento maritimo.
+  - Se na provincia houver departamento maritimo serà commandado pelo director da junta respectiva.
+
+### NAS CABEÇAS DE COMMARCA.
+
+- A assemblea geral: Art. 234.
+  - Composta dos senadores e tribunos que tiverem sido eleitos pela mesma commarca e dos directores dos respectivos districtos.
+- A mesa da inspecção e censura constitucional.
+  - Composta d'um fiscal, um guardamor, um contador, um tenente-general inspector do exercito e obras publicas, e um inspector do commercio e navegação.
+- O tribunal da corregedoria.
+  - Organisado como os tribunaes superiores de provincia e presidido pelo corregedor da commarca.
+- O concelho do governo.
+  - Composto de seis superintendentes e presidido pelo governador. Regular-se-ha como os concelhos do governo das provincias.
+- Força armada. . . .
+  - Uma legião commandada pelo marechal de campo que for o superintendente da repartição do exercito e obras publicas.
+
+### NAS CABEÇAS DE CANTÃO.
+
+- A assemblea geral: Art. 236.
+  - Composta dos senadores e tribunos eleitos pelo cantão para deputados do congresso, e dos directores dos respectivos districtos.
+- A provedoria. <!-- pa:pagina 201 --> . . . .
+  - Composta como as corregedorias; presidente do tribunal o provedor do cantão.
+- O concelho do governo.
+  - Composto de seis intendentes cujas attribuições sam analogas às dos superintendentes das commarcas.
+- Força armada. . . .
+  - Uma ou mais brigadas d'infantaria compostas dos habitantes do cantão commandadas pelo brigadeiro, que for intendente da força armada e obras publicas. Os outros corpos pertencentes à legião da commarca ou à divisão da provincia e que não fizerem parte das brigadas do cantão, estarão às ordens dos commandantes da divisão ou legião a que pertencerem.
+
+### NAS CABEÇAS DE DISTRICTO.
+
+- Assemblea geral: Art. 238.
+  - Composta dos superintendentes da municipalidade, e dos intendentes dos bairros, presidida pelo director do districto.
+- Tribunal da ouvidoria.
+  - Organisado como os de corregedoria e presidido pelo ouvidor do districto.
+- A mesa do districto.
+  - Composta do director, d'um vereador incumbido da inspecção civil, d'um coronel commandante da força armada, e d'um coronel engenheiro inspector das obras publicas, d'um thesoireiro e d'um secretario.
+- Força armada. . . .
+  - Um ou mais batalhões d'infantaria, segundo for o numero dos cidadãos habitantes do districto capazes do serviço militar.
+
+### NAS CABEÇAS DE MUNICIPALIDADE.
+
+- A mesa municipal. .
+  - Composta dos intendentes dos bairros, e presidida pelo superintendente da municipalidade.
+- O tribunal da auditoria.
+  - Organisado como os das ouvidorias e presidido pelo auditor da municipalidade.
+- O governo municipal. <!-- pa:pagina 202 -->
+  - Composto do superintendente, d'um syndico, d'um capitão commandante da força armada, d'um capitão d'engenheiros, d'um thesoireiro e d'um secretario.
+  - Uma ou mais companhias d'infantaria, segundo a força da população.
+
+### NOS BAIRROS.
+
+- A mesa de bairro. .
+  - Composta do intendente, fazendo as vezes de syndico e de juiz de paz, do tenente commandante da força armada, do tenente d'engenheiros, do medico inspector da saúde publica, d'um thesoireiro e d'um secretario.
+
+Junto a cada uma das referidas estações, tanto dos cantões como dos districtos, municipalidades e bairros, assistirão, como delegados do concelho d'inspecção, um contador, um guardamor e um fiscal.
+<!-- pa:pagina 203 -->
+
+## MAPPA DEMONSTRATIVO DA ORDEM DAS PROMOÇÕES NOS DIVERSOS EMPREGOS DO SERVIÇO PUBLICO.
+
+### CONCELHO D'INSPECÇÃO E CENSURA CONSTITUCIONAL.
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| I. | Regedor, chanceller e contador mores. | Os membros dos concelhos d'inspecção das provincias; Todos os cidadãos activos comprehendidos nas duas primeiras ordens de jerarchia civil. |
+| | Marechal general. . . | Todos os generaes. |
+| | Almirante general. . | Todos os vice-almirantes. |
+| II. | Regedores, chancelleres e contadores das provincias. Fiscaes, guardamores e contadores, membros das mesas especiaes do concelho supremo. | Os delegados dos concelhos d'inspecção nas commarcas; Os membros das mesas especiaes dos concelhos das provincias; Todos os cidadãos activos comprehendidos na segunda e terceira ordem de graduação, residentes na provincia. |
+| | Inspectores geraes, membros da mesa d'inspecção do exercito no concelho supremo. | Os membros das correspondentes mesas dos concelhos d'inspecção das provincias; Todos os tenentes generaes. |
+| | Inspectores geraes, membros da mesa d'inspecção da marinha no concelho supremo. | Os membros das correspondentes mesas dos concelhos d'inspecção das provincias; Todos os chefes d'esquadra. |
+
+<!-- pa:pagina 204 -->
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| III. | Fiscaes, guardamores e contadores, membros das mesas especiaes dos concelhos d'inspecção das provincias pelos mesmos concelhos delegados nas commarcas. | Os correspondentes empregados nas commarcas e cantões; Todos os cidadãos activos da terceira ou da quarta graduação residentes na provincia. |
+| | Inspectores do exercito, membros das respectivas mesas dos concelhos d'inspecção das provincias ou pelos mesmos concelhos delegados nos cantões. | Os correspondentes empregados nas commarcas e cantões; Todos os marechaes de campo. |
+| | Inspectores da armada, membros das respectivas mesas dos concelhos d'inspecção das provincias ou por ellas delegados nos departamentos maritimos. | Todos os chefes de divisão. |
+| IV. | Fiscaes, guardamores e contadores dos cantões. | Os correspondentes empregados nos cantões e districtos; Todos os cidadãos activos da quarta ou quinta graduação e residentes na commarca. |
+
+<!-- pa:pagina 205 -->
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| V. | Fiscaes, guardamores e contadores dos districtos. | Os correspondentes empregados nos districtos e municipalidades; Todos os cidadãos activos da quinta ou sexta graduação, residentes na commarca. |
+| VI. | Contadores delegados do concelho d'inspecção da provincia nas respectivas municipalidades. | Os correspondentes empregados nas diversas municipalidades e bairros do mesmo districto; Todos os cidadãos activos da sexta ou septima graduação residentes no respectivo districto. |
+| VII. | Contadores delegados do concelho d'inspecção da provincia nos bairros. | Todos os cidadãos activos da septima ou da oitava graduação, residentes no mesmo districto, que tiverem obtido a qualificação de distinctos nas sciencias estadisticas das escolas geraes. |
+
+### PODER JUDICIAL.
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| I. | Presidente do tribunal supremo de justiça. | O director da junta suprema de justiça; Os presidentes dos tribunaes superiores de justiça das provincias. |
+| II. | Presidentes dos tribunaes de justiça das provincias. | Os assessores e secretarios do tribunal supremo; Os directores das juntas de justiça das provincias; Os superintendentes da junta suprema de justiça; Os corregedores das commarcas. |
+
+<!-- pa:pagina 206 -->
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| III. | Assessores e secretarios do tribunal supremo. | Os assessores e secretarios dos tribunaes superiores das provincias; Os superintendentes das juntas de justiça das commarcas; Os intendentes da junta suprema de justiça. |
+| IV. | Corregedores das commarcas. | Os provedores dos cantões; Os assessores e secretarios dos tribunaes superiores das provincias; Os intendentes da justiça dos cantões. |
+| | Assessores e secretarios dos tribunaes superiores das provincias. | Os assessores e secretarios das corregedorias; Os advogados d'ante os tribunaes superiores das provincias. |
+| V. | Provedores dos cantões. | Os ouvidores dos districtos; Os assessores e secretarios das corregedorias; Os intendentes das juntas da justiça das provincias. |
+| VI. | Ouvidores dos districtos. | Os auditores das municipalidades; Os assessores e secretarios das provedorias; Os vice-intendentes da junta suprema de justiça. |
+| | Assessores e secretarios das corregedorias. | Os assessores e secretarios das provedorias; Os advogados d'ante as corregedorias. |
+| VII. | Assessores e secretarios das provedorias, e advogados d'ante as corregedorias. | Todos os cidadãos activos pertencentes à septima ou à oitava graduação e que tiverem obtido a qualificação de distinctos nas sciencias juridicas das escolas geraes. |
+
+<!-- pa:pagina 207 -->
+
+### PODER EXECUTIVO.
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| I. | Regente. . . . . . Art. 462. | Os cidadãos que nas eleições annuaes se acharem nas listas definitivas como aptos para empregos d'alguma das tres primeiras graduações com qualquer ramo de serviço; Todos os cidadãos activos pertencentes a alguma das tres primeiras ordens da jerarchia civil. |
+| | Ministros d'estado: Art. 464, § 1. | Os cidadãos que, feitas as eleições annuaes, se acharem por ellas habilitados para concelheiros d'estado. |
+| | Concelheiros d'estado: Art. 377. | Todos os directores, superintendentes e intendentes das juntas supremas, os chefes das divisões da secretaria d'estado, os embaxadores, os enviados e os ministros residentes: cada um na respectiva repartição. |
+| II. | Governadores das provincias. Art. 464, § 1. | Os cidadãos que, feitas as eleições annuaes, se acharem nas listas definitivas dos seguintes empregos; Os governadores das commarcas; Os directores e superintendentes das juntas supremas; Os directores das juntas administrativas das provincias; Os delegados dos concelhos d'inspecção nas commarcas; Os generaes e os vice-almirantes. |
+
+<!-- pa:pagina 208 -->
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| II. | Directores das juntas. Art. 464, § 2. | Os directores das correspondentes juntas das provincias; Os superintendentes das respectivas juntas supremas; Os chefes da divisão da secretaria d'estado. |
+| | General commandante em chefe. | Os generaes e tenentes generaes. |
+| | Almirante em chefe. | Os vice-almirantes e os chefes d'esquadra. |
+| | Embaxadores. . . . . Nota XIX, pag. 161. | Os enviados; Os secretarios d'embaxada; Os directores das juntas d'estadistica; Os chefes das divisões da secretaria d'estado. |
+| III. | Governadores das commarcas. | Os governadores dos cantões; Os delegados dos concelhos d'inspecção nos cantões; Os directores das juntas das provincias; Os superintendentes das juntas supremas. |
+| | Directores das juntas administrativas das provincias. | Os superintendentes e intendentes das respectivas juntas supremas; Os academicos de primeira ordem das respectivas repartições. |
+| | Superintendentes das juntas supremas. | Os intendentes das mesmas juntas; Os superintendentes das respectivas juntas das provincias; Os academicos de primeira ordem das respectivas repartições. |
+| | Generaes commandantes das provincias. | Os tenentes generaes. |
+| | Vice-almirantes encarregados do commando dos departamentos maritimos. | Os vice-almirantes; Os chefes d'esquadra. |
+
+<!-- pa:pagina 209 -->
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| III. | Enviados junto aos governos estrangeiros. Nota XIX, pag. 161. | Os secretarios d'embaxada; Os ministros residentes; Os eleitos para deputados da secção d'estadistica no congresso; Os directores das juntas d'estadistica das provincias; Os superintendentes da junta suprema d'estadistica; Os academicos de primeira ordem nas sciencias estadisticas. |
+| | Secretarios d'embaxada. | Os secretarios das enviaturas; Os superintendentes das juntas d'estadistica das provincias; Os intendentes da junta suprema d'estadistica; Os academicos de segunda ordem das sciencias estadisticas. |
+| IV. | Governadores dos cantões. | Os superintendentes das commarcas; Os directores dos districtos; Os delegados dos concelhos d'inspecção nos districtos; Os intendentes das juntas supremas; Os academicos de segunda ordem. |
+| | Superintendentes das commarcas e das juntas das provincias. | Os intendentes das respectivas juntas das provincias; Os academicos de segunda ordem das respectivas repartições. |
+| | Intendentes das juntas supremas. | Os intendentes das respectivas juntas das provincias; Os academicos de segunda ordem das respectivas repartições. |
+| | Tenentes generaes e commandantes das commarcas. | Os marechaes de campo. |
+| | Chefes d'esquadra. | Os chefes de divisão. |
+
+<!-- pa:pagina 210 -->
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| IV. | Ministros residentes. Nota XIX, pag. 161. | Os secretarios d'enviatura; Os encarregados de negocios; Os intendentes das juntas d'estadistica das provincias; Os professores das sciencias estadisticas nas escolas normaes. |
+| | Secretarios d'enviatura. | Os secretarios junto aos ministros residentes; Os intendentes da junta suprema d'estadistica; Os professores das sciencias estadisticas nas escolas geraes. |
+| V. | Directores dos districtos. | Os superintendentes das municipalidades; Todos os cidadãos activos da quinta ou da sexta graduação e residentes na commarca respectiva. |
+| | Intendentes dos cantões. | Os intendentes das respectivas juntas das provincias; Os vice-intendentes das respectivas juntas supremas; Os professores das respectivas sciencias nas escolas geraes. |
+| | Intendentes das juntas das provincias e thesoireiros das commarcas. | Os vice-intendentes das respectivas juntas supremas; Os thesoireiros dos cantões; Os contadores delegados dos concelhos d'inspecção nas municipalidades. |
+| | Marechaes de campo e commandantes dos districtos. | Os brigadeiros. |
+| | Chefes de divisão. . . | Os capitães de mar e guerra. |
+| | Encarregados de negocios. Nota XIX, pag. 161. | Os secretarios junto aos ministros residentes; Os consules; Os intendentes das juntas d'estadistica das provincias; Os professores das sciencias estadisticas nas escolas geraes. |
+
+<!-- pa:pagina 211 -->
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| V. | Secretarios junto aos ministros residentes. | Os intendentes das juntas d'estadistica das provincias; Os officiaes maiores da secretaria d'estado. |
+| | Officiaes maiores das secretarias das estações supremas. | Os officiaes maiores das secretarias das estações de primeira ordem nas provincias; Os officiaes maiores das secretarias das estações de segunda ordem na capital. |
+| VI. | Superintendentes das municipalidades. | Os intendentes dos bairros; Os officiaes maiores das secretarias das estações de primeira ordem das provincias; Todos os cidadãos da sexta ou da septima graduação, e residentes na respectiva commarca. |
+| | Officiaes das mesas administrativas dos districtos. | Os officiaes das mesas administrativas dos bairros; Os officiaes maiores das secretarias das estações de segunda ordem das provincias. |
+| | Vice-intendentes das juntas supremas. | Os vice-intendentes das respectivas juntas das provincias; Os officiaes maiores das secretarias das respectivas estações de segunda ordem na capital. |
+| | Thesoireiros dos cantões. | Os thesoireiros dos districtos; Os vice-intendentes das juntas das provincias; Os contadores, delegados dos concelhos d'inspecção nos bairros. |
+| | Consules. . . . . . . Nota XIX, pag. 161. | Os vice-consules; Os vice-intendentes das juntas supremas do commercio, industria e estadistica; Os arbitros especiaes do commercio e industria em geral. |
+| | Brigadeiros. . . . . | Os coroneis. |
+| | Capitães de mar e guerra. | Os capitães de fragata. |
+
+<!-- pa:pagina 212 -->
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| VI. | Officiaes maiores das secretarias das estações de primeira ordem nas provincias. | Os officiaes das secretarias das correspondentes estações de primeira ordem na capital. |
+| | Officiaes das secretarias das estações de primeira ordem na capital. | Os officiaes das secretarias das correspondentes estações da primeira ordem nas provincias. |
+| | Professores das escolas primarias de provincia. | Os professores das escolas primarias de commarca. |
+| VII. | Intendentes dos bairros. | Os officiaes das mesas municipaes; Os vice-intendentes das juntas das provincias; Todos os cidadãos da septima ou da oitava graduação, residentes na mesma commarca. |
+| | Officiaes das mesas municipaes. | Os officiaes das mesas dos bairros; Todos os cidadãos da septima ou da oitava graduação residentes na commarca. |
+| | Coroneis. . . . . . . | Os tenentes-coroneis. |
+| | Capitães de fragata. | Os capitães-tenentes. |
+| | Vice-intendentes das juntas das provincias. | Os officiaes maiores das secretarias das estações de segunda ordem das respectivas provincias; Os cidadãos que tiverem obtido a qualificação de distinctos nas escolas geraes sobre os assumptos que fazem objecto das respectivas juntas, que pertencerem à septima ou à oitava graduação. |
+| | Professores das escolas primarias de commarca. | Os professores das escolas primarias de cantão. |
+
+<!-- pa:pagina 213 -->
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| VIII. | Officiaes das mesas dos bairros. | Todos os cidadãos residentes no districto que tiverem obtido a qualificação de distinctos nas escolas geraes relativas ao emprego, e que forem da oitava ou da nona graduação. |
+| | Vice-consules. . . . . | Os addidos aos consulados; Os vice-intendentes das juntas do commercio, industria e estadistica das provincias; Os cidadãos que tiverem obtido naquellas mesmas sciencias a qualificação de distinctos nas escolas geraes, e pertencerem à oitava ou à nona graduação. |
+| | Officiaes das secretarias das estações de primeira ordem nas provincias. | Os officiaes das secretarias das estações de segunda ordem nas provincias. |
+| | Tenentes-coroneis. . | Os majores. |
+| | Capitães-tenentes. . . | Os tenentes da armada. |
+| | Professores das escolas primarias nos cantões. | Os professores das escolas primarias nos districtos. |
+| IX. | Addidos aos consulados. | Os cidadãos da nona ou da decima graduação, residentes no districto e que tiverem obtido a qualificação de distinctos nas sciencias de commercio ou d'estadistica nas escolas geraes. |
+| | Officiaes das secretarias de segunda ordem das provincias. | Os officiaes das secretarias das estações de terceira ordem. |
+
+<!-- pa:pagina 214 -->
+
+| GRADUAÇÕES. | EMPREGOS. | CANDIDATOS. |
+|---|---|---|
+| IX. | Majores. . . . . . . | Os capitães. |
+| | Capitães. . . . . . . | Os tenentes. |
+| | Tenentes de mar. . | Os officiaes immediatos da armada. |
+| | Professores das escolas primarias dos districtos. | Os professores das escolas primarias das municipalidades. |
+| X. | Tenentes. . . . . . | Os alferes. |
+| | Alferes. . . . . . . . | Os officiaes inferiores. |
+| | Professores das escolas primarias das municipalidades. | Os professores das escolas primarias dos bairros; Os cidadãos da decima ou da undecima graduação, que houverem obtido, ao menos, a qualificação de mediocres nos exames dos tres ultimos annos nas escolas normaes. |
+| XI. | Officiaes inferiores do exercito e armada. | Os cidadãos da undecima ou da duodecima graduação que por exame em concurso e por subsequentes eleições nacionaes houverem obtido esta candidatura. |
+| | Eleitores do primeiro grào. | Todos os cidadãos da duodecima graduação não inhibidos. |
+| XII. | Empregos qualificados pela lei da sua creação como inferiores à undecima graduação. | Todos os cidadãos da duodecima ordem da jerarchia civil. |
+<!-- pa:pagina 215 -->
+
+## MAPPA DA DIVISÃO DOS ESTADOS PORTUGUEZES.
+
+I. Estados da Europa e suas dependencias;
+
+II. Estados da Africa;
+
+III. Estados da Asia.
+
+### ESTADOS DA EUROPA E SUAS DEPENDENCIAS.
+
+| PROVINCIAS. | COMMARCAS. | CANTÕES. | DISTRICTOS. |
+|---|---|---|---|
+| Doiro. . . . . | Porto. . . . | Baxo-Doiro. . . | Porto, etc. |
+| | | Baxo-Vouga. . . | Aveiro, etc. |
+| | Guimarães. . | Càvado. . . . . | Guimarães, etc. |
+| | | Lima. . . . . . | Ponte de Lima, etc. |
+| | Lamego. . . . | Alto-Vouga. . . . | Vizeu, etc. |
+| | | Marão. . . . . . | Villa Real, etc. |
+| | | Sabor. . . . . . | Bragança, etc. |
+| | Coimbra. . . | Mondego. . . . . | Coimbra, etc. |
+| | | Serra da Estrella. | Trancoso, etc. |
+| Guadiana. . . | Evora. . . . | Montes Claros. . | Evora, etc. |
+| | | Entre Tejo e Guadiana. | Crato, etc. |
+| | Faro. . . . . | Ourique. . . . . | Beja, etc. |
+| | | Algarve. . . . . | Faro, etc. |
+| Tejo. . . . . | Santarem. . . | Beira Baxa. . . . | Castello-Branco, etc. |
+| | | Entre Liz e Zêzere. | Leiria, etc. |
+| | | Riba-Tejo. . . . | Santarem, etc. |
+| | Lisboa. . . . | Baxo-Tejo. . . . | Alemquer, etc. |
+| | | Sadão. . . . . . | Setubal, etc. |
+| | | Lisboa. . . . . . | Lisboa, etc. |
+| | Açoires. . . . | Angra. . . . . . | Angra, etc. |
+| | | Horta. . . . . . | Horta, etc. |
+| | | Ponta Delgada. . | Ponta Delgada, etc. |
+| | Madeira. . . | Madeira. . . . . | Funchal, etc. |
+
+<!-- pa:pagina 216 -->
+
+### ESTADOS D'AFRICA.
+
+| PROVINCIAS. | COMMARCAS. | CANTÕES. | DISTRICTOS. |
+|---|---|---|---|
+| Africa. Occidental. | Cabo-Verde. | Cabo-Verde. | Sant' Iago, S. Nicolao, Santo Antão, S. Vicente, Boa-Vista, Maio, Brava, Santa Luzia, Deserta. |
+| | | Bissao. . | Bissao, Cacheu, Casa Mansa. |
+| | | Costa da Mina. | Ajudà. |
+| | Guinè. . . . . . | | Cabinda, Molembo, Rio de Gaeba, Rio do Somno, Rio Widia, Rio Arabe, Rio Benin, Rio dos Escravos. |
+| | Angola. . . . . | | Angola, Loango, Congo, Benguela, Principe, S. Thomè. |
+| Africa. Oriental. | Moçambique. . . . | | Moçambique, Inhambane, Sofala, Rios de Sena, Quilimane, Queriba. |
+
+### ESTADOS D'ASIA.
+
+| PROVINCIAS. | COMMARCAS. | CANTÕES. |
+|---|---|---|
+| Asia. Occidental. | Goa. . . | Goa. |
+| | | Damão. |
+| | | Diu. |
+| Asia. Oriental. | Macào. . | Macào. |
+| | | Solor. |
+| | | Timor. |
+
+<!-- pa:pagina 217 -->
+
+NOTA.
+
+A par d'este Projecto de divisão territorial de Portugal, quizeramos offerecer um do Brasil; mas não nos julgamos assaz instruìdos na chorographia d'aquelle vasto paiz para aventurar nem mesmo um ensaio. Não podemos porem absternos d'observar que, afim de se dar a cada uma das divisões de primeira ordem os recursos precisos para cada qual d'ellas gozar do maximo de independencia territorial compativel com o maximo da união, cumpriria, no nosso entender, reunir as actuaes provincias em septe departamentos ou estados, seis maritimos e um central, a saber: 1º de Parà e Maranhão; 2º de Pernambuco; 3º da Bahia; 4º do Rio de Janeiro; 5º de S.-Paulo; 6º do Rio Grande do Sul; 7º de Minas.
+
+As provincias do interior bem como as littoraes confinantes com estes septe estados se repartiriam entre elles, segundo melhor conviesse.
+
+A subdivisão d'estes sete estados em provincias, commarcas, etc., bem como suas demarcações, careceriam de notaveis alterações; mas essas seriam faceis de determinar pelas assemblèas territoriaes, ao menos provisoriamente. Seja-nos emfim licito emittir a mui desinteressada opinião sobre a escolha da capital, que pelo bem da união nos parece dever-se trasladar quanto antes para o ponto central da costa, a cidade da Bahia.
+
+<!-- pa:pagina 218 -->
+
+## MAPPA DA DIVISÃO DO CANTÃO DE LISBOA.
+
+| DISTRICTOS. | MUNICIPALIDADES. | BAIRROS. |
+|---|---|---|
+| Sta. Appollonia. . | Alfama. . . . . . | S. Bartholomeu. Santa Engracia. S. Estevão. Santa Marinha. S. Vicente. — Charneca. Olivaes. Sacavem. |
+| | Ribeira. . . . . . | S. João da Praça. S. Miguel. — Tojal. Tojalinho. Vialonga. |
+| S. Vicente. . . . | Castello. . . . . | S. Andrè. Santa Cruz. Salvador. S. Thomè. — Camarate. Fanhões. Unhos. |
+| | Limoeiro. . . . . | S. Martinho. Sant'Iago. Santa Maria Maior. — S. João da Talha. Santa Iria. |
+| Pedras Negras. . | Rocio. . . . . . . | Conceição. Magdalena. Santa Justa. S. Lourenço. S. Christovão. — Bucellas. Sant'Iago dos Velhos. |
+| | Rua-Nova. . . . | S. Nicolào. S. Julião. — Loures. Lousa. |
+| Campo de Santa Anna. . . . . | Moiraria. . . . . | Socorro. Anjos. S. Jorge. — Arranhol. Çapataria. |
+| | Andaluz. . . . . | S. Sebastião. Coração de Jesus. Pena. S. Josè. — S. Estevão das Galès. S. Quintino. |
+| S. Roque. . . . . | Bairro-Alto. . . . | S. Mamede. Santa Isabel. Sacramento. Encarnação. — Appellação. Friellas. |
+| | Calhariz. . . . . | Mercès. Santa Catharina. — Campo-Grande. Lumiar. Milharado. Odivellas. Povoa. |
+| Boa-Vista. . . . | Romulares. . . . | Martyres. S. Paulo. — Carnide. Ameixoeira. |
+| | Mocambo. . . . . | Santos. Lapa. |
+| Belem. . . . . . | Belem. . . . . . | S. Pedro em Alcantara. Ajuda. — Barcarena. Bemfica. Carnaxide. |
+
+<!-- pa:pagina 219 -->
+
+## INDICE ALPHABETICO DO PROJECTO DE CODIGO.
+
+A.
+
+ABDICAÇÃO DO MONARCA: art. 420.
+
+ABERTURA DO CONGRESSO: como se faz, 161 à 169.
+
+ABONADORES: sua nomeação, nota IX, pag. 155.
+
+ABONADORES dos eleitos: sam os eleitores; 479, 480.
+
+ABSOLVIÇÃO: V. Sentença.
+
+ABUSO OU EXCESSO DO PODER JUDICIAL: que recurso tem e para onde; 354, 355, 358.
+
+ABUSOS DO PODER de quaesquer autoridades: a quem pertence reclamar contra elles; 415, § 3.
+
+ABUSOS DO PODER: como se procederà na averiguação d'elles; 418, § 4, e 442.
+
+ACADEMIAS: seo objecto, graduação e estabelecimento, 128.
+
+ACÇÃO: como pode ser novamente intentada pela mesma pessoa, 344.
+
+ACÇÃO POPULAR: como se deve intentar, 416-419.
+
+ACCIDENTES NATURAES: como autorisam a intervenção do governo, 9.
+
+ACCLAMAÇÃO DO MONARCHA: como se verifica; 420, § 2.
+
+ACTOS DO CONGRESSO: o que devem conter, 185.
+
+ACTO DE SEPARAÇÃO DE UM POVO: solemnidades com que se deve fazer; 159, 160.
+
+ACTOS DE PROCESSO: como devem ser publicos; 279, 292.
+
+ADDIDOS AS LEGAÇÕES DIPLOMATICAS: suas funcções; nota XIX, pag. 161.
+
+ADIAR O CONGRESSO: a quem compete, 168.
+
+ADMINISTRADORES: sua nomeação; nota 9, pag. 155.
+
+ADOPÇÕES (registro das): 143.
+
+ADOPTIVOS (filhos): a quem compete esta denominação; nota 10, pag. 156.
+
+ADVOGADO: suas funcções e responsabilidade, 254-256.
+
+AGENTES DIPLOMATICOS: V. Corpo diplomatico.
+
+AGENTES POLITICOS: sua responsabilidade, 76.
+
+AGENTES do poder executivo: como dependem da eleição nacional; 464, § 4.
+
+AGRACIAR (direito de): como e por quem deve ser exercido, 45.
+
+AGRICULTURA: V. Estados.
+
+<!-- pa:pagina 220 -->
+
+ALÇADAS nas causas civis e crimes: como se regulão; 247, § 3 e 260.
+
+ALIENAÇÃO DE TERRITORIO: V. Cessão.
+
+ALISTAMENTO MILITAR: como se faz, 75.
+
+ALLIADOS DO INIMIGO: devem ser considerados como inimigos; 71, § 4.
+
+ALMIRANTE general: suas attribuições.
+
+ALUMNOS DISTINCTOS: de que vantagens gozam, 127.
+
+APPELLAÇÃO: como e quando tem logar, 350-352.
+
+APPREHENSÃO d'algum objecto na casa do cidadão: como e quando se pode fazer, 19-21.
+
+ARBITROS: V. Juizes, Jury.
+
+ARCHIVOS PUBLICOS: quem os deve dirigir e inspeccionar; 429, § 2.
+
+ARMAS NACIONAES (escudo das): nota 7, pag. 152.
+
+ASSEMBLEA DE CANTÃO: sua composição e reunião; 236, 237; mappa pag. 176.
+
+ASSEMBLEA DE COMMARCA: sua composição e reunião; 234, 235, 237; mappa pag. 176, 177.
+
+ASSEMBLEA DO DISTRICTO: sua composição e reunião, 238; mappa pag. 177.
+
+ASSEMBLEA PROVINCIAL: sua composição e reunião; 231-233; mappa pag. 175.
+
+ASSEMBLEAS ELEITORAES: quando e onde se devem reunir, 450.
+
+ASSEMBLEAS TERRITORIAES: seo regulamento; 240, 241.
+
+ASSESSORES nos tribunaes de justiça: suas funcções; 249, 320, 321, 330, 331.
+
+ASSIGNATURAS: V. Legalisação, 445-447.
+
+ATTENTADOS dos agentes do poder contra os direitos do cidadão: V. Garantias individuaes, 1-71.
+
+AUDIENCIAS JUDICIAES: seo regulamento; 247, §§ 5-7.
+
+AUDITORIOS: sua composição; mappa pag. 177.
+
+AUDITORIOS: V. Publicidade dos processos, 279.
+
+AUTOR: como ha de expor sua intenção, 293.
+
+AUTORIDADE PUBLICA: quando commette violencia, 1-71.
+
+AVERIGUAÇÕES E DEVASSAS: a quem compete requerer e executar, 252.
+
+B.
+
+BAIRROS: sua demarcação; 87, nota 6, pag. 148.
+
+BENS IMMOVEIS: sua natureza, 50.
+
+BENS ONERADOS: como se podem remir os encargos, 53, 54.
+
+C.
+
+CADEAS: V. Prisões.
+
+CALUMNIA: V. Injuria.
+
+CAMARA DOS SENADORES: como he composta, 163.
+
+CAMARA DOS TRIBUNOS: como he composta; 164, 165.
+
+CANDIDATOS a membros da secção d'estadistica no tri <!-- pa:pagina 221 --> bunado: quem sam, art. 468.
+
+CANDIDATOS a membros das secções da industria e commercio no tribunado: quem sam, 469, 470.
+
+CANDIDATOS a senadores: quem sam, 468.
+
+CANDIDATOS a professores: quem sam, 130-135.
+
+CANDIDATURA para os diversos empregos publicos: como se regula em geral, 465, 466, 471.
+
+CANTÕES: sua demarcação, 87; nota 6, pag. 148.
+
+CARCERES: seos regulamentos, 405, § 3; nota 2, pag. 144.
+
+CARGOS PUBLICOS: por quem devem ser exercidos, 73-75, 476.
+
+CARTAS D'EMANCIPAÇÃO: com que condições se concedem, 136.
+
+CARTAS D'EMANCIPAÇÃO: quem as passa, e que direitos conferem aos nacionaes, 148; nota 9, pag. 155.
+
+CARTAS DE MAIORIDADE OU D'EMANCIPAÇÃO: quando negadas pelo jury, qual he o recurso que tem logar, 141; nota 9, pag. 155.
+
+CARTAS DE NATURALISAÇÃO: como sam concedidas, 150; §§ 1-3.
+
+CARTAS: V. Correspondencia.
+
+CARTORIOS: V. Archivos.
+
+CASA DO CIDADÃO: em que casos e como se pode ahi entrar sem o seo consentimento, 15-18.
+
+CASAS DE CORRECÇÃO e presidios: como devem ser organisadas, 41; § 3.
+
+CASAS DE CORRECÇÃO: a quem pertence a sua inspecção, 405, § 3.
+
+CASAS DE CORRECÇÃO: seo regulamento, nota 2, pag. 143.
+
+CASAS DE DETENÇÃO: V. Prisões.
+
+CASADO: V. Estado civil.
+
+CASTIGOS ARBITRARIOS: como sam punidos, 39-40.
+
+CAUSAS CIVEIS: seo objecto, 246, § 1.
+
+CAUSAS CRIMINAES: seo objecto, 246; § 2.
+
+CAUSAS DA COMPETENCIA DO JURY: quaes sam, 243-245.
+
+CAUSAS DE PRIMEIRA ALÇADA inferior: quantos e quaes juizes as podem julgar, 263.
+
+CAUSAS DE SEGUNDA ALÇADA: quantos e quaes juizes as podem decidir, 264.
+
+CAUSAS DE TERCEIRA ALÇADA: quantos e quaes juizes as podem julgar, 265.
+
+CAUSAS DE QUARTA ALÇADA: quantos e quaes juizes as podem julgar, 266.
+
+CAUSAS DA QUINTA ALÇADA: quantos e quaes juizes as podem julgar, 267.
+
+CAVALLEIRO DE PRIMEIRA CLASSE e primeiro grào da Legião-d'Honra: quem pode ser eleito, 481, § 1.
+
+CAVALLEIRO DA SEGUNDA CLASSE da Legião-d'Honra: quem pode ser eleito, 481; § 3.
+
+CAVALLEIRO DE TERCEIRA CLASSE da Legião-d'Honra: quem pode ser eleito, 481; § 2.
+
+CAVALLEIROS: V. Ordens equestres.
+
+CENSOS (resgate dos): como se pode effectuar, 53.
+
+CENSURA: V. Liberdade de manifestação de pensamentos. V. Concelho supremo de inspecção.
+
+CESSÃO DE TERRITORIO sem consentimento dos habitantes: como deve ser considerada, 161.
+
+<!-- pa:pagina 222 -->
+
+CHANCELLARIA MÒR: sua composição e attribuições, 436-440, 442-445; mappa pag. 174.
+
+CHANCELLER MÒR: suas attribuições, 429.
+
+CHEFE DE FAMILIA: com que restricções administra a totalidade da doação, 108; § 2-3.
+
+CHEFE DO PODER EXECUTIVO: como exerce a nomeação e inspecção de seos subalternos, 76 e seg., 463-464.
+
+CIDADÃOS ACTIVOS: como devem ser matriculados, 100.
+
+CIDADÃO PARTICULAR, que não resiste à ordem illegal: em que responsabilidade incorre, 13 e 494.
+
+CIDADÃO que tiver conhecimento de algum abuso ou excesso de poder: como o deve perseguir, 116.
+
+CIDADÃO removido e quaesquer que por isso se julgarem lesados: como podem recorrer, 420, § 16-17.
+
+CITAÇÃO DE TESTEMUNHAS: como e a quem se deve requerer, 247, § 1.
+
+CITAÇÃO DO REO: em que caso serà havida por nulla, 284.
+
+CITAÇÃO (nova) pela mesma causa e pela mesma acção: como tem lugar, 334.
+
+CLASSES DOS CIDADÃOS: como devem ser distribuidas e corresponder aos tres estados de commercio, industria, e serviço publico, 88-89. V. Profissões.
+
+CLASSE DISPONIVEL do exercito: de que cidadãos se deve compôr, 71; § 5.
+
+CLASSE EFFECTIVA do exercito: a quem pertence privativamente o commando d'ella, 71; § 6.
+
+CLASSES dos examinandos: quaes sam, 122.
+
+CLASSES e grãos das ordens equestres, 109.
+
+CLASSIFICAÇÃO DOS CIDADÃOS: titulo 3, pag. 32.
+
+COLLEGIOS em que se devem matricular os menores: 116.
+
+COLLEGIOS INDUSTRIAES: V. Gremios.
+
+COMMANDANTES EM CHEFE de terra e mar: quem os nomea, 561; § 7.
+
+COMMARCA: qual he a sua demarcação, 87; nota 6, pag. 148.
+
+COMMENDADOR da Legião-d'Honra: quem pode ser eleito, 481 § 4.
+
+COMMENDADORES: V. Ordens equestres.
+
+COMMERCIO (liberdade de): 62-69.
+
+COMMERCIO (estado de): V. Classes dos cidadãos.
+
+COMMISSÃO CENTRAL no congresso: como deve ser composta e qual he o seo objecto, 211.
+
+COMPETENCIA DOS TRIBUNAES de justiça: como se ha de regular, cap. II, pag. 74.
+
+COMPETENCIA DO TRIBUNAL: quando e quem a decide, 286.
+
+COMPRA POR JUSTO PREÇO: quando se reputarà tal, 55.
+
+CONCELHEIROS D'ESTADO: sua responsabilidade, 385.
+
+CONCELHEIROS D'ESTADO extraordinarios: quem podem ser, 378.
+
+CONCELHO D'ESTADO: de quem he composto, 377; mappa pag. 174.
+
+CONCELHO D'ESTADO: quaes sam suas attribuições, 178, 376.
+
+CONCELHO D'INSPECÇÃO e censura <!-- pa:pagina 223 --> constitucional: suas attribuições, 424-426; mappa pag. 174.
+
+CONCELHO D'INSPECÇÃO: sua composição, 424-426; mappa pag. 174 176.
+
+CONCELHO DOS MINISTROS: 373; mappa pag. 174.
+
+CONCELHO DOS MINISTROS: quando se deve reunir, e seo objecto, 373.
+
+CONCELHO SUPREMO D'INSPECÇÃO: seos delegados junto do congresso, 178-179.
+
+CONCELHOS TERRITORIAES: sua composição, mappa pag. 175-178.
+
+CONCURSO AOS EXAMES de alumnos, professores e academicos: como se regula, 135.
+
+CONDECORAÇÕES: V. Legião-d'Honra.
+
+CONFERENCIAS DO MONARCA com cada ministro: como terão logar, 366, 367.
+
+CONFLICTO entre as assembleas territoriaes: como se resolve, 239.
+
+CONFLICTO entre causa civil e crime: como se decide, 261.
+
+CONFLICTOS DE JURISDICÇÃO: a quem compete decidir, 245-247; § 354.
+
+CONGRESSO NACIONAL: como pode chamar à responsabilidade qualquer agente da autoridade publica, 420, § 6; e bem assim os membros do mesmo congresso, 420; § 7.
+
+CONGRESSO NACIONAL: como he composto, 162; mappa 174.
+
+CONSCIENCIA (liberdade de): V. Liberdade de manifestação.
+
+CONTADOR MOR: suas attribuições, 30.
+
+CONTADORES: seo numero e attribuições, 436-441; mappa pag. 174.
+
+CONTADORIA MOR: sua composição e attribuições, 436-442; mappa pag. 174.
+
+CONTENCIOSO ADMINISTRATIVO: a quem compete, 243.
+
+CONTESTAÇÃO DA LIDE: como tem logar, 294, 303, 318 e seguintes.
+
+CONTRARIEDADE: V. Contestação.
+
+CONTRAVENÇÃO, DELICTO, E CRIME: como se caracterisam, 38; § 4-6.
+
+CONTRAVENÇÃO: quando se verifica, 492.
+
+CONTRIBUIÇÕES e IMPOSTOS: suas condições, 51-52.
+
+CONVENÇÕES POLITICAS: como se negoceam e ratificam, 361; § 3.
+
+CORPO DIPLOMATICO: sua composição, nota 19, pag. 161.
+
+CORREGEDORIAS: sua organisação, mappa 176.
+
+CORREIOS: V. Correspondencia.
+
+CORRESPONDENCIA DOS CIDADÃOS entre si ou com estrangeiros: como he garantida, 7-8.
+
+CORRESPONDENCIA DAS JUNTAS SUPREMAS entre si, e com o ministerio: como se farà, 395.
+
+CRIADOS DE SERVIR: em que profissão devem ser matriculados, 95-96.
+
+CRIME: quando se verifica, 49.
+
+CULPA FORMADA: em que consiste, 93.
+
+CULTO (liberdade do): V. Liberdade de manifestação de pensamentos.
+
+CURADORES: sua nomeação, nota 9, pag. 155.
+
+CUSTAS DO PROCESSO: como sam garantidas e como devem ser <!-- pa:pagina 224 --> contempladas na sentença, 317, 336, 338.
+
+CUSTODIAS: seo regulamento, 23-36; nota 1, pag. 143. V. Prisões.
+
+D.
+
+DEBATE NO CONGRESSO: quando se pode abrir, 170.
+
+DEBATE DO JURY: onde e como tem logar, 324-325.
+
+DEBATE NA COMMISSÃO CENTRAL DO CONGRESSO: como terà logar, 212.
+
+DECRETOS ADMINISTRATIVOS: a quem compete a sua expedição, 361, § 2.
+
+DECRETOS DE NOMEAÇÃO de ministros e sub-ministros d'estado, por quem sam referendados, 363.
+
+DEFESA DO ESTADO: como incumbe a todo cidadão, 71.
+
+DEGREDO (pena de): como se deve graduar, 38, 42 45, 489-91.
+
+DELEGADOS do concelho d'inspecção: como assistem aos tribunaes de justiça, 250.
+
+DELEGADOS do concelho supremo d'inspecção: como assistem às conferencias do ministerio e às juntas supremas, 369.
+
+DELEGADOS do concelho supremo d'inspecção e censura constitucional: como devem desempenhar a sua missão, 438 atè 441.
+
+DELEGADOS das mezas d'inspecção: como devem assistir em todas as repartições do estado, 437.
+
+DELIBERAÇÕES DO GOVERNO: como terão logar, 36.
+
+DELICTO: quando se verifica, 490.
+
+DEMISSÃO DOS AGENTES do poder executivo: como e quando tem logar, 81, 86, 375, 411, 421, § 2.
+
+DEMITTIR OS AGENTES do poder executivo: a quem pertence, 421, § 2.
+
+DENEGAÇÃO DE JUSTIÇA: em que consiste, 413.
+
+DENUNCIA DE ABUSO DO PODER: como compete a qualquer cidadão, 416-419.
+
+DEPORTAÇÃO: V. Degredo.
+
+DEPOSITARIOS: sua nomeação, nota 9, pag. 55.
+
+DEPUTADOS DO CONGRESSO: como sam responsaveis, 190.
+
+DEPUTADOS cuja eleição he infirmada pelo congresso: como e para onde podem appellar, 174.
+
+DEPUTADOS: V. Poder legislativo. V. Congresso nacional.
+
+DEPUTADO que esteja ou deva ser preso na abertura ou durante a sessão: a quem compete decidir sobre a sua inhibição, 175.
+
+DESEMPATE NA VOTAÇÃO DO CONGRESSO: 199-200, 221.
+
+DESEMPATE NA VOTAÇÃO DO JURY: 328-329.
+
+DESMEMBRAÇÃO SOCIAL ou incorporação em outro estado: como se pode fazer legalmente, 157-158.
+
+DESPACHO DO MONARCA: V. Conferencia.
+
+DESTERRO. V. Degredo.
+
+DESTITUIÇÃO: V. Demissão.
+
+<!-- pa:pagina 225 -->
+
+DEVASSA: V. Averiguações.
+
+DIGNITARIOS da Legião d'Honra: quem pode ser eleito, 481, § 5.
+
+DIGNITARIOS: V. Ordens equestres.
+
+DILAÇÕES E PRAZOS JUDICIAES: quem os determina, 247, § 6.
+
+DIPLOMAS puramente administrativos: quem os expede, 361, § 2.
+
+DIPLOMATICOS: V. Agentes.
+
+DIRECÇÃO dos trabalhos do concelho d'estado: a quem pertence, 381.
+
+DIRECTOR da prisão: seos deveres, 28-36.
+
+DIRECTORES de algum ramo de administração: como serão substituidos, 396.
+
+DIRECTORES das juntas de provincia: por quem sam nomeados e como, 464, § 3.
+
+DIREITO DE PETIÇÃO: como pode o cidadão usar d'elle, 196, 416-419.
+
+DIREITOS CIVIS E POLITICOS: como se perdem, 151.
+
+DIREITOS NATURAES E CIVIS: quaes sam, e quando se reputam violados, pag. 1, art 1-2.
+
+DISCUSSÃO NO CONGRESSO OU NAS SECÇÕES: quando se deve fechar, 208.
+
+DISCUSSÃO NO CONGRESSO: como se regula, 203.
+
+DISPENSA OU EXCLUSÃO da lista eleitoral, ou do emprego: quando poderà ter logar, 477.
+
+DISPÔR DA FORÇA ARMADA: a quem compete e com que condições, 361, § 5.
+
+DISPOSIÇÕES PENAES: tit. IX, pag. 139.
+
+DISSOLUÇÃO DO CONGRESSO: V. Suspensão do congresso.
+
+DISTRICTO: qual he a sua demarcação, 87; nota 6, pag. 148.
+
+DIVISÃO DO TERRITORIO: tit. II, art. 87; e nota 6, pag. 148.
+
+DIVORCIO: V. Obrigações perpetuas.
+
+DOAR (direito de): 46.
+
+DOLO DO AUTOR: como serà castigado, 340-343.
+
+DOMICILIO OU RESIDENCIA (liberdade de): como compete ao cidadão, 70.
+
+DOMICILIO CIVIL (escolha de): como e para que fim o cidadão a deve fazer, 142-143.
+
+DOTAÇÃO CORRESPONDENTE à graduação: como se estabelece, 104.
+
+DOTAÇÃO DIMINUIDA por força maior: como se suppre, 104.
+
+DOTAÇÃO LEGAL: como se regula, 92, 106.
+
+DOTAÇÃO LEGAL defalcada por facto do pensionario: como o faz descer de jerarchia, 105.
+
+DYNASTIA: V. Successão da coròa.
+
+E.
+
+EDUCAÇÃO: V. Escolas. V. Instrucção publica.
+
+ELEIÇÃO que não fôr feita publicamente, e com as formalidades legaes: como serà considerada, 475.
+
+ELEIÇÃO DO MONARCA ou do regente nos casos em que tem <!-- pa:pagina 226 --> logar: a quem compete fiscalisar, 620, § 2.
+
+ELEIÇÕES ANNUAES: sam indispensaveis para o exercicio do poder politico, 73. Excepção d'esta regra, 75.
+
+ELEIÇÕES: como se devem fazer, 472 e seg.
+
+ELEIÇÕES (illegalidade das): como o cidadão he obrigado a reclamar contra ellas, 478.
+
+ELEITOR: como he visto abonar a probidade e prestimo do eleito, 479.
+
+ELEITORES: como o governo os pode chamar à responsabilidade, 421, § 3.
+
+ELEITORES para os empregos da administração geral da provincia: quem sam, 454.
+
+ELEITORES dos membros dos jurys especiaes: quem sam, 455.
+
+ELEITORES dos membros da secção de estadistica no tribunado: quem sam, 456.
+
+ELEITORES para empregos que pertencem ao governo supremo do estado: quem sam, 454.
+
+ELEITORES dos membros das secções de commercio e industria do tribunado: quem sam, 457.
+
+ELEITORES para os empregos comprehendidos no districto: quem sam, 452.
+
+ELEITORES para os empregos tanto nas commarcas como nos cantões: quem sam, 453.
+
+ELEITORES: V. Poder eleitoral.
+
+ELEITORES dos membros do senado: quem sam, 456.
+
+ELEITORES do monarca e do regente: quem sejam, 462.
+
+EMANCIPAÇÃO: como se obtem e quaes sejam seos effeitos, 136-141, 147-149, 451; nota 9, pag. 155.
+
+EMANCIPAÇÃO (registros d'), 143.
+
+EMBARGOS: qual deve ser a sua materia, 347.
+
+EMBAXADORES: nota 19, pag. 161.
+
+EMENDAS em propostas no congresso: como se farão, 206, atè 208.
+
+EMPREGADO que não obteve um terço dos votos nas eleições annuaes: como perde o logar, 467.
+
+EMPREGADOS do poder executivo: como e por quem podem ser suspensos, 79.
+
+EMPREGOS PUBLICOS: que dotação devem ter, 99.
+
+EMPREGOS DO SERVIÇO PUBLICO: em que ordens de jerarchia se dividem, 98.
+
+EMPREGOS da nomeação do monarca: quaes sam, 464, § 1.
+
+EMPREGOS da nomeação dos ministros d'estado: quaes sam, 464, § 2.
+
+EMPREGOS do poder executivo da 11ª e 12ª graduação: quem elege os respectivos funccionarios, 460.
+
+EMPREGOS do poder executivo superiores à 11ª graduação: quem elege os respectivos funccionarios, 461.
+
+EMPREGOS PUBLICOS; seo numero, attribuições e jerarchia: sam regulados pelo congresso nacional, 72.
+
+ENCARGOS: como e quando se podem impôr e resgatar, 50-54, 62-41.
+
+ENSINO (liberdade d'): 6, 62 atè 69. V. Escolas. V. Instrucção publica.
+
+ENVENENAR as agoas e alimentos <!-- pa:pagina 227 --> contra o inimigo, he attentado, 71, § 20.
+
+EPIDEMIAS V. Hostilidades.
+
+ERROS D'OFFICIO: V. Responsabilidade.
+
+ESCOLAS NORMAES: onde devem ser estabelecidas e qual he o seo objecto, 120.
+
+ESCOLAS GERAES: qual he o seo objecto, 120. Onde devem ser estabelecidas, ibid.
+
+ESCOLAS: sua divisão e seos regulamentos, 117-119; nota 8, pag. 153.
+
+ESCRIVÃES: V. Secretarios.
+
+ESCRIVÃES: onde devem ser incorporados, 444.
+
+ESPECIES CIRCULANTES: V. Moeda.
+
+ESTADISTICA (secção d') na camara dos tribunos: sua formação, 165, 232, 456, 468.
+
+ESTADO CIVIL (registro do): que declarações deve conter, 143-144; nota 11, pag. 157.
+
+ESTADO CIVIL: cap III, pag. 39.
+
+ESTADO DO COMMERCIO: quaes sam os cidadãos comprehendidos nelle, 458.
+
+ESTADO DE INDUSTRIA: quaes sam os cidadãos ahi comprehendidos, 459.
+
+ESTRANGEIRO: em que caso deve ser assemelhado ao pirata, 71, § 23.
+
+ESTRANGEIRO que abusa da hospitalidade, como serà castigado, 71, § 22.
+
+ESTRANGEIRO não naturalisado pertencendo a nação com quem se està em guerra: de que direitos goza, 71, § 21.
+
+ESTRANGEIROS: que pessoas se comprehendem n'esta denominação, 145.
+
+ESTRANGEIROS: como podem exercer direitos politicos, 149.
+
+ESTRANGEIROS: como obtem carta de maioridade e de naturalisação, 146-147, 149-150.
+
+ESTRANGEIROS: como sam igualados aos nacionaes quanto aos direitos civis, 71, §§ 14-16, 145-147, 149.
+
+ESTRANGEIROS reclamados pelo seo governo: em que casos e como podem ser entregues, 71.
+
+ESTUDOS: V. Escolas. V. Instrucção publica.
+
+EXAME DA ADMINISTRAÇÃO: a quem compete, 420, § 4.
+
+EXAME DE DOCUMENTOS: como se farà, 306.
+
+EXAMES ANNUAES: quem sam os individuos a elles obrigados, 120-121.
+
+EXECUTOR DE UMA ORDEM: seos deveres e responsabilidade: 13-14, 407-412, 495.
+
+EXEMPÇÃO DO SERVIÇO MILITAR: se o competente jury a concede, e em que casos, 71, § 2.
+
+EXERCITO: seos regulamentos, 71, 431, 448.
+
+EXPECTATIVA (pensões d'): V. Pensões.
+
+EXPEDIENTE GERAL: 362.
+
+EXPOSTOS: V. Orphãos.
+
+EXPROPRIAÇÃO por causa de utilidade publica: quando e como pode ter logar, 48-49, 63, § 1, 56.
+
+EXPULSÃO: V. Removimento de pessoas.
+
+EXTRADIÇÃO: V. Estrangeiros reclamados.
+
+<!-- pa:pagina 228 -->
+
+F.
+
+FALSIDADE DA TESTEMUNHA: quando e por quem pode ser accusada, 311.
+
+FAMILIAS: meios de prover à sua subsistencia, 106-107.
+
+FAZENDA PUBLICA: sua fiscalisação, 85.
+
+FIADORES: sua nomeação, nota 9, pag. 155.
+
+FIANÇA A PRISÃO: como pode ser admittida, 25.
+
+FILHOS-FAMILIAS: como se provê à sua subsistencia e educação, 106-107, 115 e seg.
+
+FILHOS NATURAES RECONHECIDOS: V. Adoptivos.
+
+FILIAÇÃO: como se faz constar, 142-143.
+
+FILIAÇÃO (registro de): 142.
+
+FIRMAS: V. Legalisação.
+
+FISCAES DA REGEDORIA MOR: seo numero e attribuições, 436-442; mappa pag 174.
+
+FISCALISAÇÃO das autoridades constituidas: a quem compete, 421.
+
+FISCALISAR a observancia das leis: a quem pertence, 420, § 3.
+
+FLAGRANTE DELICTO (prisão em), suas formalidades, 26.
+
+FORÇA ARMADA: sua organisação, 71; mappa pag. 176 177.
+
+FORÇAS ESTRANGEIRAS: a quem compete conceder ou negar-lhes a entrada, 420, § 8.
+
+FORMALIDADES PREVENTIVAS: como podem ser estabelecidas pelo poder legislativo, 11.
+
+FORO (competencia do): 266-278.
+
+FREGUEZIA: V. Bairro.
+
+FUNCCIONARIO CONDEMNADO por delicto ou crime: como incorre na inhibição de seos direitos civis ou politicos, 481, 485.
+
+FUNCCIONARIO CULPADO DE DELICTO: como incorre em suspensão, 483-484.
+
+FUNCCIONARIO SUSPENSO: como e em que casos pode obter a pensão d'expectativa, 84.
+
+FUNCCIONARIO SUSPENSO que recorre temerariamente contra o seo superior: como serà castigado, 82.
+
+FUNCCIONARIOS PUBLICOS: seo comportamento quem o deve fiscalisar especialmente, 423, § 4.
+
+FUNCCIONARIOS que cumprem uma ordem illegal: como sam responsaveis, 13-14, 409-412.
+
+FUNCCIONARIOS que não resistem a ordem illegal: como sam responsaveis, 13, 495.
+
+FUNCCIONARIOS que recusam cumprir as funcções do seo emprego: como serão responsaveis, 413.
+
+FUNCCIONARIOS que não obtiverem a terça parte dos votos nas eleições annuaes: sò por isso serão demittidos, 86.
+
+<!-- pa:pagina 229 -->
+
+G.
+
+GARANTIAS DOS DIREITOS CIVIS: tit. I, cap. 1, pag. 1.
+
+GARANTIAS SUBSIDIARIAS: em que consistem, nota 9, pag. 154.
+
+GOVERNADORES: sua nomeação, 464, § 1, 4.
+
+GOVERNADORES: como intervem nas eleições nacionaes, 472 e seg.
+
+GOVERNADORES: seo numero e attribuições, 436-443; mappa pag. 174.
+
+GOVERNADORES DAS PROVINCIAS: como dirigem propostas ao congresso, 192.
+
+GOVERNO: como exerce o poder conservador, 411, 421.
+
+GOVERNO: como pode offerecer ao congresso, durante os debates, todas as observações que lhe parecerem convenientes, 215.
+
+GOVERNO SUPREMO: De que pessoas se compõe e suas attribuições, 359-361.
+
+GOVERNOS TERRITORIAES: como serão organisados, 391.
+
+GRADUAÇÕES: como se regulam, tit. III, cap. 2, pag. 35.
+
+GRADUAÇÕES: (registros das): 143.
+
+GREMIOS INDUSTRIAES: sua organisação e vantagens, nota 4, pag 147.
+
+GUERRA: compete ao governo declara-la depois de deliberada pelo congresso, 361, § 4.
+
+GUERRA OFFENSIVA: não pode ter logar sem expresso consentimento do poder legislativo, 71, § 11-13.
+
+H.
+
+HABILITAÇÃO para o exercicio dos direitos civis e politicos: como se faz, 115, 121-127, 130-141, 146-150.
+
+HABILITAÇÃO para as recompensas nacionaes: como se faz, 481, § 6-18.
+
+HABILITAÇÕES (registro d'): 143.
+
+HOSTILIDADES ILLICITAS: quaes sam, 71, § 17-21.
+
+I.
+
+ILLEGITIMOS: V. Naturaes (filhos).
+
+IMMOVEIS (registros dos): nota 3, pag. 146.
+
+IMPEDIDOS por incapacidade physica: quem sam, 152; nota 12, pag. 157.
+
+IMPEDIDOS por incapacidade legal: quem sam, 154.
+
+IMPOSTOS que não estiverem determinados por lei: não se podem exigir, 51.
+
+IMPOSTOS: como devem ser distribuidos, 50-52.
+
+INADMISSIVEIS AOS EMPREGOS: quem sejam, 474, § 1.
+
+INCENDIOS: V. Hostilidades illicitas.
+
+<!-- pa:pagina 230 -->
+
+INDEMNISAÇÃO POR LESÃO: quando deve cessar, 57.
+
+INDEPENDENCIA: V. Ordens equestres.
+
+INDUSTRIA (estado d'): V. Classes dos cidadãos.
+
+INDUSTRIA (liberdade d'): 62-69.
+
+INFRACÇÕES cuja pena não deve durar mais de um anno, a que tribunal competem, 495, § 1.
+
+INHIBIÇÃO dos agentes do poder executivo: Quando tem logar, 76, 224, 398-400, 482-485.
+
+INHIBIDOS: Quem sejam, 474, § 1.
+
+INJURIA: V. Liberdade de manifestação de pensamento.
+
+INSPECÇÃO GERAL do exercito e obras publicas (mesa de): sua composição e attribuições, 436-440, 448; mappa pag. 174.
+
+INSPECÇÃO E CENSURA CONSTITUCIONAL: V. Concelho d'inspecção.
+
+INSPECÇÃO GERAL do commercio e navegação (mesa da): sua composição e attribuições, 436-440, 449; mappa pag 174.
+
+INSTRUCÇÃO PUBLICA: seo regulamento, 115.
+
+INTENDENCIAS: seo numero e attribuições, 392, 394; mappa pag. 175.
+
+INTENDENTES OU GOVERNADORES DOS BAIRROS: quem os elege, 452, 464. § 4.
+
+INTENDENTES DAS JUNTAS ADMINISTRATIVAS: qual deve ser o seo numero e nomeação, 394, 464, § 2-3.
+
+INTERPRETES EM JUIZO: quando tem logar e como se devem nomear, 258.
+
+INTERVENÇÃO das publicas autoridades no exercicio e funcção dos direitos civis do cidadão: em que casos he permittida, 9.
+
+INUNDAÇÕES: V. Hostilidades.
+
+INVALIDOS: providencia a seo favor, 9, 104, 107, § 5.
+
+INVENÇÕES (novas): como se remuneram, 65.
+
+INVIOLABILIDADE DOS DIREITOS NATURAES: como serà garantida, pag. 1.
+
+INVIOLABILIDADE DO MONARCA: V. Responsabilidade judicial.
+
+J.
+
+JERARCHIA CIVIL: como se regula, tit III, cap 2, p. 35.
+
+JERARCHIA JUDICIAL: V. Competencia dos tribunaes, 260.
+
+JUIZ DE FACTO E DE DIREITO: V. Jury.
+
+JUIZES; por que motivos se podem excusar, 290.
+
+JUIZES: como podem ser recusados, 281, 289; nota 9, pag. 155.
+
+JUIZO DE CONCILIAÇÃO: entre que pessoas e em que causas pode ter lugar, 291.
+
+JUIZO DE CONCILIAÇÃO: qual seja a ordem do processo, 294 atè 297.
+
+JUIZO (officiaes do): como podem ser recusados, nota 9, pag. 155.
+
+JUNTAS ADMINISTRATIVAS: sua divisão e como serão organisadas, 359, 386-387; nota 20, pag. 63; mappa pag. 176.
+
+<!-- pa:pagina 231 -->
+
+JUNTAS SUPRÊMAS: sua composição, 386-388; mappa pag. 175.
+
+JURISDICÇÃO: V. Alçada.
+
+JUROS DE DINHEIRO: como podem ser fixados por lei ou decisão administrativa, 63, § 3.
+
+JURY OU CORPO DE JUIZES: em quantas especies se distingue, 243-245.
+
+JURY: suas funcções, 246.
+
+JURY: decide pela sua simples consciencia e convicção, 246, § 3.
+
+JURY NAS CAUSAS CRIMES: como procede na applicação da pena, 332.
+
+JURY NAS CAUSAS CIVEIS: como procede na falta da lei applicavel à especie, 333.
+
+JURYS ESPECIAES: como se deve determinar a sua competencia, 244-245, 247, § 4.
+
+L.
+
+LEALDADE: V. Ordens equestres.
+
+LEGALISAÇÃO DOS PAPEIS: a quem compete, 445-447.
+
+LEGIÃO-D'HONRA: como se organisa, 108, 113; nota 7, pag. 151.
+
+LEGIONARIOS: suas ordens e graduações, 110.
+
+LEGISLAÇÃO VIGENTE: meios de a verificar, 443.
+
+LEGITIMIDADE dos titulos de emprego: a quem compete fiscalisar, 415, § 1.
+
+LEI ESCURA: como se deve qualificar, 194-195, 202.
+
+LEIS DO ESTADO: como se promulgam, 227-230.
+
+LEIS: quaes competem ao congresso e quaes às assembleas territoriaes, 154-156.
+
+LESÃO: quando serà havida por enorme, 57.
+
+LIBERDADE de manifestação de pensamento, 6.
+
+— de correspondencia: 7, 32, 42.
+
+— d'industria: 66-69.
+
+— de residencia, 70 e 71.
+
+LIBERDADE DAS ELEIÇÕES: quem a deve zelar, 423, § 2.
+
+LIBERDADES PUBLICAS: como sam garantidas: 415, § 4.
+
+M.
+
+MAIOR: como deve escolher domicilio civil, 142.
+
+MAIORES: como exercem seos direitos civis quando não tem carta de emancipação, 138.
+
+MAIORIA DOS VOTOS: qual se requere para a decisão de uma causa, 262.
+
+MAIORIA NO CONGRESSO NACIONAL: como se determina, 172.
+
+MAIORIDADE (carta de): como se confere, 114, 140-144.
+
+MANIFESTAÇÃO DE PENSAMENTOS: como he licita e com que restricções, 6.
+
+MÃO MORTA (bens de); como podem ser extinctos, nota 3, pag. 146.
+
+MARINHA (empregados na): a que estado pertencem, 458.
+
+<!-- pa:pagina 232 -->
+
+MATRICULA DAS PROFISSÕES: como incumbe a todos os cidadãos, 69, 88-90.
+
+MATRIMONIO (perpetuidade do): V. Obrigações perpetuas.
+
+MEMBROS DO GOVERNO: como sam responsaveis uns pelos outros, 398.
+
+MEMBROS DAS JUNTAS SUPREMAS: de que sam incumbidos alem da deliberação collectiva, 393.
+
+MENORES: suas matriculas e exames, 115-127, 136 atè 147.
+
+MENORIDADE LEGAL e seos effeitos: 114.
+
+MESA DO CONGRESSO: adiado este, sempre fica permanente, 169.
+
+MESAS DOS BAIRROS: sua composição, mappa pag. 178.
+
+MESAS DO CONCELHO SUPREMO D'INSPECÇÃO: como serão organisadas, 436 e seg.
+
+MESAS MUNICIPAES: sua composição, mappa pag. 177.
+
+MINISTERIO D'ESTADO: como serà dividido, 362.
+
+MINISTERIO PUBLICO: sua composição e attribuições, 250-251, 417.
+
+MINISTERIOS: não se podem accumular, 364.
+
+MINISTROS D'ESTADO: quem os nomêa, 361, § 1, e 365.
+
+MINISTROS DIPLOMATICOS: quem os nomêa, 361.
+
+MINISTROS: quando devem dar a sua demissão, 375.
+
+MINISTROS D'ESTADO: incorrem suspensão quando o veto do monarca fôr improcedente, 224.
+
+MINISTROS E CONCELHEIROS D'ESTADO: como intervem nos debates do congresso, 180.
+
+MOEDA: seo peso, divisão e typo; como podem ser regulados por lei, 63, § 2.
+
+MULCTA (pena de): não induz suspensão do emprego, 482.
+
+MULCTA: condições com que deve ser applicada esta pena, 486-488.
+
+MUNICIPALIDADE: qual he a sua demarcação, 87; nota 6, pag. 148.
+
+N.
+
+NACIONAES: condições d'esta qualificação, 145.
+
+NASCIMENTOS (registro de): 143.
+
+NATURAES (filhos) não reconhecidos: V. Orphãos.
+
+NATURALISAÇÃO (carta de): sua expedição e seos effeitos, 149-150.
+
+NAVEGAÇÃO (liberdade de): como he garantida, 71, § 17.
+
+NEUTRAS (potencias): seos direitos e deveres, 71, §§ 17, 24.
+
+NOMEAÇÃO: V. Empregos.
+
+NOTARIOS: V. Escrivães.
+
+<!-- pa:pagina 233 -->
+
+O.
+
+OBITOS (registro dos): 143.
+
+OBRAS PUBLICAS (junta suprema de): a que ministerio pertence, 386.
+
+OBRIGAÇÕES ONEROSAS que os cidadãos devem supportar: quaes sam, 71.
+
+OBRIGAÇÕES PERPETUAS: em regra sam nullas, 59. Excepções d'esta regra: 60-61.
+
+OFFICIAES DA MESA DO CONGRESSO: como sam responsaveis, 187.
+
+OMMISSÃO DE OBEDIENCIA a formalidades preventivas: não constitue delicto mas pode ser circunstancia aggravante d'elle, 12.
+
+OPINIÕES (liberdade d'): V. Liberdade de manifestação.
+
+ORDEM DO DIA NO CONGRESSO: como se deve regular, 193 e seg.
+
+ORDEM DO PROCESSO: como se regula, cap. III, pag. 77.
+
+ORDENS EQUESTRES: quantas e quaes sam, 108.
+
+ORPHÃOS: a quem compete esta denominação, nota 10, pag. 156.
+
+OUVIDORIAS: sua composição, mappa pag. 177.
+
+P.
+
+PADRÃO DE PESOS E MEDIDAS: como pode ser regulado por lei, 63, § 2.
+
+PAES: V. Filhos-familias e Filiação.
+
+PAPEL MOEDA: V. Moeda.
+
+PATRIMONIO PUBLICO (bens do): como devem ser determinados por lei, 49 e 50; nota 3, pag. 145.
+
+PENAS que o jury pode applicar às contravenções, delictos e crimes, 38, §§ 1-6.
+
+PENAS (maximo de): qual seja nas contravenções, delictos e crimes, 489.
+
+PENAS (minoração de): como e por quem pode ser concedida, 141.
+
+PENHORAS E APPREHENSÕES: quando sam abusivas, 18-22.
+
+PENITENCIARIAS (casas): V. Casas de correcção.
+
+PENSÃO de expectativa ao empregado suspenso ou demittido: como deve ser paga, 84.
+
+PENSÕES correspondentes aos gràos de Legião-d'Honra: como se concedem, 112.
+
+PENSÕES: como fazem parte da dotação, 106-107.
+
+PENSÕES D'EXPECTATIVA: como se concedem e fiscalisam, 84-85.
+
+PERGUNTAS 'AS TESTEMUNHAS: quem as pode fazer e como, 307-310.
+
+PESOS E MEDIDAS: V. Padrão de.
+
+PETIÇÃO (direito de): suas formalidades, 416-419.
+
+PODÊR CONSERVADOR: seo exercicio, tit. VII, pag. 109.
+
+PODÊR CONSERVADOR que pertence ao congresso: em que consiste, 420.
+
+<!-- pa:pagina 234 -->
+
+PODÊR ELEITORAL: quem o pode exercer, 451.
+
+PODÊR ELEITORAL: seo exercicio, tit. VIII, pag. 123.
+
+PODÊR ELEITORAL (agentes do): como exercem o poder conservador, 433.
+
+PODÊR EXECUTIVO: seo exercicio, tit VI, pag. 94.
+
+PODÊR JUDICIAL: como se exerce, 69.
+
+PODÊR JUDICIAL (agentes do): como exercem o poder conservador, 421.
+
+PODÊR LEGISLATIVO: quem o exerce e como, tit. IV, pag. 49.
+
+PODÊR LEGISLATIVO (agentes do): como o governo os pode chamar à responsabilidade, 421, § 4.
+
+PODÊRES POLITICOS: por quem e como podem ser exercidos, 73.
+
+PODÊRES POLITICOS: ninguem pode exercer dois simultaneamente na sua plenitude, 74. Excepção, 75.
+
+PODÊRES (verificação de) dos membros do congresso: a quem compete, 420, § 1.
+
+POLYGRAPHIA: seo uso no expediente dos negocios, 186, § 1.
+
+POSSE DE BOA FÈ: quando se reputarà tal, 47.
+
+PREÇOS DE GENEROS: como podem ser fixados por lei ou decisão administrativa, 63, § 3.
+
+PREDIOS: como e quando podem ser annexados ao patrimonio publico, 49-50.
+
+PRESAS EM TEMPO DE GUERRA: como se devem regular, 71, §§ 17, 19, 21, 24.
+
+PRESCRIPÇÃO nas causas civeis e crimes: como serà regulada, 365, 497.
+
+PRESIDENTES DAS JUNTAS SUPREMAS: quem deve ser, 388.
+
+PRESIDENTES DO JURY: sua graduação e funcções, 268.
+
+PRESIDENTES E OFFICIAES das camaras legislativas: como sam nomeados, 166.
+
+PRESIDENTES E SECRETARIOS do concelho d'estado: quem deve ser, 379.
+
+PRESIDENTES DO TRIBUNAL DE JUSTIÇA: suas attribuições, 247.
+
+PRESIDENTES DOS TRIBUNAES SUPERIORES DE TERRITORIO: como e quando farão sua correição nas diversas divisões territoriaes, 272-273.
+
+PRESIDIOS: seo regulamento, 38, 41-45, 422, § 3.
+
+PRESO: deve saber quaes sam os regulamentos da casa, 30.
+
+PRESO: não pode ser privado da communicação e correspondencia, senão por sentença do juiz, 32.
+
+PRESO (subsistencia do): como serà providenciada, 35.
+
+PRESO: pode sempre receber visitas com as precauções necessarias, a bem da moral e da disciplina, 33.
+
+PRESO não deve ser atormentado nem maltratado debaxo de qualquer motivo ou pretexto, 34.
+
+PRESUMPÇÃO JURIDICA OU DISPOSIÇÃO DE LEI: não se podem allegar contra nenhuma especie de provas, 246, § 3.
+
+PREVARICAÇÕES: V. Responsabilidade.
+
+PREVENTIVAS (formalidades): V. Formalidades.
+
+PRISÃO EM FLAGRANTE DELICTO: como pode ter logar, e com que formalidades, 26.
+
+PRISÃO OU RETENÇÃO de qualquer <!-- pa:pagina 235 --> individuo: em que casos, e com que formalidades he licita, 23. V. Director da prisão.
+
+PRISÃO A REQUERIMENTO DE PARTE: com que condições pode ter logar, 24.
+
+PRISIONEIROS DE GUERRA: como devem ser tratados, 71, § 20.
+
+PRISÕES: suas classificações, nota 1, pag. 143: V. Casas de correcção.
+
+PRISÕES (inspecção das): a quem pertence, 41, § 2, 422, § 3.
+
+PRIVILEGIOS CONCEDIDOS à publicação de obras de litteratura, sciencias e artes, ou à introducção de novos ramos de industria ou novas invenções: como podem ter logar, 65.
+
+PROCESSO JUDICIAL (ordem do): tit. V, cap. 3, pag. 77.
+
+PROCESSO-VERBAL DO CONGRESSO: o que deve conter, 182, 184.
+
+PROCURADOR DA JUSTIÇA: suas funcções e seos direitos, 251.
+
+PROCURADOR DO MAIOR não emancipado: como exerce seos poderes, 139; nota 9, pag. 154.
+
+PROCURADOR: deve ser admittido tanto nas causas criminaes como nas civeis, 281-283.
+
+PROCURADOR DAS PARTES: quaes sam seos deveres, 257.
+
+PROFESSORES: sua candidatura e promoção, 127-135.
+
+PROFISSÕES (registro das): 143.
+
+PROFISSÕES: sua classificação, 88-89; nota 7, pag. 150: V. Matricula de profissões.
+
+PROFISSÕES (liberdade de): como se verifica, 68.
+
+PROFISSÕES DE DOMESTICIDADE: como se devem qualificar, 95.
+
+PROJECTOS DE LEI: como e em que prazo o monarca lhes deve conceder ou negar seo consentimento, 218 e seg.
+
+PROJECTOS DE LEI votados nas camaras: como se apresentam ao monarca, 217, 219-220.
+
+PROJECTOS DE LEI votados nas camaras: que seguimento tem, 217 e seg.
+
+PROJECTOS VOTADOS na commissão central: que seguimento tem, 216.
+
+PROMOÇÃO DE JERARCHIA: como se determina, 102-103; nota 7, pag. 151.
+
+PROMOÇÃO e accesso de graduação, ou à Legião-d'Honra: como terão logar, 481, § 6.
+
+PROMOÇÃO dos alumnos segundo a qualificação nos exames annuaes: 123-126.
+
+PROMOÇÕES (ordem das): mappa pag. 179.
+
+PROMULGAÇÃO DAS LEIS: como se verifica, 227-230.
+
+PRONUNCIA NAS CAUSAS CRIMES: como tem logar, 295 297.
+
+PROPOSTA de algum deputado ao congresso: como pode ter logar, 196.
+
+PROPOSTAS que devem ter a prioridade no debate das secções do congresso: quaes sam, 207.
+
+PROPRIEDADE e disposição de bens: como he garantida, 46.
+
+PROTOCOLO das conferencias dos ministros com o monarca: como serà trocado cada dia entre elles, 370-372.
+
+PROTOCOLO DO CONGRESSO: o que deve conter e como se farà publico, 182-183.
+
+PROTOCOLO das sessões das juntas supremas: como se deve publicar, 391.
+
+<!-- pa:pagina 236 -->
+
+PROTOCOLOS das sessões do concelho d'estado: como se devem publicar, 384.
+
+PROVAS DO AUTOR: quando e como serão contestadas pelo reo, 318.
+
+PROVAS: nenhumas sam excluidas por presumpção juridica ou disposição de lei, 246, § 3.
+
+PROVEDORIAS: sua composição, mappa pag 177.
+
+PUBLICAÇÃO das sessões do congresso: como se farà regular e authentica, 186-187, 168-169.
+
+PUBLICAÇÕES JUDICIAES: como se farão, 280.
+
+PUBLICIDADE de todos os actos da autoridade publica: a quem compete fiscalisar, 415, § 5.
+
+R.
+
+RATIFICAÇÃO DE TRATADOS: como e quando deve ter logar, 361, § 3.
+
+REBELIÃO: não se deve excitar no paiz inimigo, 71, § 20.
+
+RECEITA E DESPEZA: V. Impostos.
+
+RECEITA E DESPEZA DO ESTADO: quem tem cargo especial de inspeccionar, 430.
+
+RECLAMAÇÃO contra as decisões de quaesquer autoridades supremas: a quem pertence tomar conhecimento d'ella, 420, § 5.
+
+RECLUSÃO: como e quando se pode applicar esta pena, 38-41, 483.
+
+RECOMPENSAS NACIONAES: V. Legião-d'Honra, 108.
+
+RECOMPENSAS NACIONAES: como sam concedidas às pessoas do outro sexo, 111.
+
+RECOMPENSAS NACIONAES: como devem ser distribuidas, 481.
+
+RECRUTAMENTO para o serviço militar: como se deve fazer, 71, §§ 1-2.
+
+RECURSO DE AGGRAVO: contra quem pode ter logar, 337.
+
+RECURSO DE AGGRAVO contra algum funccionario: como serà dirigido, 334.
+
+RECURSO INTERPOSTO de algum incidente da causa ou de sentença definitiva: quem he competente para o decidir, 336.
+
+RECURSO JULGADO IMPROCEDENTE: como serà castigado, 335.
+
+RECURSO em que a parte foi provida: que seguimento tem, 357.
+
+RECURSO dos tribunaes superiores de provincia: por que jury serà julgado, 338.
+
+RECURSOS JUDICIAES: quem os pode interpor, como e perante quem, 346.
+
+RECURSOS MALICIOSOS: como serão castigados, 348-356.
+
+RECUSAÇÃO DOS JUIZES: a quem e como he permittida, 289; nota 9, pag. 155.
+
+RECUSAÇÃO DE TESTEMUNHAS: V. Testemunhas.
+
+REFERENDA dos decretos e outros rescriptos do monarca: a quem compete, 404.
+
+REFUGIADO: V. Estrangeiro.
+
+REGEDOR MOR: suas attribuições, 428.
+
+REGEDORIA MOR: sua composição, 436; mappa pag. 174.
+
+<!-- pa:pagina 237 -->
+
+REGENTE: quando entra no exercicio de suas funcções, 400, 424, §§ 1-3.
+
+REGISTROS E MATRICULAS: a quem pertence fiscalisar, 423, § 1.
+
+REGISTROS E MATRICULAS: quaes devem ser fiscalisados pelos eleitores, 423, § 1.
+
+REGULAMENTOS DO CONGRESSO: como se applicam às secções e à commissão central, 213.
+
+REI: V. Monarca.
+
+RELIGIÃO (liberdade de): V. Liberdade de manifestação.
+
+RENDIMENTOS DO CIDADÃO (registro dos): V. Estado civil.
+
+RÈO AUSENTE: como he representado, 285.
+
+RÈO: como ha de ter conhecimento previo das testemunhas e das perguntas, 303.
+
+RÈO no juizo da conciliação: como ha de responder ao autor, 294.
+
+REPARAÇÃO de perdas e damnos: em que caso o autor a deve ao rèo, 284.
+
+REPARAÇÃO de perdas e damnos por injusta suspensão: por quem he devida, e quem a deve julgar, 83.
+
+REPLICA do autor à contestação do rèo: quando terà lugar, 319.
+
+RESCRIPTOS das autoridades publicas: que formalidades devem conter, 401-408.
+
+RESGATE DE PENSÕES: quando pode ter logar, 58.
+
+RESIDENCIA (liberdade de): 70, 71: V. Domicilio.
+
+RESISTENCIA LEGAL a ordens illegaes: como tem logar, e a quem compete, 13, 38, § 4, 494-495.
+
+RESOLUÇÃO DOS NEGOCIOS no concelho dos ministros: a quem compete, 375.
+
+RESOLUÇÃO DOS NEGOCIOS que se tractam no concelho d'estado: a quem compete, 380.
+
+RESPONSABILIDADE: tem logar a respeito de todos os agentes politicos por si e por seos subalternos, 76.
+
+RESPONSABILIDADE dos concelheiros d'estado: quando tem logar, 385.
+
+RESPONSABILIDADE dos deputados do congresso: como e quando tem logar, 190-191.
+
+RESPONSABILIDADE do eleitor por abonação do eleito: quando cessa, 480.
+
+RESPONSABILIDADE judicial: não incorre o monarca, 75.
+
+RESPONSABILIDADE solidaria em materia de industria ou exercicio de profissão: como se entende, 68.
+
+RESTRICÇÕES da liberdade do commercio: quando sam admissiveis, 64-66.
+
+REVELIA: seos effeitos, 283, 285, 309.
+
+S.
+
+SALARIOS DE SERVIÇO: como podem ser fixados por lei ou decisão administrativa, 63, § 3.
+
+SAQUES DAS POVOAÇÕES: quem os faz e autorisa commette attentado, 71, § 20.
+
+SECRETARIO D'ESTADO: como deve <!-- pa:pagina 238 --> enviar ao congresso as propostas que para isso lhe forem apresentadas, 197.
+
+SECRETARIO D'ESTADO: quaes sam os negocios da sua repartição, 362.
+
+SECRETARIOS DAS JUNTAS SUPREMAS: como sam empregados nas conferencias do ministerio, 368.
+
+SECRETARIOS DOS TRIBUNAES DE JUSTIÇA: suas funcções, 248: V. Escrivães.
+
+SELLOS DO ESTADO: quem os deve pôr nos diplomas, 424, § 1.
+
+SENADORES (camara dos): sua composição, 163; suas attribuições: V. Poder legislativo.
+
+SENADORES: como fazem parte das assembleas territoriaes, 231, 234, 236.
+
+SENTENÇA DE ABSOLVIÇÃO: que declarações deve conter, 37; seos effeitos, 344.
+
+SENTENÇA DO JURY: como deve ser concebida e publicada, 334.
+
+SERVIÇO DO EXERCITO em segunda e terceira linha: em que consiste, 714, § 9.
+
+SREVIÇO EXTRAORDINARIO do exercito: em que consiste, 71, § 10.
+
+SERVIÇO MILITAR das diversas armas: como deve ser distribuido pelo governo, 71, § 4.
+
+SERVIÇO MILITAR em paiz estrangeiro: em que caso o cidadão he obrigado a fazer, 71, §§ 11, 12.
+
+SERVIÇO MILITAR: todo o cidadão capaz o deve fazer por seo turno no decurso do anno em algum dos corpos do exercito nacional, 71, § 1.
+
+SERVIÇO ORDINARIO do exercito em primeira linha: em que consiste, 71, § 8.
+
+SERVIÇO PUBLICO (estado do): V. Classes dos cidadãos.
+
+SERVIÇOS ONEROSOS: como devem ser distribuidos, 52.
+
+SESSÃO ANNUAL DAS CAMARAS: quando e como se abre, 167-169.
+
+SESSÕES DO CONGRESSO NACIONAL: em que caso e com que condições deixam de ser publicas, 176-177.
+
+SESSÕES DO CONCELHO D'ESTADO: funccionarios que devem e cidadãos que podem assistir a ellas, 382-383.
+
+SESSÕES DO CONCELHO SUPREMO D'INSPECÇÃO: quando devem ter logar e por quem devem ser presididas, 434.
+
+SESSÕES DAS JUNTAS SUPREMAS: quem deve assistir a ellas, 389.
+
+SOLLICITADOR DA JUSTIÇA: suas funcções, 253.
+
+SUBLEVAÇÃO e suborno ainda contra o inimigo em estado de guerra: serão havidos como attentados, 71, § 2.
+
+SUBMINISTROS: quem os nomêa, 361, § 1.
+
+SUBMINISTRO: como tem responsabilidade solidaria com os ministros, 399.
+
+SUBSTITUTOS DOS JUIZES: quando e como devem ser chamados para desempatar, e como se devem haver, 327, 329.
+
+SUCCESSÃO DA CORÔA: como se regula, 75, 420, § 2.
+
+SUPERINTENDENCIAS: seo numero e attribuições, 392, 394; mappa pag. 175.
+
+SUPERINTENDENTES: qual deve ser o seo numero, 394.
+
+<!-- pa:pagina 239 -->
+
+SUPERINTENDENTES: por quem sam nomeados, 464, § 2.
+
+SUSPEITA: V. Recusação.
+
+SUSPENDER os agentes do podêr executivo: a quem pertence, 421, § 2.
+
+SUSPENSÃO dos agentes subalternos do poder executivo pelos seos superiores: quando e como tem logar, 80.
+
+SUSPENSÃO dos agentes subalternos: quando depende de decisão do jury, e com que restricções, 80.
+
+SUSPENSÃO do congresso e dos seos membros: como e quando pode ter logar, 76, 170, 191, 420. § 7; 421. § 4.
+
+SUSPENSÃO do funccionario: quem a pode requerer e a quem compete decidir, 77.
+
+SUSPENSÃO INJUSTA: como serà castigada, 83.
+
+SUSPENSÃO dos membros do governo: quando tem logar, 399-400.
+
+SUSPENSÃO do subalterno por haver perdido a confiança do seo superior: como e com que restricções pode ter logar, 81.
+
+T.
+
+TABELLIÃES: como sam incorporados na chancellaria, 444: V. Escrivães.
+
+TENÇAS da mulher e filhos de um pensionario: como se regulam, 107.
+
+TENÇAS DAS FAMILIAS: quem as administra, e com que condições, 107, §§ 1-2.
+
+TERRENOS pertencentes ao patrimonio publico: como se qualificam, 49.
+
+TERRITORIO (divisão do): tit. II, pag. 31.
+
+TESOIRO PUBLICO: como garante as dotações e as tenças, 104, 107.
+
+TESTAMENTEIROS: sua nomeação, nota 9, pag. 155.
+
+TESTEMUNHAS: como haverão conhecimento prèvio das perguntas a que tem de responder, 301-302.
+
+TESTEMUNHAS impedidas de comparecer no tribunal: como podem ser inquiridas, 314-315.
+
+TESTEMUNHAS: como podem ser recusadas, 303; nota 9, pag. 155.
+
+TESTEMUNHAS residentes fora do districto: como podem ser inquiridas, 313.
+
+TITULOS de Legião-d'Honra: como se concedem às pessoas do outro sexo, 111.
+
+TRATADOS politicos e commerciaes: quem os pode negociar e como, 361, § 3.
+
+TRIBUNAES superiores de justiça das provincias: sua composição, 269, 274; mappa 175.
+
+TRIBUNAES (membros de): como o governo os pode chamar à responsabilidade, 421.
+
+TRIBUNAES DE JUSTIÇA: como sam organisados, tit. V, cap. 1.
+
+TRIBUNAES DE JUSTIÇA: sua composição, 242.
+
+TRIBUNAES DE JUSTIÇA: onde serão estabelecidos, e com que jurisdicção, 269; em que dias estarão abertos, 270.
+
+<!-- pa:pagina 240 -->
+
+TRIBUNAES DE DISTRICTO: como deverão seos presidentes fazer as correições, e quaes causas lhes pertence julgar, 271.
+
+TRIBUNAL de jurisdicção inferior à da causa: como pode ser competente nas causas tanto civeis como criminaes, 277-278.
+
+TRIBUNAL supremo do estado: suas attribuições e composição, 274; mappa pag. 174.
+
+TRIBUNAL onde o rèo deve responder por via de regra: 276-278.
+
+TRIBUNOS (camaras dos): sua composição, 164-165; suas attribuições: V. Poder legislativo. V. Assembleas territoriaes.
+
+TUTORES: sua nomeação, nota 9, pag. 155.
+
+V.
+
+VAGABUNDOS: como se qualificam: 93.
+
+VERIFICAÇÃO dos podêres dos membros do congresso: quando e como se faz, 173-174.
+
+VETO DO MONARCA: como e quando tem logar, 222 e seg.
+
+VICE-INTENDENTES: por quem sam nomeados, 464, § 2.
+
+VISITA: como deve ser feita pelos membros do concelho d'inspecção, 435.
+
+VISITAS DOMICILIARES: como se podem fazer, 15-22.
+
+VIUVO: V. Estado civil.
+
+VOTAÇÃO na commissão central: como se farà, 214.
+
+VOTAÇÃO sobre a proposta primitiva: como deve ter logar, 209.
+
+VOTAÇÃO sobre as emendas ou contra-projectos: como deve ter logar, 210.
+
+VOTAÇÃO DO JURY: como se ha de apurar, 326-327.
+
+VOTAÇÃO no congresso nacional: quando pode ter logar, 171.
+
+VOTAÇÃO POR ESTIMAÇÕES: quando e como tem logar no jury e no congresso nacional, 210, 327; nota 21, pag. 164.
+
+VOTOS NO RECURSO D'APPELLAÇÃO: como serão apurados, 353.
+
+FIM DO INDICE ALPHABETICO DO PROJECTO DE CODIGO.
 
 [^1]: Veja-se, no Diario das cortes de 1821, n° 127, pag. 155, o discurso que em nome e por ordem do monarca recitàmos na sessão de 4 de julho do dito anno, em reposta à falla que o presidente das cortes dirigira a S. M., submettendo à sua approvação as bases da futura constituição que na ausencia do mesmo monarca o congresso havia proclamado.
 [^2]: Ja se vê que não adoptamos a opinião dos escriptores alias mui doutos que, colligindo na nossa historia factos de resistencia dos povos ou de pessoas que fallavam em nome d'elles, contra o abusivo poder dos principes e de seos validos, concluem que em sua origem, e depois por intervallos, o systema do governo fora representativo. Deveriam ter dito que em todos os seculos tem havido em Portugal, como em todas as nações, protestos e esforços para supplantar o despotismo; mas em nenhuma epocha da monarchia houve, nem de facto nem por lei escripta, a separação e independencia dos tres poderes legislativo, judicial e executivo, sem o què não pòde haver governo constitucional ou representativo.
