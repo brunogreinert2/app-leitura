@@ -26,7 +26,7 @@ project: pedra_angular
 related:
 - ferreira-manual-do-cidadao-pt-1834-v01
 - ferreira-manual-do-cidadao-pt-1834-v03
-scope: 'Segunda Parte (Do direito administrativo) e Terceira Parte (Do direito das gentes), conferências 13 a 28, perguntas §654 a §1048 (o impresso repete o número 1009). Fica para uma segunda leva o «Indice alphabetico das materias contidas em o Manual do Cidadão» (págs. 597–619 do livro, 255–277 do PDF), que o OCR não leu bem; o sumário do impresso também ficou de fora.'
+scope: 'Segunda Parte (Do direito administrativo) e Terceira Parte (Do direito das gentes), conferências 13 a 28, perguntas §654 a §1048 (o impresso repete o número 1009), e o «Indice alphabetico das materias contidas em o Manual do Cidadão» (págs. 597–619 do livro, 255–277 do PDF), que remete aos números das perguntas dos dois tomos. O sumário do impresso ficou de fora.'
 urn_work: urn:cts:pedraAngular:pa0025.pa002
 urn: urn:cts:pedraAngular:pa0025.pa002.pa-por1
 source: 'Ferreira, Silvestre Pinheiro. Manual do Cidadão em um Governo Representativo, ou Principios de Direito Constitucional, Administrativo e das Gentes. Tomo II: Direito Administrativo e das Gentes. Paris: Rey e Gravier; J. P. Aillaud, 1834. Biblioteca Digital do Senado Federal, https://www2.senado.leg.br/bdsf/handle/id/555729'
@@ -34,7 +34,7 @@ license: public-domain
 pa_exclusive: true
 physical_source: 'Exemplar da Biblioteca do Senado Federal, obra rara, com a assinatura de posse «Dr. Bandeira de Mello» na folha de rosto. Digitalização da Biblioteca Digital do Senado Federal: 000016525_Manual_cidadao_T2.pdf, 277 páginas.'
 ocr_engine: olmOCR-2-7B-1025-GGUF
-processing: 'OCR (olmOCR-2-7B-1025-GGUF) e limpeza no Corretor do Ateliê (perfil 000016525_Manual_cidadao_T2_agrupado.corretor.yaml): Διαφορεύς. Restauro da ortografia de 1834 e estrutura: Claude Opus 5.5, 2026-10-13 — o OCR tinha modernizado grafias e acentos; cada palavra foi cotejada com a camada de texto do PDF e conferida por amostra no scan (128 palavras sorteadas do texto final, 128 conformes). O acento é o do impresso, que não usa agudo: grave para vogal aberta (serà, sò, pòde), circunflexo para fechada (emprêgo, podêres). Onde o próprio livro oscila (ja/jà, pode/pòde), a presença do acento segue o OCR. Os itálicos do impresso não foram transcritos. As notas de rodapé passaram a [^n]; o número que abre cada pergunta está escrito «§N», como o autor a cita; <!-- pa:pagina N --> marca a página N do PDF (fólio impresso = N + 342 (a paginação continua a do Tomo I: a pág. 007 do PDF é a página 349 do livro)).'
+processing: 'OCR (olmOCR-2-7B-1025-GGUF) e limpeza no Corretor do Ateliê (perfil 000016525_Manual_cidadao_T2_agrupado.corretor.yaml): Διαφορεύς. Restauro da ortografia de 1834 e estrutura: Claude Opus 5.5, 2026-10-13 — o OCR tinha modernizado grafias e acentos; cada palavra foi cotejada com a camada de texto do PDF e conferida por amostra no scan (128 palavras sorteadas do texto final, 128 conformes). O acento é o do impresso, que não usa agudo: grave para vogal aberta (serà, sò, pòde), circunflexo para fechada (emprêgo, podêres). Onde o próprio livro oscila (ja/jà, pode/pòde), a presença do acento segue o OCR. Os itálicos do impresso não foram transcritos. As notas de rodapé passaram a [^n]; o número que abre cada pergunta está escrito «§N», como o autor a cita; <!-- pa:pagina N --> marca a página N do PDF (fólio impresso = N + 342 (a paginação continua a do Tomo I: a pág. 007 do PDF é a página 349 do livro)). O índice alfabético (segunda leva, Claude Opus 5.5, 2026-12-01) foi transcrito à vista do scan, com o Tesseract por coluna só como apoio: a cabeça de verbete, em versalete no livro, está em maiúsculas; o resto segue o impresso, inclusive os números de pergunta errados (ex.: «Ministerio publico [...], 537», que é o §357).'
 ---
 
 <!-- pa:pagina 001 -->
@@ -2592,6 +2592,1440 @@ R. A prisão por dividas he precisamente uma d'essas leis absurdas, que se não 
 R. Isso sam antes concessões do que privilegios, pois se limitam à exempção do pagamento de alguns impostos. Ora esta exempção, que não pòde ter para o estado <!-- pa:pagina 254 --> outro inconveniente do que a pequena diminuição dos direitos que o diplomata for dispensado de pagar, pòde e deve ser facil e sufficientemente compensada por concessões semelhantes, que nòs poderemos obter do governo estrangeiro a titulo de reciprocidade, ou por outra qualquer via[^53].
 
 F I M.
+
+<!-- pa:pagina 255 -->
+
+## INDICE ALPHABETICO DAS MATERIAS CONTIDAS EM O MANUAL DO CIDADÃO.
+
+A.
+
+ABANDONO do predio pelo possuidor: como se verifica, 166.
+
+ABDICAÇÃO DO MONARCHA: como se verifica, 587, 607 § 2.
+
+ABERTURA DO CONGRESSO (discurso do monarcha na): porque he inconstitucional, 484 nota.
+
+ABONADORES DO CIDADÃO: como e quando devem ser nomeados, 856.
+
+ABSOLVIÇÃO: seos effeitos, 436 e seg.
+
+ABUSO DE CONFIANÇA: quando se reputa have-lo, 75.
+
+ABUSOS DO PODER: como podem ser reparados e punidos, 602, 603.
+
+ACAREAÇÃO: em que consiste, 41.
+
+ACÇÃO POPULAR: em que consiste, 358, nota.
+
+ACCLAMAÇÃO DO MONARCHA: como e por quem he feita, 501-509, 521.
+
+ACCUSAÇÃO TEMERARIA: como deve ser punida, 437.
+
+ACTAS DAS SESSÕES: o que devem conter, 312.
+
+ACTOS ADMINISTRATIVOS: quaes sam, 360.
+
+ADDIDOS AS LEGAÇÕES DIPLOMATICAS: suas funcções e escolha, 1029-1030.
+
+ADIAMENTO pedido pela minoria dos juizes: quaes sejam os seos effeitos, 429, 430.
+
+ADIANTAMENTO DE FUNDOS: como se podem fazer à industria, 869 e seg.
+
+ADMINISTRAÇÃO: seo estado progressivo como pode a junta conhece-lo, 672.
+
+ADMINISTRAÇÃO das diversas divisões territoriaes: como deve ser organisada, 631, 632, 643, 653.
+
+ADMINISTRADORES dos bens do cidadão: como e quando devem ser nomeados, 856.
+
+ADMINISTRATIVAS (disposições): <!-- pa:pagina 256 --> como e porque não devem confundir-se com o pensamento do governo, 484.
+
+ADVOGADOS: suas funcções, 368.
+
+AGENTES do poder judicial: em que classes se dividem, 228.
+
+AGENTES diplomaticos e consulares: suas funcções, 1004-1008, 1028-1034. — Suas differentes ordens, 1011, 1013, 1022. — Como se devem haver no exercicio de suas funcções, 1024.
+
+AGGRAVO (recursos de): em que consistem e quando tem lugar, 441, 445, nota. — Em que differem da appellação, 442. — Seo processo, 446, 447.
+
+AGRACIAR (poder de): porque he inconstitucional, 781-784.
+
+AGRICOLAS (sciencias): como deve ser dirigido o seo estudo, 682.
+
+AGRICULTURA (junta suprema d'): sua organisação e attribuições, 668 e seg.
+
+ALÇADAS: como se devem determinar, 460.
+
+ALIENAÇÃO de territorio do estado: como se pode fazer, 897.
+
+ALISTAMENTO MILITAR: como se deve fazer, 825 e seg.
+
+ALLIANÇAS: o que sejam e suas especies, 976 e seg.
+
+ALMIRANTE GENERAL: suas attribuições, 627. — Funcções da mesa respectiva, 628.
+
+AMNISTIA: quando e como pode ter logar, 785-788.
+
+ANNO FISCAL: em que differe do anno civil, 702.
+
+ARBITROS: suas attribuições, 342. V. Juizes.
+
+ARCHIVOS PUBLICOS: a quem compete a sua inspecção, 618 e seg.
+
+ARTES E OFFICIOS (juntas supremas das): sua organisação e attribuições, 654 e seg.
+
+ASSEMBLÈAS TERRITORIAES: sua composição e attribuições, 688 e seg.
+
+ASSESSORES: suas attribuições, 362 e seg, 417 e seg.
+
+ASSIGNATURA DO MONARCHA: o que representa, 484. V. Referenda.
+
+ASSOCIAÇÕES: V. Gremios industriaes.
+
+ASYLO (direito de): como se deve entender, 899-904.
+
+ATTAQUES directos ou indirectos contra a segurança: em que consistem e como se devem qualificar, 121 e seg.
+
+AUDIENCIAS JUDICIAES: sua forma, 389.
+
+AUTOS DO PROCESSO: em que consistem, 391.
+
+AVERIGUAÇÕES E DEVASSAS: a quem compete faze-las, 359-360.
+
+B.
+
+BEMFEITORIAS DOS PREDIOS: como constituem a base da propriedade territorial, 163.
+
+BENS IMMOVEIS: porque as leis os distinguem dos moveis, 151, nota.
+
+BENS ONERADOS de pensões ou servidões: como se podem <!-- pa:pagina 257 --> remir, 178 e seg., 679 e seg.
+
+BILHETES D'ALFANDEGA: suas vantagens, 707.
+
+BLOQUEIO: principios geraes sobre os direitos e deveres do bloqueio, 959 e seg.
+
+BOA FÈ (posse de): como se verifica, 167.
+
+C.
+
+CADEAS: V. Prisões.
+
+CALUMNIA (pena de): como recahe no queixoso que não prova o delicto, 436.
+
+CAMARAS DO CONGRESSO: como e quando pode haver duas, 274-279, 522.
+
+CANDIDATURA aos diversos empregos publicos: como se regula, 222 e seg. V. Eligibilidade.
+
+CANTÕES (assembleas dos): como se devem regular, 645.
+
+CARACTER DIPLOMATICO: em que consiste, 1009-1012.
+
+CARCERES: V. Prisões.
+
+CARGOS PUBLICOS: como o cidadão pode ser d'elles exempto, 113, 114.
+
+CARTAS: V. Correspondencia.
+
+CARTAS CREDENCIAES: V. Credenciaes.
+
+CARTAS-PATENTES que se passam aos consules: o que sejam, 1021, 1022.
+
+CARTORIOS: V. Archivos.
+
+CASA DO CIDADÃO (inviolabilidade da): V. Visitas domiciliares.
+
+CASAS DE CORRECÇÃO: V. Penitenciarias.
+
+CASAS DE PROSTITUIÇÃO: como se contam entre os ataques indirectos à segurança, 139.
+
+CASTIGO: V. Pena.
+
+CAUSAS: como se determina a sua alçada, 449.
+
+CAUSAS CIVEIS: quaes sam, 333.
+
+CAUSAS CRIMES: quaes sam, 334.
+
+CENSORES: V. Concelho supremo d'inspecção.
+
+CESSÃO: como he meio d'adquirir propriedade, 145.
+
+CESSÃO DE BENS obtidos por simples occupação: como pode ser licita, 168.
+
+CESSÃO BILATERAL: qual seja, 154.
+
+CESSÃO GRATUITA: qual seja e como pode ser licita, 153, 156.
+
+CESSÃO UNILATERAL: qual seja, 155.
+
+CESSÕES: como se distinguem em perpetuas e temporarias, 146, 157-159.
+
+CESSÕES ONEROSAS: quaes sejam, 152.
+
+CHANCELLARIA (mesa da): sua organisação e funcções, 621.
+
+CHANCELLER MOR: suas attribuições, 618.
+
+CIDADÃOS ACTIVOS: quem sam, 32.
+
+CIDADÃOS IMPEDIDOS: quem sam, 33.
+
+CITAÇÃO: como se deve fazer, 370, 371.
+
+CITAÇÃO (nova) pela mesma causa e pela mesma acção: como tem lugar, 438, 439.
+
+CLASSIFICAÇÃO dos moradores segundo suas graduações: como se deve fazer, 45, 64. — Segundo seo estado civil, 31-48. — Segundo suas profis<!-- pa:pagina 258 -->sões, 44, 862, 865. V. Gremios industriaes. — Segundo o serviço militar, 825 e seg.
+
+CODIGOS CRIMINAES E PENAES: sua reforma, 735-790.
+
+COLLEGIOS D'EDUCAÇÃO: V. Instrucção publica.
+
+COLONIAS em paizes occupados por nações selvagens: como se podem fazer, 917.
+
+COMMANDO DA FORÇA ARMADA: a quem compete, 836 e seg.
+
+COMMARCAS (assemblèas das): sua composição, 646.
+
+COMMERCIO (junta suprema do): sua organisação e attribuições, 658.
+
+COMMERCIO (estado do): que profissões comprehende, 236.
+
+COMMERCIO INTERNACIONAL: como deve ser respeitado durante a guerra, 926 e seg.
+
+COMMISSÃO CENTRAL DO CONGRESSO: sua composição e funcções, 296.
+
+COMMUNICAÇÃO dos presos com as pessoas de fóra: como se deve permittir, 108.
+
+COMPETENCIA: V. Alçadas, jury especial.
+
+COMPRA E VENDA: natureza d'este contracto, 149.
+
+CONCELHO D'ESTADO: sua composição e attribuições, 588 e seg.
+
+CONCELHO do governo nas diversas divisões territoriaes: sua composição e attribuições, 635.
+
+CONCELHO DOS MINISTROS: quando se deve reunir, e qual seja o seo objecto, 568 e seg.
+
+CONCELHOS D'INSPECÇÃO e censura constitucional: sua composição e funcções, 610 e seg.
+
+CONCELHOS TERRITORIAES: sua composição e funcções, 652.
+
+CONCILIAÇÃO (juizo de): como procede, 382 e seg.
+
+CONFEDERAÇÕES: o que sejam e suas especies, 981-987.
+
+CONFERENCIAS do monarcha com os ministros d'estado: como terão logar, 562 e seg.
+
+CONFLICTO DE JURISDICÇÃO: a quem compete decidi-lo, 458.
+
+CONFLICTOS entre as assemblèas territoriaes: como se resolvem, 638, 457, 461.
+
+CONGRESSO NACIONAL: sua composição e funcções, 236, 269 e seg. — Epochas da sua reunião, 280.
+
+CONGRESSOS DIPLOMATICOS: qual seja o seo fim e quaes devem ser as suas formalidades, 996-1003.
+
+CONSCIENCIA (liberdade de): V. Liberdade de manifestação d'opiniões, 67.
+
+CONSENTIMENTO tacito da nação: como se verifica, 22.
+
+CONSULES: suas funcções, 1007, 1008, 1011, 1020. — Seos poderes, 1021, 1022.
+
+CONTADOR MÔR: suas attribuições, 622.
+
+CONTADORES: suas attribuições, 623 e seg.
+
+CONTESTAÇÃO DA LIDE: como tem logar, 416 e seg.
+
+CONTRADITAS às testemunhas: como tem logar, 414.
+
+CONTRARIEDADE: V. Contestação.
+
+CONTRAVENÇÃO: como se qualifica, 749 e seg.
+
+CONTRIBUIÇÕES: em que differem as directas das indirectas, 706, 710. — Como se deve fazer o seo lançamento, 707-715.
+
+CONVERSAÇÃO: porque se contempla especialmente como <!-- pa:pagina 259 --> um dos modos de manifestar opiniões, 73, 74.
+
+CORÔA (perpetuidade da): o que he, 480.
+
+CORÔA (privilegios da): sua origem e decadencia, 523-527.
+
+CORPO DIPLOMATICO: V. Agentes diplomaticos.
+
+CORREIOS: V. Correspondencia.
+
+CORRESPONDENCIA (liberdade de): em que consiste, 66.
+
+CORSARIOS: o que sejam e seos inconvenientes, 935-938.
+
+CREAR direitos e deveres: como se entende, 264, 265.
+
+CREDENCIAES (cartas): o que sejam, 1021, 1022.
+
+CRIME: quando se verifica, 749 e seg.
+
+CRUZAMENTO ou alternativa de perguntas: o que he, 411.
+
+CULPA FORMADA: em que consiste, 74, § 1, 95.
+
+CULTO (liberdade de): V. Liberdade de manifestação d'opiniões, 67.
+
+CURADORES DO CIDADÃO: quando e como devem ser nomeados, 856-860.
+
+CUSTODIAS: V. Prisões.
+
+D.
+
+DEBATES E VOTAÇÕES: como se farão publicos, 309.
+
+DEBATES DO CONGRESSO: quando devem ser publicos, 389.
+
+DECRETOS DO MONARCHA: porque devem ser referendados pelos ministros d'estado, 484.
+
+DEGREDO: V. Presidios.
+
+DELICTO: quando se verifica, 748, 749.
+
+DELONGAS do processo dos presos: como se podem evitar, 109.
+
+DEMENTES: como sam impedidos de exercer seos direitos, art. 34.
+
+DEMISSÃO: como tem logar, 580 e seg.
+
+DENUNCIA ou delação sobre um simples projecto: porque he immoral, 76.
+
+DEPOIMENTO exigido pelas autoridades: como e porque he devido, 76. — Excepções da regra geral em materia de depoimento, 76, 77.
+
+DEPORTAÇÃO: V. Presidios d'expiação.
+
+DEPOSITARIOS DO CIDADÃO: como e quando devem ser nomeados, 856-860.
+
+DEPUTADO: em que caso pòde abster-se de votar, 300.
+
+DEPUTADO: quando pòde rejeitar esse mandato ou demittir-se do exercicio d'elle, 299.
+
+DEPUTADOS: como representam interesses e não individuos, 225.
+
+DEPUTADOS ao congresso nacional: quem os elege, 255.
+
+DEPUTADOS: porque devem ser escolhidos nas primeiras seis ordens de graduação, 224.
+
+DEPUTADOS: como se determina o seo numero, 226, 227.
+
+DEPUTADOS: porque devem pertencer às classes cujos interesses tem de representar, 225.
+
+DEPUTADOS: como devem assis<!-- pa:pagina 260 -->tir effectivamente à sessão e se pòde fiscalisar a sua effectiva residencia, 282.
+
+DEPUTADOS: a sua residencia continua no congresso como se pòde conciliar com os particulares interesses d'elles, 281.
+
+DEPUTADOS: porque devem ter nem mais nem menos liberdade de manifestar opiniões do que qualquer outro cidadão, 318.
+
+DEPUTADOS que quizerem fallar: como ham de pedir a palavra, e como se lhes ha de conceder, 326. — Recusando-se-lhes sem razão, como podem reclamar, 327.
+
+DESPACHO DO MONARCHA: V. Conferencias.
+
+DESPEZA e receita das divisões territoriaes: como e por quem devem ser decretadas, 704, 705, 728.
+
+DESPEZA e receita do estado: a quem compete decreta-las, 701. — Sobre que bases devem assentar, 703.
+
+DESPOTA: em que differe do tyranno, 499.
+
+DESPOTA: em que differe do monarcha absoluto, 498.
+
+DESPOTISMO E TYRANNIA: porque se consideram como degenerações, e não governos, 512.
+
+DESTERRO: V. Degredo.
+
+DESTITUIÇÃO: V. Demissão.
+
+DEVASSA: V. Averiguações.
+
+DILAÇÕES e PRAZOS judiciaes: a quem compete determina-los, 361, 387.
+
+DIPLOMATAS: V. Agentes diplomaticos.
+
+DIREITO ESTRICTO (tribunaes de) ou de equidade, 344, 345.
+
+DIREITO DAS GENTES: o que seja, 889.
+
+DIREITO PUBLICO EXTERNO: o que seja, 888.
+
+DIREITO MARITIMO: seos principios, 929, 934 e seg.
+
+DIREITO UNIVERSAL ou da rasão: V. Justo.
+
+DIREITOR DA PRISÃO: que formalidades deve preencher, 104, 105.
+
+DIREITOS: V. Contribuições.
+
+DIREITOS E DEVERES: o que sejam, 1.
+
+DIREITOS CIVIS E POLITICOS: quem os pòde exercer, 31.
+
+DIREITOS CIVIS: o que sam, 30.
+
+DIREITOS NATURAES: quaes sejam e porque se denominam assim, 9.
+
+DIREITOS POLITICOS: quaes sam, 26.
+
+DIREITOS SOCIAES: quaes sam, 10.
+
+DISCURSOS ESCRIPTOS: podem ler os deputados segundo a importancia das materias, 329.
+
+DISCUSSÃO: porque suppõe presentes todos os deputados, 297, 298.
+
+DISCUSSÃO NO CONGRESSO: como se ha de regular, 288.
+
+DISPENSA do serviço militar: quando e como pode ter logar, 828 e seg.
+
+DISPOSIÇÃO DA LEI: o que he, 13.
+
+DISSOLUÇÃO DO CONGRESSO: V. Suspensão.
+
+DISTINCÇÃO dos poderes politicos: em que consiste, 192. — Base d'essa distincção, 193.
+
+DISTRICTO (assemblèas do): como se deve regular a sua reunião, 644.
+
+DOAÇÃO: o que he, 147.
+
+DOCUMENTOS: como se ha de pro <!-- pa:pagina 261 --> ceder na sua legalisação e verificação, 415.
+
+DOMICILIO: em que consiste a utilidade de se estabelecer do modo que se propõe, 79, 80.
+
+DOMICILIO ou residencia do cidadão relativamente à situação dos tribunaes da justiça: como se entende, 454. Quando pòde ser citado a comparecer fóra do territorio de sua residencia, 455-458.
+
+DOMICILIO (escolha de): como pòde compadecer-se com a liberdade de residencia, 81.
+
+DOTAÇÕES: como se calculam, 81.
+
+DUELO: como o pòde a lei castigar a pezar da opinião, 127.
+
+DYNASTIAS REAES: como devem à nobreza a sua elevação ao trono, 518.
+
+E.
+
+EDUCAÇÃO DA MOCIDADE: como deve ser dirigida: V. Instrucção publica.
+
+ELEGER E NOMEAR: em que differem, 207.
+
+ELEGIBILIDADE (condições d') para os empregos em geral: quaes sam, 219.
+
+ELEGIVEIS para membros do congresso nacional: quem sam, 236, 237.
+
+ELEIÇÕES (processo das), 347-255.
+
+ELEIÇÕES: como se ha de verificar a sua legalidade, 259.
+
+ELEIÇÕES: diversos methodos de proceder a ellas e qual he o melhor, 245, 246.
+
+ELEIÇÕES: como se devem fazer annualmente e em determinada epocha sem inconveniente, 241-243.
+
+ELEIÇÕES NACIONAES: quem deve ter voto nellas, 215.
+
+ELEITOR do primeiro grao: que requisitos deve ter, 215.
+
+ELEITOR definitivo ou do segundo grào: que requisitos deve ter, 217.
+
+ELEITOR: não pòde abster-se d'esse exercicio quando a lei o exige, 218.
+
+ELEITOR: em que casos incorre na responsabilidade judicial, 258.
+
+ELEITORES: não pòdem dar instrucções aos eleitos e porque, 187-191.
+
+ELEITORES: porque ham de saír das dez primeiras ordens de jerarchia, 237, 238.
+
+ELEITORES do chefe do poder executivo, do regente ou vice presidente: quem sam, 239.
+
+ELEITORES dos agentes dos poderes judicial e conservador: quem sam, 240.
+
+EMANCIPAÇÃO: como deve ter lugar o processo d'ella, 37, 38.
+
+EMBARGO (recurso de): em que consiste, e em que differe dos outros recursos, 443.
+
+EMBARGO NOS NAVIOS: em que casos e com que condições se pòde pôr, 951.
+
+EMBAXADORES: sua graduação, 1011, 1016.
+
+EMBRIAGUEZ: como se comprehende debaxo da competen<!-- pa:pagina 262 -->cia da legislação criminal, 126.
+
+EMENDAS em propostas no congresso: como se devem fazer, 291.
+
+EMPREGADOS NAS PRISÕES: a que responsabilidade sam subjeitos, 106.
+
+EMPREGO PUBLICO: em que casos o cidadão pòde rejeitar, 113, 114.
+
+EMPREGOS subjeitos a eleição: quaes sam, 211.
+
+ENCARREGADOS DE NEGOCIOS: sua graduação, 1011, 1016.
+
+ENVENENAR as aguas e comidas: V. Hostilidades illicitas.
+
+EPIDEMIAS: V. Hostilidades illicitas.
+
+ENVIADOS: sua gradação, 1011, 1017, 1018.
+
+ESCOLAS: sua organisação: V. Instrucção publica.
+
+ESCOLAS das artes e officios: como se podem ligar à repartição das obras publicas, 698.
+
+ESPECIES CIRCULANTES: V. Moeda.
+
+ESTABELECIMENTOS INSALUBRES: porque se consideram como attentados indirectos contra a segurança pessoal, 135.
+
+ESTADISTICA (junta suprema de): sua organisação e attribuições, 850-854.
+
+ESTADO CIVIL (registro do): V. Classificação dos cidadãos.
+
+ESTADO SOCIAL: como leva vantagem ao barbaro ou selvagem, 23.
+
+ESTADOS (tres): quaes sejam, 44.
+
+ESTRANGEIRO: em que caso se lhe pode prohibir a residencia, art. 43.
+
+ESTRANGEIROS: como podem ser admittidos ao exercicio do poder supremo sem quebra do melindre nacional, 232, 233, 539, 540.
+
+ESTRANGEIROS: como podem ser julgadas as pendencias que entre si tiverem pelos tribunaes do paiz, 900-905.
+
+ESTUDO: V. Instrucção publica.
+
+ESTYLO DIDACTICO: como o legislador o deve evitar, 19.
+
+ESTYLO do legislador e do jurisconsulto: em que differem, 17, 18.
+
+ESTYLO e redacção da lei: qual deve ser, 16.
+
+EXECUTIVO (poder): objectos da sua competencia, 693.
+
+EXEMPÇÕES do serviço militar: quando e como podem ter logar, 828 e seg.
+
+EXERCITO (junta suprema de): sua organisação e attribuições, 824.
+
+EXERCITO: qual deve ser a sua organisação, 825-841.
+
+EXPEDIENTE GERAL: V. Secretaria d'estado, 557.
+
+EXPORTAÇÃO (premios de): como se devem considerar, 676.
+
+EXPROPRIAÇÃO por negligencia ou abuso do proprietario: quando tem logar, 671.
+
+EXPROPRIAÇÃO: como e quando pode ter logar, 173 e seg., 178-181.
+
+EXPULSÃO: V. Remoção, 420, § 9 e seg.
+
+EXTRADIÇÃO DOS REFUGIADOS: como e quando he licita, 899-904.
+
+<!-- pa:pagina 263 -->
+
+F.
+
+FACULDADES intellectuaes do homem (ataques contra as): como pode a lei definir, 128.
+
+FALSIDADE DA TESTEMUNHA: V. Perjurio.
+
+FAMILIAS (subsistencia das): como se pode prover a ella, 151 e seg.
+
+FAZENDA PUBLICA: sua fiscalisação, 721-726.
+
+FAZENDA: modo da sua administração, 716-733.
+
+FAZENDA (junta suprema de): sua composição e attribuições, 700 e seg.
+
+FIADORES: V. Abonadores.
+
+FIANÇA à prisão: como pode ter logar, 98.
+
+FIDELIDADE ao rei e obediencia à lei: porque he uma inversão da ordem natural das ideas, 502.
+
+FILHOS-FAMILIAS: como se deve prover à sua subsistencia e educação, 51 e seg.
+
+FISCAES: V. Regedores.
+
+FORÇA ARMADA: V. Exercito.
+
+FORÇAS ESTRANGEIRAS (entrada de): a quem compete permitti-la, 607, § 5.
+
+FORMALIDADES indispensaveis na prisão de qualquer individuo, 94-97.
+
+FRONTEIRAS DOS ESTADOS: como se devem fixar, 910-916.
+
+FUNCCIONARIOS: V. Empregados.
+
+G.
+
+GARANTIAS da liberdade individual contra os abusos do poder discrecionario: quaes sam, 93.
+
+GARANTIAS LEGAES: como se mantem no systema constitucional, 322-323.
+
+GARANTIAS INDIVIDUAES: porque não pode o congresso suspende-las, 321.
+
+GARANTIAS PRINCIPAES contra a usurpação do poder supremo: quaes sam, 53.
+
+GARANTIAS: como as concedem os gremios cadastriaes aos seos membros, 865, 881, 882.
+
+GARANTIAS SUBSIDIARIAS: em que consistem, 855.
+
+GOVERNADOR DA PROVINCIA: quaes sam suas funcções, 633.
+
+GOVERNADORES dos districtos, municipalidades e bairros: porque sam designados pelos eleitores e não pelo monarcha, 650, 651.
+
+GOVERNADORES das divisões territoriaes: quem os deve nomear, 650.
+
+GOVERNO, suas differentes formas e condições essenciaes: qual das formas merece a preferencia, 466-469, 470.
+
+GOVERNO: elementos de que se compõe, 472.
+
+GOVERNO; sua divisão em direcção e execução, 472. — Porque a direcção não pode pertencer senão a uma sò pessoa, 473.
+
+GOVERNO (systema, ou pensamento do): em que consiste, 473.
+
+<!-- pa:pagina 264 -->
+
+GOVERNO ELECTIVO: rasões pro e contra, 527-529.
+
+GOVERNO DE DIREITO: em que differe do de facto, 500-502.
+
+GOVERNO LEGITIMO: V. Governo de direito.
+
+GOVERNO: seo andamento durante a suspensão do ministerio, 585-587.
+
+GOVERNO: como exerce o poder conservador.
+
+GRAÇA (direito de fazer graça ou d'agraciar os condemnados da justiça): como he opposto aos principios da jurisprudencia constitucional, 781-784.
+
+GRADUAÇÃO: porque he uma das condições da candidatura, 220. Excepção da regra, 221.
+
+GRADUAÇÕES MILITARES: sua relação com as graduações civis, 835.
+
+GREMIOS INDUSTRIAES: sua natureza, seos fins e sua organisação, 864-888.
+
+GREMIOS INDUSTRIAES: sua utilidade para o lançamento e contrapeso dos impostos, 712-715.
+
+GREMIOS ou collegios industriaes: que influencia podem ter no progresso da industria nacional, 677.
+
+GUERRA: quaes sejam os direitos e os deveres das nações durante a guerra, 919, 967. — Como so tem logar entre os governos e não entre as nações, 919, 924, 925, 928.
+
+H.
+
+HOMEM: he o mais precioso de todos os elementos da riqueza nacional, 661.
+
+HONRAS concedidas aos agentes diplomaticos: quaes sejam e d'onde derivam, 1013-1015, 1037.
+
+HOSPITALIDADE: como he devida ao estrangeiro, 43.
+
+HOSTILIDADES: porque se devem limitar aos meios de guerra do governo inimigo, 926 e seg.
+
+HOSTILIDADES ILLICITAS: quaes sejam, 947 e seg.
+
+I.
+
+IGNORANCIA DE DIREITO: porque se deve entender quando ella realmente se verifica, 375, 376.
+
+IMPEDIDOS (cidadãos): quaes sam, 33.
+
+IMPEDIMENTO voluntario para o exercicio dos seos direitos: quando tem logar, 40.
+
+IMPEDIMENTO para o exercicio de direitos, como pena: que fundamento tem, 39.
+
+IMPOSTOS: V. Contribuições.
+
+INCENDIOS: V. Hostilidades illicitas.
+
+INDEMNISAÇÃO de expropriações por utilidade publica: como se deve determinar, 174 e seg. 680.
+
+INDEPENDENCIA dos poderes po <!-- pa:pagina 265 --> liticos: como se entende, 196.
+
+INDEPENDENCIA: em que differe da irresponsabilidade, 197.
+
+INDEPENDENCIA DAS NAÇÕES: em que consiste, 892, 893.
+
+INDISSOLUBILIDADE DO MATRIMONIO: como deve ser considerada por direito civil, 117.
+
+INDUSTRIA (liberdade de): em que consiste, 118.
+
+INDUSTRIA NACIONAL: não precisa ser protegida com sacrificio da concorrencia estrangeira, 665.
+
+INDUSTRIA NACIONAL: como não se prejudica com a livre entrada dos productos estrangeiros, 678.
+
+INFRACÇÕES do regimento do congresso: como se avalia a gravidade d'ellas, 324.
+
+INICIATIVA dos projectos em congresso: a quem compete, 293.
+
+INJURIAS, LIBELLOS DIFFAMATORIOS: porque não pode a lei formular estes delictos, 130.
+
+INQUIRIÇÃO DE TESTEMUNHAS: como pode ter logar no processo de conciliação, 384.
+
+INSPECÇÃO sobre todos os poderes politicos: que autoridade a exerce privativamente, 604-605.
+
+INSPECÇÃO DO EXERCITO: como e por quem deve ser exercida, 837-839.
+
+INSPECÇÃO DA SAUDE: como se pode compadecer com a liberdade d'industria, 817.
+
+INSTRUCÇÃO PUBLICA (junta suprema de): sua composição e attribuições, 791-814.
+
+INSTRUCÇÃO PUBLICA: atè que ponto he da competencia do governo, 793, 814.
+
+INTENÇÃO CULPAVEL DO RÈO: como se pode qualificar, 335.
+
+INTERESSES GERAES E PARTICULARES: como se devem contemplar na discussão de qualquer projecto de lei, 267, 268.
+
+INTERPRETE: quaes sam suas funcções, 365.
+
+INTERVENÇÃO estrangeira nas dissensões internas: em que casos he licita, 895-896.
+
+INUNDAÇÕES: V. Hostilidades illicitas.
+
+INVIOLABILIDADE DO MONARCHA: V. Irresponsabilidade.
+
+IRRESPONSABILIDADE DO MONARCHA: seo fundamento e sua incompatibilidade com o systema constitucional, 482, 487.
+
+J.
+
+JERARCHIA ADMINISTRATIVA: como he necessaria e em que consiste, 45.
+
+JERARCHIA CIVIL: como se ajusta com a administrativa, 46.
+
+JERARCHIA JUDICIAL: em que principios deve assentar, 448.
+
+JOGO (casas de): por que principios se ha de regular sua prohibição, 137, 138.
+
+JUIZES: quem sam neste systema, 339.
+
+JUIZES (nomeação dos): quando tem logar, e como se deve fazer, 377.
+
+<!-- pa:pagina 266 -->
+
+JUIZES DESIGNADOS PELA SORTE: quando podem ser recusados pelas partes, 381.
+
+JUIZES DE DIREITO: porque he errado o principio em que se funda essa instituição, 434.
+
+JUIZES: como e quando podem ser recusados, 856-880.
+
+JUIZO DE CONCILIAÇÃO: como procede.
+
+JUIZOS D'EQUIDADE: porque se dà este nome às decisões por via do jury, 343.
+
+JUNTAS ADMINISTRATIVAS: como se pode determinar o seo numero, 545.
+
+JUNTAS ADMINISTRATIVAS: suas attribuições, 546-550. — Como deve ser a sua organisação, 551.
+
+JUNTAS ADMINISTRATIVAS: que influencia podem ter na reforma e progresso social, 677.
+
+JUNTAS DE PROVINCIA: em que proporção se devem estabelecer, 636.
+
+JUNTAS (sessões das): como devem ser publicas, 553.
+
+JURISDICÇÃO VOLUNTARIA E CONTENCIOSA: o que sam, 337, 338.
+
+JURISDICÇÃO DO JURY: porque deve ser prorogada expressamente depois da conciliação, 388.
+
+JURY: o que he, 349.
+
+JURY: quaes sam as causas da sua competencia, 349, 350.
+
+JURY: julga do facto e da intenção, 435.
+
+JURY GERAL E ESPECIAL: em que differem, 350, 351.
+
+JURY: qual he a forma de suas deliberações, 419; — porque em sala separada, 420-424.
+
+JURY: como pode ser informado da disposição das leis e qual he o processo de sua deliberação, 432.
+
+JURY (opinião do) depois de fechado o debate: como se deve formar, 431.
+
+JURY: como pode adiar a sua deliberação, 428.
+
+JURY: como he subjeito a responsabilidade, 427.
+
+JUSTIÇA (junta suprema da): sua composição e attribuições, 734, 735.
+
+JUSTO (lei do): o que he, 2.
+
+L.
+
+LAGOS, e mares adjacentes: como se deve regular o seo uso entre as nações, 315.
+
+LEGISLATIVO (poder): objectos da sua competencia, 693.
+
+LEI DO ESTADO no systema constitucional: o que he e em que se distingue das decisões administrativas e judiciaes, 261-263.
+
+LEI ESCURA: como se qualifica tal, e como deve proceder o congresso nesse caso, 285-287.
+
+LEI: quando se deve presumir publicada, 331.
+
+LEI SALICA: seos motivos, e objecções que contra ella se fazem, 537, 538.
+
+LEIS CIVIS: o que sam, 29.
+
+LEIS CONSTITUCIONAES: o que sam, 25.
+
+<!-- pa:pagina 267 -->
+
+LEIS FUNDAMENTAES: o que sam, 24.
+
+LEIS ORGANICAS: o que sam, 27.
+
+LEIS POSITIVAS: quaes sejam, e porque se lhes dà este nome, 12.
+
+LEIS POSITIVAS: não se devem abolir sem mudar ao mesmo tempo o systema de organisação social, 678.
+
+LEIS REGULAMENTARES: o que sam, 28.
+
+LEIS SOCIAES: o que sam, 15.
+
+LIBERDADE INDIVIDUAL: em que consiste, 65.
+
+LIBERDADES PUBLICAS: correm perigo quando se confia a um individuo physico ou moral o exercicio de dois poderes politicos na sua plenitude, 193, 194.
+
+LICENÇAS DO SERVIÇO MILITAR: como e quando se podem conceder, 831 e seg.
+
+LIMITES ou fronteiras entre dois estados: como se podem determinar, 910, 912.
+
+LOUCOS: como sam impedidos de exercer direitos, 34.
+
+M.
+
+MAIORIA LEGAL DE VOTOS: o que he, 294.
+
+MAIORIDADE: por que principio se deve regular, 36.
+
+MANDATO especial das partes: como se confere ao jury, 348.
+
+MANDATO GERAL: porque he necessario para a legitimidade do juiz, e como se confere, 346, 347.
+
+MANIFESTAÇÃO DAS OPINIÕES: quanto ao modo sò por si não pode ser considerada como delicto, mas como circunstancia aggravante do delicto se existir, 72.
+
+MANIFESTAÇÃO de pensamentos e opiniões: em que consiste, 67. — Differença entre opiniões a cerca de doutrina, ou conceito de determinada pessoa, 68. — Limites d'esta liberdade de opiniões, em pontos de doutrina, 89; — e quanto ao conceito sobre determinadas pessoas, 70, 71.
+
+MANIFESTOS DE GUERRA: quando sam precisos, 923.
+
+MARECHAL GENERAL: suas attribuições, 625, 837-839.
+
+MARECHAL GENERAL (mesa do): como deve ser organisada, 626.
+
+MARINHA (junta suprema da): sua organisação e attribuições, 844, 845.
+
+MARINHA MERCANTE: como se pode reünir em um sò corpo com a de guerra, 846, 847.
+
+MATRICULA DOS CIDADÃOS: como se pode satisfazer a esta condição, 44.
+
+MATRIMONIO (perpetuidade do): V. Obrigações perpetuas.
+
+MATTAS E BOSQUES: porque requerem uma vigilancia especial, 675-677.
+
+MAXIMO DE PENA: porque se costuma fixar, 433.
+
+MEDIAÇÃO ESTRANGEIRA nas discussões internas: em que casos he licita, 895, 896.
+
+MEDICOS: como sam considera<!-- pa:pagina 268 -->dos na qualidade de funccionarios publicos, 817, 820-822.
+
+MENORES: como e quando sam impedidos, 35.
+
+MESAS DOS CONCELHOS D'INSPECÇÃO: sua composição e funcções.
+
+MINAS (junta suprema de): como deve ser organisada, 688. — Attribuições d'esta junta, 689.
+
+MINERAÇÃO (trabalhos de): como vieram a fazer parte da administração publica, 683.
+
+MINIMO DE CASTIGO: porque não se pòde fixar, 433.
+
+MINISTERIO PUBLICO: o que he, 356-359, nota.
+
+MINISTERIO PUBLICO: não attendendo ao requerimento de um cidadão, a quem pode este recorrer, 537.
+
+MINISTERIO: como deve ser dividido, 555. — E em que principios assenta essa divisão, 556.
+
+MINISTRO (primeiro) ou presidente do concelho dos ministros: porque he uma instituição incompativel com as attribuições da realeza, 488, 451, 453.
+
+MINISTRO e subministros d'estado: como devem ser nomeados, 575.
+
+MINISTRO D'ESTADO: como e quando incorrem demissão, 580, 581.
+
+MINISTRO D'ESTADO (demissão de) por haver perdido a confiança do monarcha: como deve ter logar, 581.
+
+MINISTROS: como tem lugar as suas conferencias com o monarcha, 562-564.
+
+MINISTROS: como exercem suas attribuições, 559; — como recebem as ordens do monarcha, e como as transmittem aos subalternos, 560, 561.
+
+MINISTROS D'ESTADO: como devem proceder em materia de fazenda, 716, 721, 727, 729.
+
+MINISTROS D'ESTADO: quando e como sam responsaveis, 577-582.
+
+MINISTROS D'ESTADO: porque tem responsabilidade solidaria, 583.
+
+MOEDAS D'OIRO E PRATA: não devem ter preço fixo, 717-719.
+
+MONARCHA, ou chefe do poder executivo, quem he, 473.
+
+MONARCHA ACTUAL: como lhe pode ser revogado o seo mandado a elle e a sua dynastia, 503, 504.
+
+MONARCHA: quando se deve declarar de maioridade, 530.
+
+MONARCHA DE FACTO: como pode tornar legitima a destituição do antigo, 508-511.
+
+MONARCHA: por que modo pode ser revogado o seo mandato, 505.
+
+MONARCHA (irresponsabilidade do), 481. — Como he consequencia da perpetuidade da coroa, 482.
+
+MONARCHA: a sua destituição não pode considerar-se completa e legitima sem o consentimento nacional, 508.
+
+MONARCHA: quando pode a autoridade judicial proferir a sua destituição nas monarchias aristocraticas, e quando nas democraticas, 506.
+
+MONARCHA (actos do) não revestidos da referenda e for <!-- pa:pagina 269 --> malidades legaes: como se devem considerar, 485, 486.
+
+MONARCHIA: o que he, 476.
+
+MONARCHIA ABSOLUTA: o que he, 497.
+
+MONARCHIA ARISTOCRATICA: o que he, 476; — porque he incompativel com o systema representativo, 494; — porque se tem ahi adoptado a segunda camara, 272, 273.
+
+MONARCHIA DEMOCRATICA: o que he, 474.
+
+MONARCHIA ELECTIVA: o que he, 477.
+
+MONARCHIA HEREDITARIA: o que he, 478.
+
+MONARCHIA REPRESENTATIVA: o que he, 479.
+
+MORGADOS (instituição dos): o que he, 514. — Porque he essencial à conservação da nobreza, 515: como devem extinguir-se com o progresso da industria, 521.
+
+MORTE (pena de): por que rasão deve ser abolida, 772-780; 790, 791.
+
+N.
+
+NACIONAL E ESTRANGEIRO: que differença tem quanto ao exercicio dos direitos, 41.
+
+NAÇÕES LIMITROPHES: como se pode verificar a reunião dos dois governos no mesmo monarcha, 539, 542.
+
+NATURALISAÇÃO: em que consiste, 42.
+
+NATURALISAR-SE em paiz estrangeiro: quando faz perder os direitos politicos, 86-89.
+
+NAUFRAGIOS: o que se deve observar a respeito dos objectos naufragados, 910-911.
+
+NAVEGAÇÃO (liberdade da): como he garantida.
+
+NAVIOS: como se pode verificar a sua nacionalidade, 939-942.
+
+NEGOCIAÇÕES: como se devem conduzir, 968, 988-1003.
+
+NEUTRALIDADE: direitos et deveres das nações neutras, 950 e seg.
+
+NOBREZA (instituição da): como serve de garantia contra as invasões da corôa, 516.
+
+NOBREZA (a abolição dos privilegios da): como influe nos privilegios da corôa, 523, 524.
+
+NOMEAÇÃO para os empregos do poder executivo: quem a deve fazer, 213, 214.
+
+NOTAS VERBAES: o que sam, 995.
+
+O.
+
+OBRAS PUBLICAS: como podem servir de escolas das artes e officios, 698.
+
+OBRAS PUBLICAS: como offerecem empregos aos obreiros desoccupados e aos vadios, 637, 638.
+
+OBRAS PUBLICAS: à quem com<!-- pa:pagina 270 -->pete a sua proposta em congresso, 634.
+
+OBRAS PUBLICAS: quantos sam os methodos da sua execução, e qual d'elles merece a preferencia, 695, 696.
+
+OBRAS PUBLICAS (junta das): como deve ser organisada, 690.
+
+OBRIGAÇÕES pessoaes perpetuas: porque sam illicitas, 115-117.
+
+OCCUPAÇÃO: como pode conferir direito de propriedade, 160, 161.
+
+OCCUPANTE: deve exercer effectivamente os direitos inherentes à idea de propriedade, 162.
+
+OFFICIAES DE JUIZO: como e quando podem ser recusados preventivamente, 856-860.
+
+OFFICIAES DO TRIBUNAL: quem sam, 339, 340.
+
+OLIGARCHIA: o que he, 468, e nota 1.
+
+OPERARIOS: como se lhes pode assignar trabalho sem offender a sua liberdade nem a dos proprietarios, 674.
+
+ORÇAMENTO da receita e despesa: a quem compete decreta-lo, 701. — Quaes devem ser as suas bases, 703.
+
+ORDEM do dia para as deliberações do congresso: como se deve determinar, 284.
+
+P.
+
+PACTO SOCIAL: o que he, 21.
+
+PAES: sua autoridade sobre a educação dos filhos, 795 e seg.
+
+PAPEIS DE BORDO: o que sejam, 940.
+
+PAPEL-MOEDA: como deve ser considerado, 723.
+
+PASSAPORTES: como se podem supprir, 81-83.
+
+PATENTES: V. Cartas patentes.
+
+PEJO (ataques contra o): porque sam vagamente definidos pelos legisladores, 129.
+
+PENA: valor d'esta expressão, sua natureza e seo fim, 736-738; — como e por quem pode ser calculada, 749, 750.
+
+PENA (maximo de): em que sentido se pode fixar, 433, 779 e seg.
+
+PENA DE MORTE: por que razão deve ser abolida, 772-780, 790, 791.
+
+PENITENCIARIAS: seos fins e sua organisação, 738-757.
+
+PENSAMENTO DO GOVERNO: como sò pertence ao monarcha, 484.
+
+PENSIONARIOS: como devem ser pagos, 59.
+
+PERDÃO (direito de): como he opposto aos principios da jurisprudencia constitucional, 782-784.
+
+PERGUNTAS AS TESTEMUNHAS: como se devem fazer, 408 e seg.
+
+PERJURIO: em que consiste, 403-407.
+
+PETIÇÃO (direito de): em que consiste, e como se deve regular o seo caso, 595-598.
+
+PIRATAS: o que sejam e como devem ser tractados, 945, 958.
+
+<!-- pa:pagina 271 -->
+
+PODER ADMINISTRATIVO: em que differe do executivo, 544.
+
+PODER CONSERVADOR: suas attribuições, 593; — a quem pertence o exercicio d'este poder, 594.
+
+PODER CONSERVADOR que exercem os eleitores: em que consiste, 606.
+
+PODER CONSERVADOR que compete ao congresso nacional: em que consiste, 607.
+
+PODER CONSERVADOR que compete ao supremo poder executivo: em que consiste, 609.
+
+PODER CONSERVADOR que compete aos tribunaes: em que consiste, 608.
+
+PODER DISCRECIONARIO do congresso: quando tem logar, 320.
+
+PODER ELEITORAL: em que consiste, 206.
+
+PODER EXECUTIVO: em que consiste, 264; — sua organisação, 465; — condições que lhe sam particulares, 472.
+
+PODER EXECUTIVO: como exerce as suas funcções, 543.
+
+PODER JUDICIAL: qual he o seo objecto, 332.
+
+PODER LEGISLATIVO: o que he, 260.
+
+PODER LEGISLATIVO (exercicio do): a quem pertence, 266.
+
+PODER LEGISLATIVO: como deve ser organisado, 269-271.
+
+PODERES dos membros do congresso (verificação dos): por quem e como se deve fazer, 259 e seg.
+
+PODERES POLITICOS: quaes sam, 182.
+
+PODERES POLITICOS: sua origem, 183.
+
+PODERES POLITICOS: condições que lhes sam communs, 47.
+
+PODERES POLITICOS: V. Direitos politicos.
+
+POSSE DE BOA FÈ: quando se verifica, 167.
+
+POSTOS MILITARES: como se devem prover, 842, 843.
+
+POVO: que figura faz durante as luttas da nobreza com a corôa, 519.
+
+PRECEDENCIA entre os diplomaticos: como se pode regular, 1036.
+
+PREÇOS: quando e como se podem taxar, 823.
+
+PREDIOS (administração dos): como deve ser considerada, 672. — Interessados nesta administração: quem sam, ibidem. — Lucros e perdas: como se devem repartir entre os interessados, 673.
+
+PRESAS MARITIMAS: como se deve proceder a seo respeito, 943, 944, 953 e seg.
+
+PRESCRIPÇÃO entre nações: como pode ter logar, 918.
+
+PRESCRIPÇÃO: em que consiste o seo fundamento, 164, 165.
+
+PRESIDENTE do congresso: quem o deve nomear, 283.
+
+PRESIDENTE do concelho dos ministros: quem deve ser, 574. V. Ministro (primeiro).
+
+PRESIDENTE DO JURY: quem o nomea, 431.
+
+PRESIDENTE do tribunal de justiça: quaes sam suas attribuições, 361.
+
+PRESIDENTES das juntas supremas: quem sam, 552.
+
+PRESIDIO D'EXPIAÇÃO dos delictos e crimes; sua organisação, 733, 756-769.
+
+PRESOS: como devem ser tratados durante a sua detenção, 107.
+
+<!-- pa:pagina 272 -->
+
+PRISÃO OU CARCERE: como alli deve haver separação dos detidos e por que principios se deve regular, 100-103.
+
+PRISÃO ARBITRARIA: como pode ser prevenida, 93.
+
+PRISÃO por medida de segurança, quando pòde o governo manda-la fazer, 92.
+
+PRISÃO a requerimento de parte: como se pode verificar, 98.
+
+PRISÃO em flagrante delicto: como pode ter logar, 98.
+
+PRISIONEIROS de guerra: como devem ser tratados, 944-946.
+
+PRISÕES: como e por quem se deve fixar a sua inspecção, 750-755, 770, 771.
+
+PRISÕES ILLEGAES: como podem ser contadas entre os attaques contra a segurança pessoal, 131.
+
+PRIVILEGIO: porque he de sua natureza corromper os privilegiados, 520.
+
+PRIVILEGIOS concedidos aos agentes diplomaticos: quaes sejam e qual a sua origem, 1038-1048.
+
+PROCESSO JUDICIAL: seos actos principaes, 369.
+
+PROCESSO (ordem do) depois do depoimento das testemunhas: qual he, 412.
+
+PROCESSO (ordem do) depois das provas: qual he, 416.
+
+PROCESSO de conciliação: porque não deve ser tão publico como o definitivo, 386.
+
+PROCESSO (ordem do) depois da conciliação: qual he, 387.
+
+PROCESSO no recurso de aggravo: qual he a sua ordem, 444.
+
+PROCESSO VERBAL: o que deve conter, 311.
+
+PROCURADOR: como representa o seo constituinte, 185.
+
+PROCURADOR particular e mandatario de nação: em que differem, 186.
+
+PROCURADOR: porque se diz ter logar nas causas civeis e crimes, 372-374.
+
+PROCURADOR geral da justiça: V. Ministerio publico.
+
+PROCURADORES das partes: quaes sam suas funcções, 366.
+
+PROFESSORES: quem o pode ser, 792.
+
+PROFESSORES das escolas do estado: como se faz a sua nomeação, 812-814.
+
+PROFISSÕES: sua classificação, 44.
+
+PROJECTOS emanados do congresso: como se ham de apresentar ao monarcha, 306.
+
+PROJECTOS de lei da parte do governo: como ham de ser apresentados ao congresso, 307.
+
+PROJECTOS e contra-projectos quando concorrem: como se deve proceder, 295.
+
+PROLETARIOS: o que sam, 519, nota 1.
+
+PROMOÇÕES das diversas jerarchias: como se devem fazer, 47.
+
+PROMOÇÕES: quaes pertencem ao governo e quaes à nação, 49, 842.
+
+PROMULGAÇÃO DAS LEIS: como se deve fazer, 330.
+
+PROPOSTAS no congresso nacional: em que ordem se ham de apresentar, 284.
+
+PROPOSTAS EM CONGRESSO: a quem compete a iniciativa, 693.
+
+PROPRIEDADE (direito de): em que consiste e porque se distingue em real e pessoal, 140, 141. — Por quantos modos se pòde dispor dos ob <!-- pa:pagina 273 --> jectos de propriedade e por que modos se pode adquirir a propriedade, 142, 143.
+
+PROPRIEDADE PARTICULAR: como deve ser respeitada pelas forças inimigas, 226 e seg.
+
+PROPRIEDADE TERRITORIAL: em que consiste a sua especialidade, 770, 908-918. — Qual seja a sua origem e natureza, 171. — Como se pode perder, 173 e seg.
+
+PROPRIETARIO DE UM TERRENO: como pode ser demittido, e com que condições, 680; como pode ser indemnisado, ibid.
+
+PROPRIETARIO EXPROPRIADO: por quem deve ser substituido, 687.
+
+PROPRIETARIOS DE TERRAS: sua qualificação, 172, 173.
+
+PROTOCOLO das sessões do congresso: o que deve conter, 310.
+
+PROTOCOLO do conselho dos ministros: como se deve publicar, 572 e 573.
+
+PROTOCOLOS das conferencias dos ministros com o monarcha: quem o deve redigir, 565, e porque os devem enviar uns aos outros, ibid.
+
+PROVAS judiciaes e extra-judiciaes: como devem ser avaliadas pelo jury, 354, 355.
+
+PUBLICIDADE do voto nas decisões: como previne a corrupção e seducções, 256.
+
+R.
+
+RAINHAS: V. Lei salica.
+
+RASÃO DA LEI: o que he, 14.
+
+REALEZA (actos de): quaes sam, 483.
+
+RECOMPENSAS: porque se não attribue ao poder executivo o direito de as conceder, 208, 209.
+
+RECOMPENSAS: em que casos devem cessar e a quem pertence esta decisão, 210.
+
+RECRUTAS DO EXERCITO: como e em que epocha se devem formar, 829.
+
+RECURSOS: quaes competem às partes quando se sintam lesadas na sentença, 440.
+
+RECURSOS contra os tribunaes superiores da commarca: perante quem se devem interpor, 456.
+
+RECUSAÇÃO DE JUIZES: como pode ter logar, 857.
+
+RECUSAÇÃO DE TESTEMUNHAS: como pode ter logar, 400, 857.
+
+REFERENDA DOS MINISTROS: como he indispensavel nos decretos reaes, 484.
+
+REFUGIADOS: seos direitos e deveres, 143, 899-905.
+
+REGEDOR MOR: quem o deve substituir em seus impedimentos, 617.
+
+REGEDORIA MOR (meza da): como deve ser organisada, 615. — Funcções de seos membros quaes sam, 616.
+
+REGENCIA (abusos da) na menoridade do monarcha: porque sam menos de recear nas monarchias representativas, e como se previnem, 351, 352.
+
+REGENCIA: a quem compete durante a menoridade do monarcha, 532. — Diversos systemas, 534.
+
+<!-- pa:pagina 274 -->
+
+REGENTE: porque deve ser inamovivel durante a menoridade nas monarchias aristocraticas, 335. — E porque deve gozar do privilegio da irresponsabilidade e do veto, 536.
+
+REGENTE: como depende de novas eleições para ser mantido à frente do governo, 234. — Porque se restringe esta escolha às duas primeiras ordens de jerarchia, 231.
+
+REGULAMENTOS: como se decretam, 263, 550, § 2.
+
+REINAR E GOVERNAR: como se entende, 489, 490.
+
+RELIGIÃO (liberdade de): V. Manifestação d'opiniões, 67.
+
+RENDAS DE TERRAS: sua origem e natureza, 177. — Seo resgate, 178-181.
+
+RENDIMENTO dos funccionarios: como se deve fixar, 50.
+
+REO ABSOLVIDO: como pode tornar a ser accusado pelo mesmo delicto, 438, 439.
+
+REO AUSENTE: como he representado, 372 e seg.
+
+REO DECLARADO INNOCENTE: que direito tem contra o queixoso, 436 e seg.
+
+REO, SUA INTENÇÃO: quando se pode dizer culpavel, 335.
+
+REO (absolvição do): seos effeitos, 436.
+
+REPRESENTANTES de cada um dos estados do commercio, industria, e serviço publico: como se deve determinar o seo numero, 226.
+
+RESGATE DE PENSÕES E SERVIDÕES: como se deve verificar.
+
+RESIDENCIA E DOMICILIO: em que differem, 79.
+
+RESIDENCIA (liberdade de): em que consiste, 78.
+
+RESIDENCIA (liberdade de): como pode ser limitada, 91, 110-112.
+
+RESIDENCIA em paiz estrangeiro: quando faz perder os direitos civis e politicos do cidadão, 85.
+
+RESIDENTES: sua graduação, 1011-1019.
+
+RESISTENCIA LEGAL: em que consiste e como deve ter logar, 599, 601.
+
+RESPONSABILIDADE legal e moral: em que differem, 197.
+
+RESPONSABILIDADE LEGAL: como se verifica, 198.
+
+RESPONSABILIDADE LEGAL: suas diversas sortes e meio de se fazer effectiva, 202, 204, 205.
+
+RESPONSABILIDADE MORAL: como se verifica, 201.
+
+RESPONSABILIDADE dos deputados: em que casos se verifica, 317.
+
+RESPONSABILIDADE da maioria do congresso: quando tem logar e porque, 319, 320.
+
+RESPONSABILIDADE perante as autoridades judiciaes: quando se verifica, 199.
+
+RESPONSABILIDADE no tribunal da opinião publica: como se verifica, 200.
+
+RIOS, lagoas e mares adjacentes: como se deve regular o seo uso entre as nações, 915.
+
+<!-- pa:pagina 275 -->
+
+S.
+
+SALARIOS: quando e como se podem taxar, 823.
+
+SANCÇÃO: o que he, 15.
+
+SANCÇÃO DA LEI: como se deve determinar, 20.
+
+SAQUES DOS POVOAÇÕES: V. Hostilidades illicitas.
+
+SAUDE PUBLICA (junta suprema da): sua organisação e attribuições, 815-823.
+
+SECÇÕES (trabalho das): como se ha de regular, 289-291.
+
+SECRETARIA D'ESTADO: qual deve ser a sua organisação, 557, 558.
+
+SECRETARIO DO JUDICIAL: quaes sam suas funcções, 363; — porque deve acompanhar o jury, 422.
+
+SEGURANÇA PESSOAL (direito de): em que consiste, 119, 120.
+
+SEGURO MUTUO: como se verifica, nos gremios industriaes, 875-878.
+
+SELVAGENS: como lhes compete o direito de propriedade territorial, 917.
+
+SEPARAÇÃO DOS POVOS: como se pode fazer, 894-896.
+
+SERVIÇO MILITAR: V. Exercito.
+
+SERVIDÕES: porque se contam entre os attentados indirectos contra a segurança pessoal, 134.
+
+SESSÕES DO CONGRESSO: como devem ser publicas, 308.
+
+SESSÕES RESERVADAS: porque em regra não devem ter logar, 315-316.
+
+SOBERANIA DAS NAÇÕES: em que consiste, 892-893.
+
+SOCIEDADE CIVIL: como, e para que fim se formou, 7.
+
+SOLICITADOR DA JUSTIÇA: quaes sam suas funcções, 364.
+
+SORTEAMENTO DOS JUIZES: quando tem logar e como se deve fazer, 378-380.
+
+SUBLEVAÇÃO e suborno dos vassallos do inimigo: V. Hostilidades illicitas.
+
+SUBMINISTROS D'ESTADO permanentes: porque se julgam necessarios, 576.
+
+SUBMINISTROS D'ESTADO: porque não podem substituir os ministros que estiverem em processo, 584.
+
+SUBSISTENCIAS E VIVERES (superintendencia de): que investigação deve fazer e para que fim, 659-660.
+
+SUSPENSÃO dos empregados publicos: como pode ter lugar, 199, 609, § 2.
+
+SUSPENSÃO DO CONGRESSO: como pode ter logar, 609, §§ 4 e seg.
+
+T.
+
+TACHYGRAPHOS PUBLICOS: como fazem parte da chancellaria mor, 314.
+
+TACHYGRAPHOS: porque devem assistir às deliberações do jury, 423.
+
+TAXAS DOS PREÇOS: quando e como se podem fixar, 823.
+
+TECHNOLOGIA: V. Artes e officios.
+
+TENÇAS: qual he a base do seo arbitramento, 52.
+
+<!-- pa:pagina 276 -->
+
+TENÇAS das familias de cidadãos não funccionarios: como se devem providenciar, 54, 58.
+
+TENÇAS da mulher e dos filhos: como as administra o chefe de familia, 62. — Em que caso o pae de familia perde o direito de as administrar, 63.
+
+TENÇAS DAS VIUVAS: como se deve fazer o seo assentamento provisorio, 57, 58.
+
+TERMOS PROBATORIOS: como se devem assignar, 392.
+
+TERRITORIO (occupação de) pelo estrangeiro: como pode ter logar a respeito dos naturaes, 917.
+
+TESTAMENTEIRO DO CIDADÃO: como deve ser nomeado preventivamente, 856-860.
+
+TESTAR (direito de): em que principios se funda, 169.
+
+TESTEMUNHA: porque deve corresponder a graduação d'ella com a do magistrado que a ha de inquirir, 399.
+
+TESTEMUNHA: a que perguntas deve responder, 409-410.
+
+TESTEMUNHAS E DOCUMENTO: quando se podem offerecer, e como, 393-395.
+
+TESTEMUNHAS (processo da inquirição de), 408.
+
+TESTEMUNHAS: como devem obedecer à citação, 396. — Quaes tem legitimo impedimento para depôr em juizo, 397-398.
+
+TESTEMUNHAS: como e quando podem ser recusadas preventivamente, 856-860.
+
+TESTEMUNHAS: porque se ha de communicar ao reo o rol d'ellas, bem como o teor das perguntas, 400, 401.
+
+TESTEMUNHAS: porque se lhes deve communicar o rol das perguntas, 402.
+
+TESTEMUNHAS: porque devem ser ouvidas somente as que forem necessarias para a convicção dos juizes, 413.
+
+THRONO VAGO: quando o pode ser declarado e por quem, 507.
+
+THRONO (successão ou herança do): como contribuio para defender a corôa contra a nobreza, 517.
+
+TRABALHO: quaes sam os objectos de que se pode obter a propriedade por este meio, 144.
+
+TRANQUILIDADE PUBLICA: como pode ser perturbada, 336.
+
+TRANSITO (liberdade de) de generos e pessoas: como pode ter logar, 905-909.
+
+TRATADOS: como se compadecem com a independencia das nações, 971.
+
+TRATADOS D'ALLIANÇA: V. Alliança.
+
+TRATADOS DE COMMERCIO: sua natureza e especies, 972-974.
+
+TROCA: em que differe da venda, 148.
+
+TRIBUNA: podem fallar d'ahi ou dos seos logares os deputados, segundo julgarem mais conveniente, 328.
+
+TRIBUNAES de justiça: sua composição, 339.
+
+TRIBUNAES DE JUSTIÇA: qual deve ser a sua organisação, 637.
+
+TRIBUNAES DA JUSTIÇA de diversas alçadas: como deve variar a sua organisação segundo a importancia das causas, 462.
+
+<!-- pa:pagina 277 -->
+
+TRIBUNAES: vantagens que resultam do seo numero, 460, 461.
+
+TRIBUNAL SUPREMO da justiça: quaes sam as suas attribuições, 457.
+
+TRIBUNAL (escolha do): como he licita às partes, 459.
+
+TUMULTOS E ASSUADAS: porque se contam entre os attaques directos contra a segurança pessoal, 125.
+
+TUTORES: como e quando devem ser nomeados preventivamente, 856.
+
+TYRANNO: o que he, 499.
+
+U.
+
+UNIÃO DE POVOS: como se ha de fazer, 898.
+
+USURPAÇÃO DO PODER SUPREMO: como se pode prevenir, e quaes sam as principaes garantias contra este abuso, 513.
+
+USURPADOR: V. Tyranno.
+
+UTIL: como se pode conhecer, 3-6.
+
+V.
+
+VADIAÇÃO ou estado de vagabundo: como pode a lei defini-la, 136.
+
+VADIOS: como podem ser empregados nas obras publicas, 637.
+
+VAGABUNDOS: quem sam e como se deverão qualificar por taes, 136, 860, 863.
+
+VALOR: o que se entende por este termo, 150.
+
+VENCIMENTOS d'empregados publicos: por que principio se devem regular, 60 e seg.
+
+VENDA E TROCA: por quantos modos se podem fazer, 151.
+
+VERDADE JUDICIAL: o que he e porque se diz que o jury he chamado a decidir sobre essa verdade, 352, 353.
+
+VETO: em que se funda este direito, 303, 495, 496. — Como se pode precaver ou diminuir o abuso d'elle, 304, 305.
+
+VINCULOS SOCIAES e reciprocos entre o cidadão e a sua patria: porque sam indissoluveis, 89, 90.
+
+VISITAS DOMICILIARES: como podem ser attentatorias da segurança pessoal, 132. — Como devem ser reguladas em geral, 133.
+
+VISITAS DAS NAVIOS em alto mar: quando e como sam permittidas, 263 e seg.
+
+VISITAS DO REGEDOR MOR e outros membros dos concelhos d'inspecção: como se devem estabelecer e regular, 614.
+
+VOTAÇÃO: como se deve proceder a ella, 292, 293.
+
+VOTOS CURIAES E VIRIS: o que sam, 42, 301, 302.
+
+FIM DO INDICE ALPHABETICO DAS MATERIAS.
 
 [^1]: Droit publ., I, p. 263. — Proj. de l. organ., I, p. 60. — Proj. de ref., p. 190.
 [^2]: Noções elementares de economia politica.
