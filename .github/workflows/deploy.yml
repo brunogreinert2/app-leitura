@@ -5,6 +5,18 @@ name: Deploy no GitHub Pages
 on:
   push:
     branches: [master]
+    # Arquivo que não vai para o site não dispara deploy (2026-12-04): trocar
+    # três linhas do CLAUDE.md custava ~7 min de Actions para publicar o mesmo
+    # site. Conferido que nada no build, no rolo, no portão nem no Pórtico lê
+    # estes caminhos. Commit que mexe neles E em outra coisa publica normal.
+    # Arquivo novo que só documenta: acrescentar aqui.
+    paths-ignore:
+      - 'CLAUDE.md'
+      - 'AUDITORIA_VISUAL.md'
+      - 'PRIMEIRO_PROMPT.md'
+      - 'docs/**'
+      - '.claude/**'
+      - 'app-leitura.lnk'
   workflow_dispatch:
 
 permissions:
@@ -32,10 +44,12 @@ jobs:
       # O mesmo portão roda no commit (.githooks/pre-commit); este pega quem
       # commitou sem o gancho ativado.
       #
-      # O portão confere um commit. O mesmo commit já conferido não precisa de
-      # outra volta (2026-11-04): o post novo do Diário dispara este deploy do
-      # mesmo commit do app, que já passou. A marca «passou» fica no cache do
-      # Actions, pela SHA do commit; commit novo, ou cache vencido, confere tudo.
+      # O portão confere o ACERVO, não o commit. O --completo é função só de
+      # public/livros, scripts/acervo e scripts/rolo (o gerador do rolo dá os
+      # ids): mesmo conteúdo, mesmo veredicto. A marca «passou» fica no cache
+      # do Actions pelo hash desses arquivos (2026-12-04; antes era pela SHA,
+      # e todo commit de app pagava 4,5 min de portão sem ter tocado o acervo).
+      # Mexeu num deles, ou cache vencido, confere tudo.
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -44,7 +58,7 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: .portao-ok
-          key: portao-ok-${{ github.sha }}
+          key: portao-ok-${{ hashFiles('public/livros/**', 'scripts/acervo/**', 'scripts/rolo/**', '!**/__pycache__/**') }}
           lookup-only: true
       # sempre: o Pórtico também usa (gerar.py importa o validar_corpus)
       - name: Pacotes Python do acervo
@@ -59,10 +73,10 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: .portao-ok
-          key: portao-ok-${{ github.sha }}
+          key: portao-ok-${{ hashFiles('public/livros/**', 'scripts/acervo/**', 'scripts/rolo/**', '!**/__pycache__/**') }}
       - name: Portão pulado
         if: steps.portao-visto.outputs.cache-hit == 'true'
-        run: echo "Este commit (${{ github.sha }}) já passou no portão num deploy anterior."
+        run: echo "O acervo deste commit (${{ github.sha }}) é igual a um que já passou no portão."
 
       - uses: actions/setup-node@v4
         with:
