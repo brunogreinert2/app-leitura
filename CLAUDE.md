@@ -2,6 +2,9 @@
 
 PWA de leitura, **somente leitura**, para o corpus em Markdown/YAML dos projetos Pedra Angular e Sapiencial. Leveza cognitiva e técnica; acessibilidade (baixa visão) é prioridade de primeira classe, não polish.
 
+Ferramentas do ecossistema: `C:\Claude\portico\ECOSSISTEMA.md`. Antes de
+escrever script novo, ver ali qual ferramenta já faz a tarefa (seção 2.2).
+
 ## Stack
 
 - Vite + React + TypeScript
