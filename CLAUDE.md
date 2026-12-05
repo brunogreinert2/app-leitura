@@ -102,6 +102,22 @@ Os ◐ são pendentes conhecidos, cada um com o motivo no próprio caso.
     número do versículo ou no marcador canônico (passagem exata). Ambos passam
     por `src/lib/rolo.ts`.
 
+## Dicionários (desde 2026-12-05)
+
+- Prateleira **Dicionários** na biblioteca (Grego: Middle Liddell, LSJ,
+  Abbott-Smith, Wiktionary; Latim: Wiktionary). Abrem numa tela de consulta
+  própria (`src/components/DicionarioView.tsx`, `src/lib/dicionarios.ts`), não
+  no leitor: uma letra do LSJ tem 5 MB. Link: `#/dicionario/<id>/<lema>`.
+- `public/dicionarios/` é **CÓPIA** (N56), fora de `public/livros` de propósito
+  (o portão e o rolo não a veem). Fonte: `C:\Claude\dicionarios-grego` e
+  `C:\Claude\dicionarios-latim`. Para atualizar:
+  `node scripts/dicionarios/espalhar.mjs <dicionarios-grego> <dicionarios-latim>`.
+- **Decisão do Διαφορεύς:** baixam para offline junto com os livros (precache do
+  `globPatterns`), sem botão à parte nem carga por letra sob demanda. Cada
+  arquivo tem de ficar abaixo de 8 MiB (o script barra).
+- Crédito e licença de cada dicionário ficam à vista no pé da tela (CC BY-SA
+  pede atribuição; Wiktionary, link para a página de cada palavra).
+
 ## Portão do acervo (desde 2026-09-29)
 
 - **O front matter tem uma norma só:** `scripts/acervo/frontmatter.schema.json`.

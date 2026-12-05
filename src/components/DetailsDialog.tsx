@@ -56,7 +56,8 @@ function linhasDoAcervo(
   const livros = catalog.livros
   const proprios = livros.filter((l) => l.local)
   const personagens = livros.filter((l) => l.autor === 'Personagem')
-  const doCorpus = livros.filter((l) => !l.local && l.autor !== 'Personagem')
+  const dicionarios = livros.filter((l) => l.dicionario)
+  const doCorpus = livros.filter((l) => !l.local && !l.dicionario && l.autor !== 'Personagem')
 
   const porAcervo = new Map<string, number>()
   for (const l of doCorpus) {
@@ -75,6 +76,7 @@ function linhasDoAcervo(
     linhas.push([rotuloDaPasta(idioma, nome), String(n)])
   }
   if (personagens.length) linhas.push([t('detalhes.personagens'), String(personagens.length)])
+  if (dicionarios.length) linhas.push([t('detalhes.dicionarios'), String(dicionarios.length)])
   linhas.push([t('detalhes.seusTextos'), proprios.length ? String(proprios.length) : t('detalhes.nenhumAinda')])
   // O estado do armazenamento fica À VISTA de propósito. "Melhor esforço"
   // significa que o navegador pode apagar os textos do usuário sem avisar, e
