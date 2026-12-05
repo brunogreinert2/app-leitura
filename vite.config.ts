@@ -126,7 +126,11 @@ export default defineConfig({
         // /portico (2026-09-29) é o site da norma, montado no deploy a partir
         // do repositório portico: páginas estáticas que uma IA recebe por
         // link, e que não podem virar a casca da SPA.
-        navigateFallbackDenylist: [/^\/rolo(\/|$)/, /^\/livros(\/|$)/, /^\/portico(\/|$)/],
+        // /dicionarios (2026-12-05): os léxicos, ao lado de /livros e pelo
+        // mesmo motivo. Eles ENTRAM no precache pelo globPatterns acima — a
+        // decisão do Διαφορεύς foi baixá-los junto com os livros, sem botão
+        // à parte: «legível off-line depois da primeira visita» vale para eles.
+        navigateFallbackDenylist: [/^\/rolo(\/|$)/, /^\/livros(\/|$)/, /^\/portico(\/|$)/, /^\/dicionarios(\/|$)/],
       },
       manifest: {
         // "Leitura —" nao acrescentava nada e aparecia DUAS vezes na barra

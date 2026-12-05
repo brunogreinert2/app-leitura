@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Catalog } from './components/Catalog'
 import { Reader, invalidateBookCache } from './components/Reader'
+import { DicionarioView } from './components/DicionarioView'
+import { carregarCatalogoDicionarios } from './lib/dicionarios'
 import {
   useSoltarArquivos,
   useArquivosDoSistema,
@@ -88,6 +90,10 @@ const WELCOME_ENTRY: CatalogEntry = {
  * #/livro/<id>/<ref> salta à passagem canônica (ex.: Sl 23:1, 5.4).
  */
 function parseHash(): { bookId: string; ref?: string } | null {
+  // #/dicionario/<id>/<lema>: o dicionário entra na pilha como uma obra, e o
+  // lema faz o papel da passagem.
+  const d = /^#\/dicionario\/([^/]+)(?:\/(.+))?$/.exec(window.location.hash)
+  if (d) return { bookId: `dicionario:${decodeURIComponent(d[1])}`, ref: d[2] ? decodeURIComponent(d[2]) : undefined }
   const m = /^#\/livro\/([^/]+)(?:\/(.+))?$/.exec(window.location.hash)
   if (!m) return null
   return { bookId: decodeURIComponent(m[1]), ref: m[2] ? decodeURIComponent(m[2]) : undefined }
@@ -110,6 +116,10 @@ function parseShareTarget(): { title?: string; text?: string; url?: string } | n
 export function App() {
   const [catalog, setCatalog] = useState<CatalogData | null>(null)
   const [persons, setPersons] = useState<PersonManifest | null>(null)
+  /** A prateleira Dicionários (public/dicionarios, fora do acervo). */
+  const [dicionarios, setDicionarios] = useState<CatalogEntry[]>([])
+  /** Palavra a abrir no dicionário que entra agora ("também em"). */
+  const [lemaPedido, setLemaPedido] = useState<string | undefined>(undefined)
   const [error, setError] = useState<string | null>(null)
   // Pilha de leitura: long press num wikilink empilha o verbete;
   // ← volta ao texto anterior (topo vazio = catálogo)
@@ -262,6 +272,20 @@ export function App() {
       .then((r) => (r.ok ? r.json() : { personagens: [] }))
       .then(setPersons)
       .catch(() => setPersons({ personagens: [] }))
+    carregarCatalogoDicionarios()
+      .then((c) =>
+        setDicionarios(
+          c.dicionarios.map((d) => ({
+            id: `dicionario:${d.id}`,
+            titulo: d.titulo,
+            autor: d.autor,
+            // O caminho só desenha a prateleira: Dicionários › Grego › LSJ
+            arquivo: `DICIONARIOS/${d.lingua === 'grc' ? 'GREGO' : 'LATIM'}/${d.id}`,
+            dicionario: d.id,
+          })),
+        ),
+      )
+      .catch(() => setDicionarios([]))
   }, [])
 
   const personRegistry = useMemo(
@@ -301,8 +325,8 @@ export function App() {
           ? sobreDoIdioma(idioma)
           : l,
     )
-    return { livros: [...embarcados, ...personEntries, ...localEntries] }
-  }, [catalog, persons, localFiles, idioma, t])
+    return { livros: [...embarcados, ...dicionarios, ...personEntries, ...localEntries] }
+  }, [catalog, persons, localFiles, idioma, t, dicionarios])
 
   /**
    * UM arquivo abre; VÁRIOS não.
@@ -472,11 +496,13 @@ export function App() {
   // reaproveita a última URL), o app pensaria que é um link explícito e
   // deixaria de restaurar o último livro de verdade.
   useEffect(() => {
-    const hash = book && book.id !== WELCOME_ENTRY.id ? `#/livro/${encodeURIComponent(book.id)}` : '#/biblioteca'
+    const hash = book?.dicionario
+      ? `#/dicionario/${encodeURIComponent(book.dicionario)}`
+      : book && book.id !== WELCOME_ENTRY.id ? `#/livro/${encodeURIComponent(book.id)}` : '#/biblioteca'
     window.history.replaceState(null, '', hash)
     // Contador anônimo (ver src/lib/contador.ts). Arquivo do próprio leitor
     // não conta: o que é dele não sai do aparelho, nem o nome.
-    if (!book?.local) contarVisita(book && book.id !== WELCOME_ENTRY.id ? book : null)
+    if (!book?.local && !book?.dicionario) contarVisita(book && book.id !== WELCOME_ENTRY.id ? book : null)
   }, [book])
 
   /**
@@ -511,6 +537,7 @@ export function App() {
   }
 
   const openBook = (entry: CatalogEntry) => {
+    setLemaPedido(undefined)
     setStack([entry])
     /* Alfinete fincado = painel fica. Fechar aqui contrariava o proprio
        alfinete: o usuario fixou justamente para escolher um livro atras do
@@ -650,7 +677,21 @@ export function App() {
         onClose={() => setThemeOpen(false)}
       />
       <div inert={editor !== null}>
-        {book ? (
+        {book?.dicionario ? (
+          <DicionarioView
+            key={`${book.id}:${stack.length}`}
+            entry={book}
+            lemaInicial={lemaPedido ?? (stack.length === 1 ? initialRef : undefined)}
+            onBack={popBook}
+            onOpenLibrary={() => setLibraryOpen(true)}
+            onTrocar={(id, lema) => {
+              const outro = dicionarios.find((d) => d.dicionario === id)
+              if (!outro) return
+              setLemaPedido(lema)
+              setStack((s) => [...s.slice(0, -1), outro])
+            }}
+          />
+        ) : book ? (
           <Reader
             key={`${book.id}:${book.arquivo}:${stack.length}:${bookVersion}`}
             entry={book}

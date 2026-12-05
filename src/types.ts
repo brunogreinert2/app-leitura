@@ -7,6 +7,11 @@ export interface CatalogEntry {
   sistema_referencia?: string
   /** Arquivo importado pelo usuário (vive no IndexedDB do aparelho). */
   local?: boolean
+  /**
+   * Dicionário (public/dicionarios, fora do acervo): abre na tela de
+   * consulta, não no leitor. O valor é o id do dicionário.
+   */
+  dicionario?: string
 }
 
 export interface Catalog {

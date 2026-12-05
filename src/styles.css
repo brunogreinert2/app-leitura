@@ -2896,3 +2896,95 @@ button {
   overflow-x: auto;
   overflow-y: hidden;
 }
+
+/* ---- Dicionários (2026-12-05) ----
+   A tela de consulta usa a mesma coluna e a mesma letra da leitura: o verbete
+   é texto como outro qualquer, e o tamanho de letra escolhido vale aqui. Só a
+   busca e a lista de lemas são da tela. */
+.dicionario-subtitulo {
+  color: var(--color-muted);
+  font-style: italic;
+  margin-top: 0;
+}
+
+.dicionario-busca {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid var(--color-borda-ui);
+  margin: 1em 0 0.4em;
+}
+
+.dicionario-busca input {
+  flex: 1;
+  min-width: 0;
+  min-height: 3.25rem;
+  padding: 0 0.5rem;
+  font: inherit;
+  font-size: 1.15em;
+  border: none;
+  background: transparent;
+  color: var(--color-text);
+}
+
+.dicionario-busca input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.dicionario-dica,
+.dicionario-nada {
+  color: var(--color-muted);
+  font-size: 0.85em;
+}
+
+.dicionario-lemas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 1em 0;
+}
+
+.dicionario-lema {
+  min-height: 2.75rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--color-borda-ui);
+  border-radius: 1.4rem;
+  color: var(--color-accent);
+}
+
+.dicionario-lema-ativo {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.dicionario-por-forma {
+  font-size: 0.8em;
+  font-style: italic;
+}
+
+.dicionario-verbete h2 {
+  margin-top: 1.2em;
+}
+
+.dicionario-fonte-verbete,
+.dicionario-tambem {
+  font-size: 0.9em;
+}
+
+.dicionario-link {
+  min-height: 2.75rem;
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.dicionario-credito {
+  margin-top: 3em;
+  padding-top: 1em;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: 0.8em;
+}
+
+.dicionario-credito a {
+  color: var(--color-accent);
+  overflow-wrap: anywhere;
+}
