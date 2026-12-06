@@ -2988,3 +2988,68 @@ button {
   color: var(--color-accent);
   overflow-wrap: anywhere;
 }
+
+/* Folhear (2026-12-06): letras, grupos de duas letras, lista de palavras e
+   anterior/próximo. Alvos de toque de 2,75rem, como o resto do app. */
+.dicionario-letras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 1em 0 0.5em;
+}
+
+.dicionario-letra {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 1px solid var(--color-borda-ui);
+  border-radius: 0.4rem;
+  color: var(--color-accent);
+}
+
+.dicionario-lista {
+  /* TEXTO CORRIDO (pedido do Διαφορεύς, 2026-12-06): palavra A · palavra B ·
+     palavra C, quebrando a linha como um parágrafo. Preenche a tela inteira
+     em qualquer tamanho de letra, sem colunas para descer e subir, e nada se
+     sobrepõe — quem quebra a linha é o próprio texto. */
+  list-style: none;
+  padding: 0;
+  line-height: 2.2;
+}
+
+.dicionario-lista li {
+  display: inline;
+}
+
+.dicionario-sem-quebra {
+  white-space: nowrap;
+}
+
+.dicionario-ponto {
+  color: var(--color-muted);
+}
+
+.dicionario-lista .dicionario-link {
+  min-height: 0;
+  padding: 0.35em 0;
+  text-decoration: none;
+  /* a palavra em si pode quebrar se não couber na tela (letra enorme) */
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.dicionario-lista .dicionario-link:hover,
+.dicionario-lista .dicionario-link:focus-visible {
+  text-decoration: underline;
+}
+
+.dicionario-vizinhos {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 2em 0 1em;
+}
+
+.dicionario-letra.dicionario-lema-ativo {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}

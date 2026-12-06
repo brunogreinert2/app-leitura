@@ -259,3 +259,51 @@ export async function rotulos(d: Dicionario, todos: Dicionario[], chaves: string
   }
   return saida
 }
+
+/** Uma linha da lista de folhear: a chave e o lema como o dicionário o escreve. */
+export interface Entrada {
+  chave: string
+  lema: string
+}
+
+/**
+ * FOLHEAR: os lemas de uma letra na ordem do próprio dicionário (a do
+ * arquivo), sem repetir os homônimos numerados.
+ */
+export async function entradasDaLetra(d: Dicionario, letra: string): Promise<Entrada[]> {
+  const mapa = await carregarLetra(d, letra)
+  return [...mapa].map(([chave, vs]) => ({ chave, lema: vs[0].lema.replace(/\s*\(\d+\)$/, '') }))
+}
+
+/** O grupo de folhear de uma chave: as duas primeiras letras (αβ…, ca…). */
+export function grupoDa(chave: string): string {
+  const [a, b] = [...chave]
+  // Lema de lacuna (LSJ: «α<…», «[ια]…»): fica no grupo da letra sozinha
+  return b && /\p{L}/u.test(b) ? a + b : a ?? ''
+}
+
+/**
+ * O sumário do dicionário: cada letra e, dentro dela, os grupos de duas
+ * letras, contados do índice (que já vem para a busca; nenhum .md é lido).
+ */
+export async function sumarioDoDicionario(
+  d: Dicionario,
+): Promise<{ letra: string; grupos: { grupo: string; n: number }[]; n: number }[]> {
+  const indice = await carregarIndice(d)
+  const porLetra = new Map<string, Map<string, number>>()
+  for (const l of d.letras) porLetra.set(l, new Map())
+  for (const [chave, letras] of Object.entries(indice)) {
+    for (const l of letras) {
+      const grupos = porLetra.get(l)
+      if (!grupos) continue
+      const g = grupoDa(chave)
+      grupos.set(g, (grupos.get(g) ?? 0) + 1)
+    }
+  }
+  return d.letras.map((letra) => {
+    const grupos = [...(porLetra.get(letra) ?? [])]
+      .sort((a, b) => a[0].localeCompare(b[0]))
+      .map(([grupo, n]) => ({ grupo, n }))
+    return { letra, grupos, n: grupos.reduce((s, g) => s + g.n, 0) }
+  })
+}
