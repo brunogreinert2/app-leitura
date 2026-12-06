@@ -22,6 +22,9 @@ status: draft
 project: pedra_angular
 related:
 - safo-fragmentos-grc-wharton-1908
+- safo-papiros-oxirrinco-grc-grenfell-hunt-1898
+- safo-papiros-oxirrinco-grc-grenfell-hunt-1922
+- safo-papiros-oxirrinco-grc-hunt-1927
 scope: "The edited (right-hand) text of P.Oxy. 1231, fragments 1–56 (Book I, ending with the title μελῶν α and the line count), and P.Oxy. 1232, fragment 1 columns i–iii and fragment 2 (Book II, ending with the title Σαφοῦς μέλη), with the editors' line numbers, brackets, dots and sigla as printed. Left out: the diplomatic transcription on the facing pages, the introduction, the commentary and the plates. 1231 fr. 1 col. i is Sappho fr. 16 (the Helen poem); 1232 fr. 1 col. ii–iii is fr. 44 (the wedding of Hector and Andromache)."
 urn_work: urn:cts:greekLit:tlg0009.tlg001
 urn: urn:cts:greekLit:tlg0009.tlg001.pa-grc2

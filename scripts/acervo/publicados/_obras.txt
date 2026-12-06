@@ -1577,7 +1577,10 @@ rousseau-discurso-sobre-as-ciencias-e-as-artes-pt-anonimo-2001
 rute-grc-lxx-swe
 sabedoria-grc-lxx-swe
 safo-fragmentos-grc-wharton-1908
+safo-papiros-oxirrinco-grc-grenfell-hunt-1898
 safo-papiros-oxirrinco-grc-grenfell-hunt-1914
+safo-papiros-oxirrinco-grc-grenfell-hunt-1922
+safo-papiros-oxirrinco-grc-hunt-1927
 salmos-de-salomao-grc-lxx-swe
 salmos-grc-lxx-swe
 salustio-sobre-os-deuses-e-o-mundo-grc-mullach-1881
