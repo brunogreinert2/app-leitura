@@ -353,11 +353,15 @@ export function DicionarioView({
                 {grupo && !aberto && doGrupo === null && <p className="reader-loading">{t('leitura.carregando')}</p>}
                 {grupo && !aberto && doGrupo && (
                   <ul className="dicionario-lista" lang={lang}>
-                    {doGrupo.map((e) => (
+                    {doGrupo.map((e, i) => (
                       <li key={e.chave}>
-                        <button className="dicionario-link" onClick={() => irPara(letra, grupo, e.chave)}>
-                          {e.lema}
-                        </button>
+                        {/* palavra e ponto colados (nowrap): a linha nunca começa com «·» */}
+                        <span className="dicionario-sem-quebra">
+                          <button className="dicionario-link" onClick={() => irPara(letra, grupo, e.chave)}>
+                            {e.lema}
+                          </button>
+                          {i < doGrupo.length - 1 && <span className="dicionario-ponto" aria-hidden="true">{'\u00a0·'}</span>}
+                        </span>{' '}
                       </li>
                     ))}
                   </ul>

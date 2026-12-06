@@ -3007,30 +3007,33 @@ button {
 }
 
 .dicionario-lista {
+  /* TEXTO CORRIDO (pedido do Διαφορεύς, 2026-12-06): palavra A · palavra B ·
+     palavra C, quebrando a linha como um parágrafo. Preenche a tela inteira
+     em qualquer tamanho de letra, sem colunas para descer e subir, e nada se
+     sobrepõe — quem quebra a linha é o próprio texto. */
   list-style: none;
   padding: 0;
-  /* EM, não rem: a largura da coluna cresce com a letra (A+ e zoom). Em rem
-     ela ficava presa ao corpo do navegador, e com a letra grande as palavras
-     de uma coluna invadiam a seguinte (visto pelo Διαφορεύς em 2026-12-06). */
-  /* GRADE, e não colunas de jornal: com 900 palavras, a coluna de jornal
-     fazia descer a lista inteira e subir de novo para a segunda coluna. Na
-     grade a ordem anda por linhas, e quanto maior a letra, menos colunas,
-     até uma só — nada se perde nem se sobrepõe. */
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(12em, 100%), 1fr));
-  column-gap: 1.5em;
+  line-height: 2.2;
 }
 
 .dicionario-lista li {
-  min-width: 0;
+  display: inline;
+}
+
+.dicionario-sem-quebra {
+  white-space: nowrap;
+}
+
+.dicionario-ponto {
+  color: var(--color-muted);
 }
 
 .dicionario-lista .dicionario-link {
-  display: block;
-  max-width: 100%;
-  text-align: left;
+  min-height: 0;
+  padding: 0.35em 0;
   text-decoration: none;
-  /* palavra mais longa que a coluna quebra dentro dela, nunca por cima da vizinha */
+  /* a palavra em si pode quebrar se não couber na tela (letra enorme) */
+  white-space: normal;
   overflow-wrap: anywhere;
 }
 
