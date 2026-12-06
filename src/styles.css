@@ -3009,8 +3009,11 @@ button {
 .dicionario-lista {
   list-style: none;
   padding: 0;
-  columns: 14rem;
-  column-gap: 1.5rem;
+  /* EM, não rem: a largura da coluna cresce com a letra (A+ e zoom). Em rem
+     ela ficava presa ao corpo do navegador, e com a letra grande as palavras
+     de uma coluna invadiam a seguinte (visto pelo Διαφορεύς em 2026-12-06). */
+  columns: 12em;
+  column-gap: 1.5em;
 }
 
 .dicionario-lista li {
@@ -3018,8 +3021,12 @@ button {
 }
 
 .dicionario-lista .dicionario-link {
+  display: block;
+  max-width: 100%;
   text-align: left;
   text-decoration: none;
+  /* palavra mais longa que a coluna quebra dentro dela, nunca por cima da vizinha */
+  overflow-wrap: anywhere;
 }
 
 .dicionario-lista .dicionario-link:hover,
