@@ -78,6 +78,7 @@ antistenes-ajax-grc-blass-1908
 antistenes-odisseu-grc-blass-1908
 antistenes-odisseu-polytropos-grc-pt-dotto-2025
 antistenes-odisseu-polytropos-pt-dotto-2025
+antologia-grega-epigramas-de-mulheres-grc-paton-1917
 apuleio-apologia-pro-se-de-magia-lat-latinlibrary-sd
 apuleio-de-deo-socratis-lat-latinlibrary-sd
 apuleio-de-dogmate-platonis-lat-latinlibrary-sd
@@ -1087,6 +1088,8 @@ parmenides-fragmentos-grc-palavro-2025
 parmenides-fragmentos-grc-pt-palavro-2025
 parmenides-fragmentos-pt-palavro-2025
 parmenides-testemunhos-grc-diaphoreus-2026
+passio-perpetuae-grc-robinson-1891
+passio-perpetuae-lat-robinson-1891
 personagem-ailton-krenak
 personagem-aristoteles-estagira
 personagem-arthur-schopenhauer
@@ -1576,6 +1579,11 @@ quion-de-heracleia-epistolas-pt-pereira-2023
 rousseau-discurso-sobre-as-ciencias-e-as-artes-pt-anonimo-2001
 rute-grc-lxx-swe
 sabedoria-grc-lxx-swe
+safo-fragmentos-grc-wharton-1908
+safo-papiros-oxirrinco-grc-grenfell-hunt-1898
+safo-papiros-oxirrinco-grc-grenfell-hunt-1914
+safo-papiros-oxirrinco-grc-grenfell-hunt-1922
+safo-papiros-oxirrinco-grc-hunt-1927
 salmos-de-salomao-grc-lxx-swe
 salmos-grc-lxx-swe
 salustio-sobre-os-deuses-e-o-mundo-grc-mullach-1881
@@ -1615,6 +1623,7 @@ siriano-in-metaphysica-grc-kroll-1902
 sobre-o-projeto
 sobre-o-projeto-2
 socrates-cartas-grc-hercher-1873
+socrates-escolastico-historia-eclesiastica-grc-bright-1893
 socraticos-cartas-grc-hercher-1873
 sofocles-antigone-pt-mellosouza-sd
 sofocles-as-traquinias-prologo-e-parodo-grc-lloyd-jones-wilson-1990
@@ -1628,6 +1637,7 @@ sophia-direitos-das-mulheres-fr-pt-gardeton-floresta-1833
 sophia-direitos-das-mulheres-pt-floresta-1833
 sophia-les-droits-des-femmes-fr-gardeton-1826
 spinoza-ethics-en-elwes-1883
+sulpicia-elegias-lat-mahoney
 susana-grc-lxx-swe-og
 susana-grc-lxx-swe-teod
 tales-cartas-grc-hercher-1873
