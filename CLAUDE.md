@@ -108,6 +108,11 @@ Os ◐ são pendentes conhecidos, cada um com o motivo no próprio caso.
   Abbott-Smith, Wiktionary; Latim: Wiktionary). Abrem numa tela de consulta
   própria (`src/components/DicionarioView.tsx`, `src/lib/dicionarios.ts`), não
   no leitor: uma letra do LSJ tem 5 MB. Link: `#/dicionario/<id>/<lema>`.
+- **Folhear (pedido do Διαφορεύς, 2026-12-06):** sem palavra em mente, toca-se
+  a letra (botões na tela ou o sumário Ξ), depois o grupo de duas letras (λο…),
+  e a lista de palavras; o verbete aberto tem ← anterior / próximo →. A busca
+  continua por cima. Ele esperava abrir "como livro, letra = capítulo": a tela
+  de só busca o confundiu.
 - `public/dicionarios/` é **CÓPIA** (N56), fora de `public/livros` de propósito
   (o portão e o rolo não a veem). Fonte: `C:\Claude\dicionarios-grego` e
   `C:\Claude\dicionarios-latim`. Para atualizar:

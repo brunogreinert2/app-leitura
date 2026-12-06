@@ -690,6 +690,9 @@ export function App() {
               setLemaPedido(lema)
               setStack((s) => [...s.slice(0, -1), outro])
             }}
+            onOpenAppearance={() => setThemeOpen(true)}
+            sumarioFixo={sumarioFixo}
+            onAlternarSumarioFixo={telaLarga ? () => fixar('sumario') : undefined}
           />
         ) : book ? (
           <Reader

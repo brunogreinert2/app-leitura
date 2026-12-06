@@ -2988,3 +2988,53 @@ button {
   color: var(--color-accent);
   overflow-wrap: anywhere;
 }
+
+/* Folhear (2026-12-06): letras, grupos de duas letras, lista de palavras e
+   anterior/próximo. Alvos de toque de 2,75rem, como o resto do app. */
+.dicionario-letras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 1em 0 0.5em;
+}
+
+.dicionario-letra {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 1px solid var(--color-borda-ui);
+  border-radius: 0.4rem;
+  color: var(--color-accent);
+}
+
+.dicionario-lista {
+  list-style: none;
+  padding: 0;
+  columns: 14rem;
+  column-gap: 1.5rem;
+}
+
+.dicionario-lista li {
+  break-inside: avoid;
+}
+
+.dicionario-lista .dicionario-link {
+  text-align: left;
+  text-decoration: none;
+}
+
+.dicionario-lista .dicionario-link:hover,
+.dicionario-lista .dicionario-link:focus-visible {
+  text-decoration: underline;
+}
+
+.dicionario-vizinhos {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 2em 0 1em;
+}
+
+.dicionario-letra.dicionario-lema-ativo {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}

@@ -4,6 +4,11 @@ import {
   buscar,
   carregarCatalogoDicionarios,
   chaveDaBusca,
+  carregarIndice,
+  entradasDaLetra,
+  grupoDa,
+  sumarioDoDicionario,
+  type Entrada,
   linkWiktionary,
   ondeHa,
   rotulos,
@@ -14,6 +19,8 @@ import {
 } from '../lib/dicionarios'
 import { parseBook } from '../lib/markdown'
 import { FontControls, useFontSize } from './FontControls'
+import { Sidebar } from './Sidebar'
+import type { HeadingInfo } from '../lib/markdown'
 import { useT } from './idiomaContext'
 
 interface Props {
@@ -24,7 +31,15 @@ interface Props {
   onOpenLibrary: () => void
   /** Troca de dicionário mantendo a palavra ("também em"). */
   onTrocar: (id: string, lema: string) => void
+  onOpenAppearance: () => void
+  sumarioFixo?: boolean
+  onAlternarSumarioFixo?: () => void
 }
+
+type Sumario = Awaited<ReturnType<typeof sumarioDoDicionario>>
+
+/** Arquivo de lemas sem letra própria (LSJ "_", fragmentos entre colchetes). */
+const ehLetra = (l: string) => /^\p{L}$/u.test(l)
 
 /**
  * Um dicionário aberto: campo de busca, lista de lemas e o verbete.
@@ -34,7 +49,16 @@ interface Props {
  * palavra. Aqui se carrega a letra, se acha o verbete e só ele passa pelo
  * motor do ecossistema (que marca o grego com lang, como no texto).
  */
-export function DicionarioView({ entry, lemaInicial, onBack, onOpenLibrary, onTrocar }: Props) {
+export function DicionarioView({
+  entry,
+  lemaInicial,
+  onBack,
+  onOpenLibrary,
+  onTrocar,
+  onOpenAppearance,
+  sumarioFixo,
+  onAlternarSumarioFixo,
+}: Props) {
   const t = useT()
   const { decrease, increase } = useFontSize()
   const [todos, setTodos] = useState<Dicionario[]>([])
@@ -46,6 +70,14 @@ export function DicionarioView({ entry, lemaInicial, onBack, onOpenLibrary, onTr
   const [tambem, setTambem] = useState<Dicionario[]>([])
   const [nomes, setNomes] = useState<Record<string, string>>({})
   const campoRef = useRef<HTMLInputElement>(null)
+  // FOLHEAR (2026-12-06, pedido do Διαφορεύς): sem palavra em mente, escolhe-se
+  // a letra, depois o grupo (αβ…), e a lista de palavras é para tocar.
+  const [letra, setLetra] = useState<string | null>(null)
+  const [grupo, setGrupo] = useState<string | null>(null)
+  const [sumario, setSumario] = useState<Sumario>([])
+  const [daLetra, setDaLetra] = useState<Entrada[] | null>(null)
+  const [tocOpen, setTocOpen] = useState(false)
+  const topoRef = useRef<HTMLDivElement>(null)
 
   const dic = todos.find((d) => `dicionario:${d.id}` === entry.id) ?? null
 
@@ -54,6 +86,79 @@ export function DicionarioView({ entry, lemaInicial, onBack, onOpenLibrary, onTr
       .then((c) => setTodos(c.dicionarios))
       .catch((e: unknown) => setErro(String(e)))
   }, [])
+
+  useEffect(() => {
+    if (!dic) return
+    sumarioDoDicionario(dic).then(setSumario).catch(() => {})
+  }, [dic])
+
+  // A letra aberta, na ordem do dicionário: lista de folhear e anterior/próximo
+  useEffect(() => {
+    if (!dic || !letra) {
+      setDaLetra(null)
+      return
+    }
+    let vivo = true
+    setDaLetra(null)
+    entradasDaLetra(dic, letra)
+      .then((es) => vivo && setDaLetra(es))
+      .catch((e: unknown) => vivo && setErro(String(e)))
+    return () => {
+      vivo = false
+    }
+  }, [dic, letra])
+
+  // Verbete aberto pela busca: a letra dele passa a ser a de folhear, para o
+  // anterior/próximo funcionar dali em diante
+  useEffect(() => {
+    if (!dic || !aberto) return
+    carregarIndice(dic)
+      .then((i) => {
+        const l = i[aberto]?.[0]
+        if (l) {
+          setLetra(l)
+          setGrupo(grupoDa(aberto))
+        }
+      })
+      .catch(() => {})
+  }, [dic, aberto])
+
+  const irPara = (l: string | null, g: string | null, chave: string | null) => {
+    setBusca('')
+    setResultado(null)
+    setLetra(l)
+    setGrupo(g)
+    setAberto(chave)
+    topoRef.current?.scrollIntoView({ block: 'start' })
+  }
+
+  const doGrupo = useMemo(
+    () => (daLetra && grupo ? daLetra.filter((e) => grupoDa(e.chave) === grupo) : null),
+    [daLetra, grupo],
+  )
+  const posicao = daLetra && aberto ? daLetra.findIndex((e) => e.chave === aberto) : -1
+  const anterior = posicao > 0 ? daLetra![posicao - 1] : null
+  const proximo = posicao >= 0 && posicao < daLetra!.length - 1 ? daLetra![posicao + 1] : null
+
+  const letras = useMemo(
+    () => [...sumario.filter((s) => ehLetra(s.letra)), ...sumario.filter((s) => !ehLetra(s.letra))],
+    [sumario],
+  )
+  const rotuloLetra = (l: string) => (ehLetra(l) ? l.toUpperCase() : t('dicionario.outros'))
+  const headings = useMemo<HeadingInfo[]>(
+    () =>
+      letras.flatMap((s) => [
+        { depth: 1, text: `${rotuloLetra(s.letra)} · ${s.n.toLocaleString()}`, id: `letra:${s.letra}` },
+        // Só a letra aberta mostra os grupos: com todos, o sumário do LSJ
+        // passava de 500 linhas
+        ...(s.letra === letra && s.grupos.length > 1
+          ? s.grupos.map((g) => ({ depth: 2, text: `${g.grupo}… · ${g.n.toLocaleString()}`, id: `grupo:${s.letra}:${g.grupo}` }))
+          : []),
+      ]),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [letras, letra],
+  )
+  const gruposDaLetra = sumario.find((s) => s.letra === letra)?.grupos ?? []
 
   // Busca enquanto se digita, com um respiro para não pesquisar a cada letra
   useEffect(() => {
@@ -126,16 +231,45 @@ export function DicionarioView({ entry, lemaInicial, onBack, onOpenLibrary, onTr
           <span className="reader-title-texto">{entry.titulo}</span>
         </span>
         <FontControls decrease={decrease} increase={increase} />
+        <button className="toc-button phi-button" onClick={() => setTocOpen(true)} aria-label={t('dicionario.sumario')}>
+          Ξ
+        </button>
       </header>
       <div className="cornija-linha" aria-hidden="true" />
       <div className="cornija-vao" aria-hidden="true" />
       <div className="cornija-linha" aria-hidden="true" />
+
+      <Sidebar
+        headings={headings}
+        names={[]}
+        open={tocOpen || !!sumarioFixo}
+        fixo={sumarioFixo}
+        onAlternarFixo={onAlternarSumarioFixo}
+        onClose={() => {
+          if (sumarioFixo) onAlternarSumarioFixo?.()
+          setTocOpen(false)
+        }}
+        secaoAtual={grupo && letra ? `grupo:${letra}:${grupo}` : letra ? `letra:${letra}` : undefined}
+        onNavigate={(id) => {
+          if (!sumarioFixo) setTocOpen(false)
+          const [tipo, l, g] = id.split(':')
+          if (tipo === 'letra') {
+            const s = sumario.find((x) => x.letra === l)
+            irPara(l, s && s.grupos.length === 1 ? s.grupos[0].grupo : null, null)
+          } else irPara(l, g, null)
+        }}
+        onAppearance={() => {
+          setTocOpen(false)
+          onOpenAppearance()
+        }}
+      />
 
       <main id="texto-da-leitura" tabIndex={-1} className="reader-body dicionario-corpo" aria-label={entry.titulo}>
         {erro && <p className="reader-error">{t('leitura.erro', { erro })}</p>}
         {!dic && !erro && <p className="reader-loading">{t('leitura.carregando')}</p>}
         {dic && (
           <>
+            <div ref={topoRef} />
             <p className="dicionario-subtitulo">{dic.subtitulo}</p>
             <div className="dicionario-busca">
               <input
@@ -179,6 +313,64 @@ export function DicionarioView({ entry, lemaInicial, onBack, onOpenLibrary, onTr
             <p className="dicionario-dica">
               {t('dicionario.dica', { n: dic.verbetes.toLocaleString() })}
             </p>
+
+            {/* FOLHEAR: as letras sempre à mão; com uma aberta, os grupos; com
+                um grupo, as palavras. O mesmo caminho está no sumário (Ξ). */}
+            {!busca && (
+              <nav className="dicionario-folhear" aria-label={t('dicionario.folhear')}>
+                <div className="dicionario-letras">
+                  {letras.map((s) => (
+                    <button
+                      key={s.letra}
+                      lang={lang}
+                      className={`dicionario-letra${letra === s.letra ? ' dicionario-lema-ativo' : ''}`}
+                      aria-current={letra === s.letra ? 'true' : undefined}
+                      onClick={() => irPara(s.letra, s.grupos.length === 1 ? s.grupos[0].grupo : null, null)}
+                    >
+                      {rotuloLetra(s.letra)}
+                    </button>
+                  ))}
+                </div>
+                {letra && !aberto && gruposDaLetra.length > 1 && (
+                  <div className="dicionario-lemas">
+                    {gruposDaLetra.map((g) => (
+                      <button
+                        key={g.grupo}
+                        lang={lang}
+                        className={`dicionario-lema${grupo === g.grupo ? ' dicionario-lema-ativo' : ''}`}
+                        aria-current={grupo === g.grupo ? 'true' : undefined}
+                        onClick={() => irPara(letra, g.grupo, null)}
+                      >
+                        {g.grupo}… <span className="dicionario-por-forma">{g.n}</span>
+                      </button>
+                    ))}
+                  </div>
+                )}
+                {letra && !aberto && !grupo && gruposDaLetra.length > 1 && (
+                  <p className="dicionario-dica">{t('dicionario.escolhaGrupo')}</p>
+                )}
+                {!letra && <p className="dicionario-dica">{t('dicionario.escolhaLetra')}</p>}
+                {grupo && !aberto && doGrupo === null && <p className="reader-loading">{t('leitura.carregando')}</p>}
+                {grupo && !aberto && doGrupo && (
+                  <ul className="dicionario-lista" lang={lang}>
+                    {doGrupo.map((e) => (
+                      <li key={e.chave}>
+                        <button className="dicionario-link" onClick={() => irPara(letra, grupo, e.chave)}>
+                          {e.lema}
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {aberto && grupo && (
+                  <p className="dicionario-voltar-grupo">
+                    <button className="dicionario-link" onClick={() => irPara(letra, grupo, null)}>
+                      ↑ {t('dicionario.todasDoGrupo', { grupo: `${grupo}…` })}
+                    </button>
+                  </p>
+                )}
+              </nav>
+            )}
 
             {resultado && (resultado.exatos.length > 1 || resultado.comecam.length > 0) && (
               <nav className="dicionario-lemas" aria-label={t('dicionario.lemas')}>
@@ -230,6 +422,20 @@ export function DicionarioView({ entry, lemaInicial, onBack, onOpenLibrary, onTr
                 )}
               </article>
             ))}
+            {aberto && (anterior || proximo) && (
+              <nav className="dicionario-vizinhos" aria-label={t('dicionario.vizinhos')}>
+                {anterior ? (
+                  <button className="dicionario-lema" lang={lang} onClick={() => irPara(letra, grupoDa(anterior.chave), anterior.chave)}>
+                    ← {anterior.lema}
+                  </button>
+                ) : <span />}
+                {proximo && (
+                  <button className="dicionario-lema" lang={lang} onClick={() => irPara(letra, grupoDa(proximo.chave), proximo.chave)}>
+                    {proximo.lema} →
+                  </button>
+                )}
+              </nav>
+            )}
             {aberto && tambem.length > 0 && (
               <p className="dicionario-tambem">
                 {t('dicionario.tambemEm')}{' '}
