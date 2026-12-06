@@ -3012,12 +3012,17 @@ button {
   /* EM, não rem: a largura da coluna cresce com a letra (A+ e zoom). Em rem
      ela ficava presa ao corpo do navegador, e com a letra grande as palavras
      de uma coluna invadiam a seguinte (visto pelo Διαφορεύς em 2026-12-06). */
-  columns: 12em;
+  /* GRADE, e não colunas de jornal: com 900 palavras, a coluna de jornal
+     fazia descer a lista inteira e subir de novo para a segunda coluna. Na
+     grade a ordem anda por linhas, e quanto maior a letra, menos colunas,
+     até uma só — nada se perde nem se sobrepõe. */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(12em, 100%), 1fr));
   column-gap: 1.5em;
 }
 
 .dicionario-lista li {
-  break-inside: avoid;
+  min-width: 0;
 }
 
 .dicionario-lista .dicionario-link {
