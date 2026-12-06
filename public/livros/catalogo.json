@@ -11434,6 +11434,36 @@
       "titulo": "Σαπφώ: P.Oxy. 2076",
       "autor": "Sappho",
       "arquivo": "LITERATURA/Grego/Lirica_Grega/Safo/Fragmentos/Safo_Papiros_Oxirrinco_grc_Hunt_1927.md"
+    },
+    {
+      "id": "passio-perpetuae-grc-robinson-1891",
+      "titulo": "Μαρτύριον τῆς ἁγίας Περπετούας",
+      "autor": "Perpetua",
+      "arquivo": "FILOSOFIA/Grego/Patristica/Martirios/Perpetua/Passio/Perpetua_Passio_grc_Robinson_1891.md"
+    },
+    {
+      "id": "socrates-escolastico-historia-eclesiastica-grc-bright-1893",
+      "titulo": "Ἐκκλησιαστικὴ ἱστορία",
+      "autor": "Socrates Scholasticus",
+      "arquivo": "FILOSOFIA/Grego/Patristica/Padres_Gregos/Socrates_Escolastico/Historia_Eclesiastica/Socrates_Escolastico_Historia_Eclesiastica_grc_Bright_1893.md"
+    },
+    {
+      "id": "passio-perpetuae-lat-robinson-1891",
+      "titulo": "Passio Sanctarum Perpetuae et Felicitatis",
+      "autor": "Perpetua",
+      "arquivo": "FILOSOFIA/Latim/Patristica/Perpetua/Passio/Perpetua_Passio_lat_Robinson_1891.md"
+    },
+    {
+      "id": "antologia-grega-epigramas-de-mulheres-grc-paton-1917",
+      "titulo": "Ἐπιγράμματα γυναικῶν",
+      "autor": "Anyte; Nossis; Erinna; Moero; Sappho",
+      "arquivo": "LITERATURA/Grego/Epigrama_Grego/Antologia_Grega/Epigramas_de_Mulheres/Antologia_Grega_Epigramas_de_Mulheres_grc_Paton_1917.md"
+    },
+    {
+      "id": "sulpicia-elegias-lat-mahoney",
+      "titulo": "Sulpiciae elegiae",
+      "autor": "Sulpicia",
+      "arquivo": "LITERATURA/Latim/Elegia_Latina/Sulpicia/Elegias/Sulpicia_Elegias_lat_Mahoney.md"
     }
   ],
   "redirecionamentos": {
