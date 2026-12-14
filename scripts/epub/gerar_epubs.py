@@ -209,6 +209,9 @@ def pagina(entrada: dict, meta: dict, epub_bytes: int | None, apoio: dict) -> st
         formas.append(f'<p><a href="{e(apoio["apoiase"])}" rel="noopener">Apoie pelo Apoia.se</a></p>')
     if not formas:
         formas.append('<p>As formas de apoiar estão chegando.</p>')
+    if apoio.get('contato'):
+        c = e(apoio['contato'])
+        formas.append(f'<p>Contato: <a href="mailto:{c}">{c}</a></p>')
     caixa_apoio = (
         '<section class="apoio" aria-labelledby="apoio-t"><h2 id="apoio-t">O Pedra Angular é voluntário</h2>'
         '<p>Todo o acervo é gratuito e vai continuar assim. Se este livro foi útil, '
