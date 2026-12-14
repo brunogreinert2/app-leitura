@@ -190,9 +190,29 @@ jobs:
       # moram no repositório portico; este passo só o monta, lendo daqui os
       # temas, as fontes e a norma do acervo (scripts/acervo). Como os rolos,
       # é derivado: nasce no build e não entra no git.
+      #
+      # O repositório portico é PRIVADO desde 2026-12-14 (guarda o ECOSSISTEMA.md):
+      # o clone anônimo de antes falhava com «could not read Username». A chave
+      # PORTICO_LEITURA (Settings → Secrets → Actions deste repositório) é um
+      # token do GitHub do dono, só para o repositório portico, com a permissão
+      # «Contents: Read-only». Ela vence: quando vencer, este passo falha com o
+      # aviso abaixo, e o site continua como estava.
+      - name: Chave do Pórtico presente?
+        env:
+          TEM_CHAVE: ${{ secrets.PORTICO_LEITURA != '' }}
+        run: |
+          if [ "$TEM_CHAVE" != "true" ]; then
+            echo "::error::Falta a chave PORTICO_LEITURA nas Secrets deste repositório (ver o comentário acima deste passo no deploy.yml)."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+        with:
+          repository: brunogreinert2/portico
+          token: ${{ secrets.PORTICO_LEITURA }}
+          path: .portico-fonte
       - name: Montar o Pórtico em /portico/
         run: |
-          git clone --depth 1 https://github.com/brunogreinert2/portico.git ../portico
+          mv .portico-fonte ../portico
           python ../portico/gerar.py --publico dist/portico --app-leitura .
 
       - uses: actions/upload-pages-artifact@v3
