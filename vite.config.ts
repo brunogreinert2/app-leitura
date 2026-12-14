@@ -130,7 +130,9 @@ export default defineConfig({
         // mesmo motivo. Eles ENTRAM no precache pelo globPatterns acima — a
         // decisão do Διαφορεύς foi baixá-los junto com os livros, sem botão
         // à parte: «legível off-line depois da primeira visita» vale para eles.
-        navigateFallbackDenylist: [/^\/rolo(\/|$)/, /^\/livros(\/|$)/, /^\/portico(\/|$)/, /^\/dicionarios(\/|$)/],
+        // /baixar e /epub (2026-12-14): a página de download de cada obra e o
+        // EPUB, gerados no deploy depois do build, como os rolos.
+        navigateFallbackDenylist: [/^\/rolo(\/|$)/, /^\/livros(\/|$)/, /^\/portico(\/|$)/, /^\/dicionarios(\/|$)/, /^\/baixar(\/|$)/, /^\/epub(\/|$)/],
       },
       manifest: {
         // "Leitura —" nao acrescentava nada e aparecia DUAS vezes na barra
