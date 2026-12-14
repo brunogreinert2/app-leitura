@@ -120,7 +120,15 @@ jobs:
         id: rolos-vistos
         uses: actions/cache/restore@v4
         with:
-          path: dist/rolo
+          # O gerador escreve também FORA de /rolo/: o sitemap (índice e
+          # fatias), o resolvedor /urn/ e o 404. Guardar só dist/rolo fazia todo
+          # deploy sem livro novo publicar o site SEM sitemap, sem /urn/ e sem
+          # 404 (visto nos deploys de 4 e 5/12/2026). Os mesmos caminhos no save.
+          path: |
+            dist/rolo
+            dist/urn
+            dist/404.html
+            dist/sitemap*.xml
           key: rolos-${{ hashFiles('public/livros/**', 'scripts/rolo/**', '!scripts/rolo/__pycache__/**', 'CITATION.cff') }}
       - name: Gerar rolos estáticos em /rolo/
         if: steps.rolos-vistos.outputs.cache-hit != 'true'
@@ -135,12 +143,18 @@ jobs:
         if: steps.rolos-vistos.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
-          path: dist/rolo
+          path: |
+            dist/rolo
+            dist/urn
+            dist/404.html
+            dist/sitemap*.xml
           key: ${{ steps.rolos-vistos.outputs.cache-primary-key }}
       - name: Rolos do cache
         if: steps.rolos-vistos.outputs.cache-hit == 'true'
         run: |
           echo "rolos do cache (acervo igual): $(ls dist/rolo/*.html | wc -l) · $(du -sh dist/rolo | cut -f1)"
+          # sem o sitemap o Google perde o caminho até as obras: não publica
+          test -s dist/sitemap.xml && test -s dist/sitemap-obras.xml
 
       # ---- o Pórtico em /portico/ (2026-09-29) ----
       # A norma, o andamento público, o diário e o conferidor de .md. As fontes
