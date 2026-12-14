@@ -130,7 +130,11 @@ export default defineConfig({
         // mesmo motivo. Eles ENTRAM no precache pelo globPatterns acima — a
         // decisão do Διαφορεύς foi baixá-los junto com os livros, sem botão
         // à parte: «legível off-line depois da primeira visita» vale para eles.
-        navigateFallbackDenylist: [/^\/rolo(\/|$)/, /^\/livros(\/|$)/, /^\/portico(\/|$)/, /^\/dicionarios(\/|$)/],
+        // Arquivos que o deploy escreve na raiz e que têm de chegar como são, não
+        // como o app: abrir /sitemap.xml no navegador abria o último livro
+        // (visto em 2026-12-14). O Googlebot não usa service worker; gente usa.
+        navigateFallbackDenylist: [/^\/rolo(\/|$)/, /^\/livros(\/|$)/, /^\/portico(\/|$)/, /^\/dicionarios(\/|$)/,
+          /^\/urn(\/|$)/, /^\/sitemap[^/]*\.xml$/, /^\/robots\.txt$/, /^\/llms\.txt$/, /^\/404\.html$/],
       },
       manifest: {
         // "Leitura —" nao acrescentava nada e aparecia DUAS vezes na barra
