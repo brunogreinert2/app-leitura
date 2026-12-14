@@ -140,17 +140,31 @@ IDIOMAS_BCP47 = {
 IDIOMAS_DESCONHECIDOS: dict[str, int] = {}
 
 
+def _idioma_primario(bruto: str) -> str:
+    """'grc, por' -> 'grc'; 'pt-BR/grc' -> 'pt-br'."""
+    return re.split(r"[/,;]", bruto.strip())[0].strip().lower()
+
+
+# O nome do idioma, em português, para o <title> e a descrição: quem busca
+# escreve "Hobbes latim", não "Hobbes la". Código sem nome fica sem nome.
+NOME_IDIOMA = {
+    "pt-BR": "português", "en": "inglês", "grc": "grego antigo", "el": "grego",
+    "la": "latim", "he": "hebraico", "arc": "aramaico", "ar": "árabe",
+    "ru": "russo", "fr": "francês", "de": "alemão", "es": "espanhol", "it": "italiano",
+}
+
+
 def idioma_bcp47(bruto: str | None) -> str:
     """`language:` do front matter -> atributo lang válido.
 
-    Edição bilíngue ("pt-BR/grc") vale pelo idioma primário: os trechos na outra
-    escrita já recebem lang próprio por linha, em corpo_html()."""
+    Edição bilíngue ("pt-BR/grc" ou "grc, por") vale pelo idioma primário: os
+    trechos na outra escrita já recebem lang próprio por linha, em corpo_html()."""
     if not bruto or not bruto.strip():
         IDIOMAS_DESCONHECIDOS["(sem campo language)"] = (
             IDIOMAS_DESCONHECIDOS.get("(sem campo language)", 0) + 1
         )
         return "pt-BR"
-    chave = bruto.strip().split("/")[0].strip().lower()
+    chave = _idioma_primario(bruto)
     if chave in IDIOMAS_BCP47:
         return IDIOMAS_BCP47[chave]
     IDIOMAS_DESCONHECIDOS[bruto] = IDIOMAS_DESCONHECIDOS.get(bruto, 0) + 1
@@ -962,12 +976,26 @@ def escrever_casca_compartilhada(saida: Path) -> None:
     (saida / "casca.js").write_text(js, encoding="utf-8")
 
 
-def cabeca_leve(titulo: str, lang: str, prefixo: str = "../") -> list[str]:
+def cabeca_busca(descricao: str = "", canonico: str = "") -> str:
+    """O que o buscador lê para escolher e mostrar a página: a descrição (o
+    trecho sob o título no Google) e o endereço canônico (qual das cópias de um
+    mesmo endereço conta). Vazio quando não há o que dizer."""
+    linhas = []
+    if descricao:
+        linhas.append(f'<meta name="description" content="{atributo(descricao)}">')
+    if canonico:
+        linhas.append(f'<link rel="canonical" href="{atributo(canonico)}">')
+    return "\n".join(linhas)
+
+
+def cabeca_leve(titulo: str, lang: str, prefixo: str = "../", descricao: str = "",
+                canonico: str = "") -> list[str]:
     """A casca de cabeca(), com CSS e JS em arquivo compartilhado."""
     return [
         f"<!DOCTYPE html><html lang={lang or 'pt-BR'} data-theme=noite><head><meta charset=UTF-8>",
         '<meta name="viewport" content="width=device-width, initial-scale=1.0">',
         f"<title>{html.escape(titulo)} · Pedra Angular</title>",
+        cabeca_busca(descricao, canonico),
         f'<link rel="stylesheet" href="{prefixo}casca.css"><script src="{prefixo}casca.js"></script>',
         "</head><body>",
         '<a class=pular href="#conteudo">Pular para o conteúdo</a>',
@@ -985,6 +1013,8 @@ def escrever_partes(partes, slug: str, titulo: str, meta: dict, md_href: str, la
     pasta.mkdir(parents=True, exist_ok=True)
     base = f"{site}/rolo/{slug}"
     grandes = []
+    autor_txt = _autores(meta.get("author"))
+    titulo_obra, _, idioma = textos_de_busca(meta, titulo, autor_txt, lang_html)
     for k, (nome, els) in enumerate(partes):
         rotulo = _rotulo_parte(nome, els)
         nav = [f'<a href="index.html">todas as partes</a>', f'<a href="../{slug}.html">a obra inteira</a>']
@@ -994,8 +1024,15 @@ def escrever_partes(partes, slug: str, titulo: str, meta: dict, md_href: str, la
             nav.append(f'<a href="{atributo(partes[k + 1][0])}.html">próxima →</a>')
         barra = f'<p class="paragrafo nav-partes">{" · ".join(nav)}</p>'
         endereco = f'<p class="paragrafo nav-partes">Esta parte: {html.escape(base)}/{html.escape(nome)}.html</p>'
-        autor = meta.get("author") or ""
-        pagina = cabeca_leve(f"{titulo} — {rotulo}", lang_html) + [
+        autor = autor_txt
+        # "Leviathan, CAPVT X — Thomas Hobbes (latim, 1668)": o capítulo e a obra
+        # no título; a descrição diz onde a parte fica e que o resto está ao lado.
+        desc_parte = (f"{rotulo}, de {titulo}" + (f", de {autor}" if autor and autor.lower() not in titulo.lower() else "")
+                      + (f", em {idioma}" if idioma else "")
+                      + f". Parte {k + 1} de {len(partes)}; a obra inteira e as outras partes estão "
+                      "no Pedra Angular, de graça e sem cadastro.")
+        pagina = cabeca_leve(f"{rotulo} · {titulo_obra}", lang_html,
+                             descricao=desc_parte, canonico=f"{base}/{nome}.html") + [
             f"<h1>{html.escape(titulo)}</h1>",
             f"<p class=n>{html.escape(autor)}{' · ' if autor else ''}{html.escape(rotulo)}</p>",
             barra, endereco,
@@ -1006,7 +1043,11 @@ def escrever_partes(partes, slug: str, titulo: str, meta: dict, md_href: str, la
         if texto_kb(els) > LIMITE_PARTE:
             grandes.append((nome, texto_kb(els) // 1024))
 
-    linhas = cabeca(f"{titulo} — partes", "../")
+    linhas = cabeca(f"{titulo_obra} — partes", "../",
+                    descricao=f"Índice das {len(partes)} partes de {titulo}"
+                    + (f", de {autor_txt}" if autor_txt else "") + (f", em {idioma}" if idioma else "")
+                    + ": uma página por capítulo, livro ou seção.",
+                    canonico=f"{base}/index.html")
     linhas.append(f"<h1>{html.escape(titulo)} — partes</h1>")
     linhas.append(
         f"<p>A obra inteira está em <a href=\"../{atributo(slug)}.html\">{html.escape(base)}.html</a>. "
@@ -1060,13 +1101,107 @@ def paginas_de_parte_antiga(partes, slug: str, titulo: str, raiz_corpus: Path, s
     return escritas
 
 
+def _ano(meta: dict) -> str:
+    """O ano para o título: 1668, "380 a.C."; texto comprido ou estranho, nada."""
+    v = meta.get("year_original")
+    if v is None or v == "":
+        return ""
+    if isinstance(v, int):
+        return f"{-v} a.C." if v < 0 else str(v)
+    v = str(v).strip()
+    return v if len(v) <= 14 else ""
+
+
+def _autores(v) -> str:
+    if isinstance(v, list):
+        v = ", ".join(str(x) for x in v if x)
+    v = str(v or "").strip()
+    return "" if v in ("—", "-", "null", "None") else v
+
+
+def textos_de_busca(meta: dict, titulo: str, autor: str, lang_html: str) -> tuple[str, str, str]:
+    """(título da aba, descrição, «em que língua») de uma obra, para o buscador.
+
+    O <title> é o que o Google mostra em azul e pesa mais que tudo no que a
+    página "é". Só "Leviathan · Pedra Angular" não dizia nem o autor nem a
+    língua — e quem procura escreve "Hobbes latim" (Διαφορεύς, 2026-12-14).
+    Agora: "Leviathan — Thomas Hobbes (latim, 1668)". A descrição é a frase
+    sob o título no resultado: diz o que há, numa língua que se lê."""
+    autor = _autores(autor)
+    idioma = NOME_IDIOMA.get(lang_html, "")
+    ano = _ano(meta)
+    entre = ", ".join(x for x in (idioma, ano) if x)
+    titulo_pagina = titulo
+    if autor and autor.lower() not in titulo.lower():
+        titulo_pagina += f" — {autor}"
+    if entre and titulo_pagina.endswith(")"):
+        # "Mateus (Novo Testamento Grego, SBLGNT)": um parêntese só
+        titulo_pagina = titulo_pagina[:-1] + f"; {entre})"
+    elif entre:
+        titulo_pagina += f" ({entre})"
+    frase = titulo + (f", de {autor}" if autor and autor.lower() not in titulo.lower() else "")
+    if idioma:
+        frase += f", em {idioma}"
+    if ano:
+        frase += f" ({ano})"
+    trad = _autores(meta.get("translator"))
+    if trad:
+        frase += f", tradução de {trad}"
+    descricao = (f"{frase}. Texto integral, gratuito e sem cadastro, com as referências "
+                 "canônicas e como citar. Pedra Angular, biblioteca de textos-fonte.")
+    return titulo_pagina, descricao, idioma
+
+
+def json_ld_obra(meta: dict, titulo: str, autor: str, lang_html: str, url: str,
+                 descricao: str, site: str) -> str:
+    """Dados estruturados (schema.org) da obra: dizem ao Google, sem adivinhar,
+    que a página é um livro, de quem, em que língua, de graça e sob que
+    licença."""
+    dados: dict = {
+        "@context": "https://schema.org",
+        "@type": "Book",
+        "name": titulo,
+        "url": url,
+        "description": descricao,
+        "isAccessibleForFree": True,
+        "publisher": {"@type": "Organization", "name": "Pedra Angular", "url": site + "/"},
+        "isPartOf": {"@type": "WebSite", "name": "Pedra Angular", "url": site + "/"},
+    }
+    if lang_html:
+        dados["inLanguage"] = lang_html
+    if meta.get("original_title") and str(meta["original_title"]) != titulo:
+        dados["alternateName"] = str(meta["original_title"])
+    autores = meta.get("author") or autor
+    autores = [a for a in (autores if isinstance(autores, list) else [autores]) if _autores(a)]
+    if autores:
+        dados["author"] = [{"@type": "Person", "name": str(a)} for a in autores]
+    if _autores(meta.get("translator")):
+        trads = meta["translator"]
+        dados["translator"] = [{"@type": "Person", "name": str(t)}
+                               for t in (trads if isinstance(trads, list) else [trads])]
+    ano = meta.get("year_original")
+    if isinstance(ano, int) and ano > 0:
+        dados["dateCreated"] = str(ano)
+    if meta.get("urn"):
+        dados["identifier"] = str(meta["urn"])
+    lic = str(meta.get("license") or "")
+    m = re.match(r"CC-(BY(?:-SA|-NC|-ND)*)-(\d\.\d)$", lic, re.I)
+    if m:
+        dados["license"] = f"https://creativecommons.org/licenses/{m[1].lower()}/{m[2]}/"
+    elif lic.upper() in ("PUBLIC-DOMAIN", "PD", "CC0", "CC0-1.0"):
+        dados["license"] = "https://creativecommons.org/publicdomain/zero/1.0/" if "CC0" in lic.upper() \
+            else "https://creativecommons.org/publicdomain/mark/1.0/"
+    corpo = json.dumps(dados, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{corpo}</script>'
+
+
 def lang_do_documento(meta: dict) -> str:
     """BCP 47 do `language:` da obra, sem relatar desconhecido (isso é papel
     do idioma_bcp47, que conta cada obra uma vez só)."""
     bruto = meta.get("language")
     if isinstance(bruto, list):
         bruto = bruto[0] if bruto else ""
-    return IDIOMAS_BCP47.get(str(bruto or "").strip().split("/")[0].strip().lower(), "")
+    return IDIOMAS_BCP47.get(_idioma_primario(str(bruto or "")), "")
 
 
 def corpo_da_obra(md: str, meta: dict, raiz_corpus: Path, slug: str) -> tuple[str, int]:
@@ -1096,9 +1231,17 @@ def gerar_obra(entrada: dict, raiz_corpus: Path, template: str, saida: Path, css
         autor = meta.get("translator", "")
     corpo, n_head = corpo_da_obra(md, meta, raiz_corpus, slug)
     lang_html = idioma_bcp47(meta.get("language"))
-    descricao = " · ".join(
-        [p for p in [titulo, autor, meta.get("source", "")[:120]] if p]
-    )
+    titulo_pagina, descricao, _ = textos_de_busca(meta, titulo, autor, lang_html)
+    url_obra = f"{site}/rolo/{slug}.html"
+    busca = "\n".join([
+        f'<link rel="canonical" href="{atributo(url_obra)}">',
+        '<meta property="og:type" content="book">',
+        '<meta property="og:site_name" content="Pedra Angular">',
+        f'<meta property="og:title" content="{atributo(titulo_pagina)}">',
+        f'<meta property="og:description" content="{atributo(descricao)}">',
+        f'<meta property="og:url" content="{atributo(url_obra)}">',
+        json_ld_obra(meta, titulo, autor, lang_html, url_obra, descricao, site),
+    ])
     # Publicado ao lado do app, o .md já está servido em /livros/ — copiá-lo para
     # /rolo/ seria duplicar o corpus inteiro no site sem ganhar nada. Solto (num
     # pendrive, numa pasta), o gêmeo é a única forma de ter a fonte por perto.
@@ -1122,9 +1265,10 @@ def gerar_obra(entrada: dict, raiz_corpus: Path, template: str, saida: Path, css
         {
             "HTML_LANG": lang_html,
             "TITULO": html.escape(titulo),
-            "AUTOR": html.escape(autor),
+            "TITULO_PAGINA": html.escape(titulo_pagina),
+            "AUTOR": html.escape(_autores(autor)),
             "DESCRICAO": atributo(descricao),
-            "META_TAGS": meta_tags(meta),
+            "META_TAGS": meta_tags(meta) + "\n" + busca,
             "SLUG": atributo(slug),
             "MD_HREF": atributo(md_href),
             "FICHA": ficha_html(meta, slug, md_href, site),
@@ -1232,6 +1376,7 @@ def gerar_colecao(nome: str, entradas: list[dict], raiz_corpus: Path, template: 
         {
             "HTML_LANG": "pt-BR",
             "TITULO": html.escape(nome_bonito(nome)),
+            "TITULO_PAGINA": html.escape(nome_bonito(nome)),
             "AUTOR": f"{len(entradas)} obras",
             "DESCRICAO": atributo(f"{nome_bonito(nome)} — {len(entradas)} obras · Pedra Angular"),
             "META_TAGS": '<meta name="generator" content="gerador_rolo.py — Pedra Angular">',
@@ -1902,7 +2047,8 @@ def barra_angular(prefixo: str = "") -> str:
     )
 
 
-def cabeca(titulo: str, prefixo: str = "", extra_head: str = "") -> list[str]:
+def cabeca(titulo: str, prefixo: str = "", extra_head: str = "", descricao: str = "",
+           canonico: str = "") -> list[str]:
     """Abre a página de índice já com a casca inteira. Fecha com
     `</div></body></html>` — um `</div>` só, o do `.w`, como antes.
 
@@ -1914,6 +2060,7 @@ def cabeca(titulo: str, prefixo: str = "", extra_head: str = "") -> list[str]:
         "<!DOCTYPE html><html lang=pt-BR data-theme=noite><head><meta charset=UTF-8>",
         '<meta name="viewport" content="width=device-width, initial-scale=1.0">',
         f"<title>{html.escape(titulo)} · Pedra Angular</title>",
+        cabeca_busca(descricao, canonico),
         extra_head,
         casca_css(prefixo),
         CASCA_JS,
@@ -2220,7 +2367,15 @@ def gerar_no_indice(obras: list[dict], colecao: str, caminho: tuple[str, ...],
         else:
             proprias.append(o)
 
-    linhas = cabeca(titulo, prefixo)
+    # A descrição nomeia os autores mais presentes: quem busca "Hobbes latim"
+    # tem de achar "Hobbes" e "latim" nesta página, e não só no título da obra.
+    freq = Counter(_autores(o.get("autor")) for o in obras if _autores(o.get("autor")))
+    nomes = [n for n, _ in freq.most_common(10)]
+    descricao = (f"{' / '.join([nome_bonito(colecao)] + [nome_bonito(p) for p in caminho])}: "
+                 f"{len(obras)} obra{'s' if len(obras) != 1 else ''}"
+                 + (f" de {', '.join(nomes)}" + (" e outros" if len(freq) > len(nomes) else "") if nomes else "")
+                 + ". Texto integral, gratuito, na língua original e em tradução. Pedra Angular.")
+    linhas = cabeca(titulo, prefixo, descricao=descricao)
     # O Φ saiu do <h1> e virou botão na barra: aqui ele era enfeite mudo, lá
     # ele abre a coleção. Um Φ por página, e ele faz alguma coisa.
     linhas.append(f"<h1>{html.escape(titulo)}</h1>")
@@ -2375,6 +2530,21 @@ def escolher_piloto(livros: list[dict]) -> list[dict]:
     return escolhidos
 
 # ---------------------------------------------------------------- main
+# Um sitemap aceita até 50.000 endereços (e 50 MB). Em 2026-12-14 o nosso tinha
+# 44.324 — a três levas de livros de passar do teto, e passado o teto o Google
+# recusa o ARQUIVO INTEIRO, não só o excesso. Vai dividido, com folga.
+LIMITE_SITEMAP = 40_000
+
+
+def _escrever_urlset(destino: Path, urls: list[str]) -> None:
+    linhas = ['<?xml version="1.0" encoding="UTF-8"?>',
+              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u in urls:
+        linhas.append(f"  <url><loc>{html.escape(u)}</loc></url>")
+    linhas.append("</urlset>")
+    destino.write_text("\n".join(linhas) + "\n", encoding="utf-8")
+
+
 def gerar_sitemap(saida: Path, site: str) -> int:
     """Lista para o buscador TODA página do rolo que vale indexar.
 
@@ -2387,8 +2557,17 @@ def gerar_sitemap(saida: Path, site: str) -> int:
     partir das fichas: assim ela não pode divergir do que está no disco. Páginas
     com `noindex` ficam de fora — são os ids aposentados, que existem para
     responder a endereços antigos e não para aparecer na busca duas vezes.
+
+    Desde 2026-12-14 sai em DOIS grupos, sob um índice (sitemap.xml):
+      sitemap-obras.xml      a raiz, os índices e as obras inteiras (~3 mil)
+      sitemap-partes-N.xml   as páginas de capítulo (~40 mil), em fatias
+    O Search Console relata cada arquivo à parte: dá para ver se as OBRAS
+    entram no índice, sem que 40 mil capítulos escondam o número. E o teto de
+    50 mil endereços por arquivo deixa de ser um precipício.
     """
-    urls = [site.rstrip("/") + "/"]          # a raiz, que é o app
+    raiz = site.rstrip("/")
+    obras = [raiz + "/"]          # a raiz, que é o app
+    partes: list[str] = []
     for caminho in sorted(saida.rglob("*.html")):
         rel = caminho.relative_to(saida).as_posix()
         # amostra só a cabeça: o corpo de uma obra pode ter megabytes
@@ -2396,17 +2575,33 @@ def gerar_sitemap(saida: Path, site: str) -> int:
             cabeca_do_arquivo = fh.read(4096)
         if "noindex" in cabeca_do_arquivo:
             continue
-        urls.append(f"{site.rstrip('/')}/rolo/{rel}")
+        url = f"{raiz}/rolo/{rel}"
+        # pasta de partes = /rolo/<id>/, a única que tem index.html dentro
+        eh_parte = (caminho.parent != saida and caminho.name != "index.html"
+                    and (caminho.parent / "index.html").exists())
+        (partes if eh_parte else obras).append(url)
 
+    destino = saida.parent
+    for velho in destino.glob("sitemap-*.xml"):
+        velho.unlink()
+    arquivos = []
+    _escrever_urlset(destino / "sitemap-obras.xml", obras)
+    arquivos.append("sitemap-obras.xml")
+    for n, ini in enumerate(range(0, len(partes), LIMITE_SITEMAP), start=1):
+        nome = f"sitemap-partes-{n}.xml"
+        _escrever_urlset(destino / nome, partes[ini:ini + LIMITE_SITEMAP])
+        arquivos.append(nome)
+
+    # O índice fica na RAIZ do site, e não dentro de /rolo: um sitemap só pode
+    # listar endereços do próprio diretório para baixo, e ele precisa listar a
+    # raiz. Mesmo nome de antes: o robots.txt e o Search Console não mudam.
     linhas = ['<?xml version="1.0" encoding="UTF-8"?>',
-              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for u in urls:
-        linhas.append(f"  <url><loc>{html.escape(u)}</loc></url>")
-    linhas.append("</urlset>")
-    # Fica na RAIZ do site, e não dentro de /rolo: um sitemap só pode listar
-    # endereços do próprio diretório para baixo, e ele precisa listar a raiz.
-    (saida.parent / "sitemap.xml").write_text("\n".join(linhas) + "\n", encoding="utf-8")
-    return len(urls)
+              '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for nome in arquivos:
+        linhas.append(f"  <sitemap><loc>{html.escape(raiz)}/{nome}</loc></sitemap>")
+    linhas.append("</sitemapindex>")
+    (destino / "sitemap.xml").write_text("\n".join(linhas) + "\n", encoding="utf-8")
+    return len(obras) + len(partes)
 
 
 def main() -> int:

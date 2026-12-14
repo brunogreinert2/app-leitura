@@ -2,11 +2,11 @@
 id: safo-fragmentos-grc-wharton-1908
 type: primary_text
 title: "Σαπφώ: Ἀποσπάσματα"
-subtitle: "Fragments of Sappho in Greek, in Bergk's numbering, as printed by H. T. Wharton (4th ed., 1908)"
+subtitle: "Fragments of Sappho in Greek, in Bergk's numbering, as printed by H. T. Wharton (5th ed., 1908)"
 author: Sappho
 editor: Henry Thornton Wharton
-base_edition: "Sappho: Memoir, Text, Selected Renderings and a Literal Translation, by Henry Thornton Wharton, 4th ed. (London: John Lane, The Bodley Head; New York: John Lane Company, 1908); Greek text after Theodor Bergk, Poetae Lyrici Graeci, vol. III, 4th ed. (Leipzig: Teubner, 1882)"
-cite_in: "WHARTON, Henry Thornton (ed.). Sappho: memoir, text, selected renderings and a literal translation. 4. ed. Londres: John Lane; Nova York: John Lane Company, 1908"
+base_edition: "Sappho: Memoir, Text, Selected Renderings and a Literal Translation, by Henry Thornton Wharton, 5th ed. (London: John Lane, The Bodley Head; New York: John Lane Company, 1908); Greek text after Theodor Bergk, Poetae Lyrici Graeci, vol. III, 4th ed. (Leipzig: Teubner, 1882)"
+cite_in: "WHARTON, Henry Thornton (ed.). Sappho: memoir, text, selected renderings and a literal translation. 5. ed. Londres: John Lane; Nova York: John Lane Company, 1908"
 year_original: 7th–6th century BCE
 publication_year: 1908
 language: grc

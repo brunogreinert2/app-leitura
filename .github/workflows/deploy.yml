@@ -120,7 +120,15 @@ jobs:
         id: rolos-vistos
         uses: actions/cache/restore@v4
         with:
-          path: dist/rolo
+          # O gerador escreve também FORA de /rolo/: o sitemap (índice e
+          # fatias), o resolvedor /urn/ e o 404. Guardar só dist/rolo fazia todo
+          # deploy sem livro novo publicar o site SEM sitemap, sem /urn/ e sem
+          # 404 (visto nos deploys de 4 e 5/12/2026). Os mesmos caminhos no save.
+          path: |
+            dist/rolo
+            dist/urn
+            dist/404.html
+            dist/sitemap*.xml
           key: rolos-${{ hashFiles('public/livros/**', 'scripts/rolo/**', '!scripts/rolo/__pycache__/**', 'CITATION.cff') }}
       - name: Gerar rolos estáticos em /rolo/
         if: steps.rolos-vistos.outputs.cache-hit != 'true'
@@ -135,12 +143,47 @@ jobs:
         if: steps.rolos-vistos.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
-          path: dist/rolo
+          path: |
+            dist/rolo
+            dist/urn
+            dist/404.html
+            dist/sitemap*.xml
           key: ${{ steps.rolos-vistos.outputs.cache-primary-key }}
       - name: Rolos do cache
         if: steps.rolos-vistos.outputs.cache-hit == 'true'
         run: |
           echo "rolos do cache (acervo igual): $(ls dist/rolo/*.html | wc -l) · $(du -sh dist/rolo | cut -f1)"
+          # sem o sitemap o Google perde o caminho até as obras: não publica
+          test -s dist/sitemap.xml && test -s dist/sitemap-obras.xml
+
+      # ---- EPUB de cada obra e a página de download (2026-12-14) ----
+      # /epub/<id>.epub feito pelo Pandoc do mesmo .md, e /baixar/<id>.html,
+      # a página que o botão «Baixar EPUB» do app abre (ficha, download, apoio,
+      # anúncio só onde a licença deixa). Derivados, como os rolos: nascem
+      # aqui e não no git. Os EPUBs (~100 MB, ~4 min) vêm do cache se o acervo
+      # e o gerador não mudaram; as páginas se refazem sempre (segundos), para
+      # que trocar o Pix ou o AdSense em scripts/epub/apoio.json não refaça
+      # 1.800 EPUBs.
+      - name: EPUBs já gerados deste acervo?
+        id: epubs-vistos
+        uses: actions/cache/restore@v4
+        with:
+          path: dist/epub
+          key: epubs-${{ hashFiles('public/livros/**', 'scripts/epub/gerar_epubs.py') }}
+      - name: Instalar o Pandoc
+        if: steps.epubs-vistos.outputs.cache-hit != 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq pandoc && pandoc --version | head -1
+      - name: Gerar EPUBs e páginas de download
+        run: |
+          python scripts/epub/gerar_epubs.py --corpus public/livros --saida dist \
+            ${{ steps.epubs-vistos.outputs.cache-hit == 'true' && '--sem-epub' || '' }}
+          echo "EPUBs: $(ls dist/epub/*.epub | wc -l) · $(du -sh dist/epub | cut -f1)"
+      - name: Guardar os EPUBs
+        if: steps.epubs-vistos.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: dist/epub
+          key: ${{ steps.epubs-vistos.outputs.cache-primary-key }}
 
       # ---- o Pórtico em /portico/ (2026-09-29) ----
       # A norma, o andamento público, o diário e o conferidor de .md. As fontes
