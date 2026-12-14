@@ -223,6 +223,15 @@ export function DetailsDialog({ open, onClose, entry, parsed, catalog, persisten
         </dl>
         {!entry.local && (
           <>
+            {/* EPUB (2026-12-14): o mesmo .md passado no Pandoc durante o deploy
+                (scripts/epub/gerar_epubs.py). O botão abre a página de download,
+                não o arquivo: lá ficam a ficha, o pedido de apoio e, se a
+                licença deixar, o anúncio. Abre fora do app, como o Pórtico. */}
+            {entry.autor !== 'Personagem' && !entry.dicionario && (
+              <a className="wikilink-box-open" href={`/baixar/${encodeURIComponent(entry.id)}.html`} target="_blank" rel="noopener">
+                {t('detalhes.baixarEpub')} <span aria-hidden="true">↗</span>
+              </a>
+            )}
             <button className="wikilink-box-open" onClick={() => copiar(permalink, 'app')}>
               {t(copied === 'app' ? 'detalhes.copiado' : 'detalhes.copiarLink')}
             </button>

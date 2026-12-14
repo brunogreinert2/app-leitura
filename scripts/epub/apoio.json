@@ -1,0 +1,9 @@
+{
+  "_leia": "Dados da página de download (/baixar/<id>.html). null = ainda não existe; a página omite o que for null. Anúncio só aparece se adsense.client E adsense.slot estiverem preenchidos, e nunca em obra de licença NC ou fora da lista de licenças comerciais (gerar_epubs.py, LICENCAS_COM_ANUNCIO).",
+  "pix": null,
+  "apoiase": null,
+  "adsense": {
+    "client": null,
+    "slot": null
+  }
+}
