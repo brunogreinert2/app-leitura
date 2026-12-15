@@ -8,7 +8,25 @@ project: pedra_angular
 license: CC-BY-SA-4.0
 ---
 
-This is a reader for classical texts that runs **entirely on your device**: after the first visit it needs no internet at all. Tap any heading below to open that topic — in the body of a text every heading starts closed and opens with one tap.
+Read, listen to, search and explore great works of human thought. Free of charge, with no sign-up, and even without internet.
+
+This is Pedra Angular.
+
+A digital library and a reader built so that knowledge is within everyone's reach.
+
+Explore works of philosophy, literature and other classics, in their original languages or in translation.
+
+Make reading your own. Choose the size of the letters, the colours, the contrast and the voice you like best. You can also bring your own texts and use all of these features with them.
+
+No account is needed. Your files stay on your device, and your reading belongs to you alone.
+
+Pedra Angular was born of a conviction: knowledge should not be a privilege.
+
+Explore, discover, question.
+
+The library is open.
+
+Happy reading!
 
 # Install the app on your device
 
