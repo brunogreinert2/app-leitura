@@ -11,9 +11,13 @@ license: CC-BY-SA-4.0
 
 # About this project
 
-This is a reader for classical texts, built to work with no internet, no account, no ads and no tracking. The library ships with the app: once installed, the books are on your device.
+Pedra Angular is a library of classical texts and a reader built so that anyone can read them: on a phone or a computer, with no sign-up, no internet and any eyesight.
 
-It was made by an optical technician who studies Philosophy. The settings below come from the shop counter: from people who held the page at arm's length, squinted, or saw the letters doubled.
+It was made by an optical technician who studies Philosophy. The idea was born at the optician's counter, watching people hold the page at arm's length, squint, or see the letters doubled. That is why the type grows without limit, and colour, spacing and font adjust to your eyes.
+
+The books come with the app: after the first visit they live on your device and open even offline.
+
+Below is a guide to which settings tend to help in each case.
 
 # Which settings are right for me
 
@@ -100,7 +104,7 @@ The same program simulates the three forms of colour blindness and measures whet
 
 # About the library
 
-The texts are public domain, or translations made by this project. Every file declares its author, source language, translator, licence and provenance.
+The texts are in the public domain or under a free licence. Every file declares its author, source language, translator, licence and provenance.
 
 The corpus is multilingual — ancient Greek, Hebrew, Latin, Portuguese and English — and nothing is translated on screen: each work stays in the language it was written in. A translation, here, is a new work with its own address.
 
@@ -109,3 +113,7 @@ The corpus is multilingual — ancient Greek, Hebrew, Latin, Portuguese and Engl
 Almost nothing. It asks for no account, shows no ads and follows no one. It only counts visits, anonymously: how many times it was opened and which works were opened — no cookies, no record of your device's address, no idea who you are. The numbers are open to everyone on the [public dashboard](https://pedraangular.goatcounter.com). If your browser asks not to be tracked, the app does not count at all; and anyone who prefers to stay out of the count can open `pedraangular.app.br/?contar=nao` once on their device.
 
 Other than that, it is you and the text.
+
+# Contact
+
+Questions, corrections, suggestions of works or a text for the collection: **[pedraangularapp@gmail.com](mailto:pedraangularapp@gmail.com)**.
