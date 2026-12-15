@@ -154,6 +154,8 @@ This reader is part of the **Pedra Angular** project: a corpus of classical text
 
 The collection is polyglot: each work stays in the language it was written or translated into, and the app never translates it on the fly. Only the interface follows your device's language.
 
-The embedded books are in the public domain or translated by the project itself. The app asks for no account, shows no advertising and tracks no one; it only counts visits, anonymously and without cookies. It is just you and the text.
+The books are in the public domain or under a free licence, and each one's details say which. The reader asks for no account, shows no advertising and tracks no one; it only counts visits, anonymously and without cookies. It is just you and the text.
+
+**Contact:** [pedraangularapp@gmail.com](mailto:pedraangularapp@gmail.com), for questions, corrections, suggestions of works and texts for the collection.
 
 > Ὁ Διαφορεύς παρῆν.

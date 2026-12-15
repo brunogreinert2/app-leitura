@@ -8,7 +8,25 @@ project: pedra_angular
 license: CC-BY-SA-4.0
 ---
 
-Este é um leitor de textos clássicos que funciona **inteiro no seu aparelho**: depois da primeira visita, não precisa de internet para nada. Toque nos títulos abaixo para abrir cada assunto — no corpo do texto, todo título começa fechado e abre com um toque.
+Leia, ouça, pesquise e explore grandes obras do pensamento humano. Gratuitamente, sem cadastro e até mesmo sem internet.
+
+Este é o Pedra Angular.
+
+Uma biblioteca digital e um leitor desenvolvidos para que o conhecimento esteja ao alcance de todos.
+
+Explore obras de filosofia, literatura e outros clássicos, em suas línguas originais ou em traduções.
+
+Personalize sua experiência de leitura. Escolha o tamanho das letras, as cores, o contraste e a voz que mais lhe agradam. Você também pode trazer seus próprios textos e utilizar todos esses recursos.
+
+Não é necessário criar uma conta. Seus arquivos permanecem no seu aparelho, e sua leitura pertence somente a você.
+
+O Pedra Angular nasceu de uma convicção: o conhecimento não deve ser um privilégio.
+
+Explore, descubra, questione.
+
+A biblioteca está aberta.
+
+Boa leitura!
 
 # Instalar o app no seu aparelho
 
@@ -152,6 +170,8 @@ No menu **⋯** há a cópia de trecho, com duas opções: **só o visível**, q
 
 Este leitor faz parte do projeto **Pedra Angular**: um corpus de textos clássicos — filosofia antiga e moderna, Escrituras — preservado em texto puro, feito para durar e para ser lido por qualquer pessoa, em qualquer aparelho, com qualquer visão.
 
-Os livros embarcados são de domínio público ou de tradução própria do projeto. O app não pede conta, não mostra anúncio e não rastreia ninguém; só conta as visitas, de forma anônima e sem cookies. É só você e o texto.
+Os livros são de domínio público ou de licença livre, e a ficha de cada um diz qual. O leitor não pede conta, não mostra anúncio e não rastreia ninguém; só conta as visitas, de forma anônima e sem cookies. É só você e o texto.
+
+**Contato:** [pedraangularapp@gmail.com](mailto:pedraangularapp@gmail.com), para dúvidas, correções, sugestões de obras e textos para o acervo.
 
 > Ὁ Διαφορεύς παρῆν.
