@@ -11,9 +11,13 @@ license: CC-BY-SA-4.0
 
 # Sobre este projeto
 
-Este é um leitor de textos clássicos feito para funcionar sem internet, sem conta, sem anúncio e sem rastrear ninguém. O acervo vem junto com o app: uma vez instalado, os livros estão no aparelho.
+O Pedra Angular é uma biblioteca de textos clássicos e um leitor feito para que qualquer pessoa consiga lê-los: no celular ou no computador, sem cadastro, sem internet e com qualquer visão.
 
-Ele foi feito por um técnico em óptica que estuda Filosofia. Os ajustes abaixo vêm do balcão: de gente que afastava o papel, apertava os olhos ou via a letra dobrada.
+Ele foi feito por um técnico em óptica que estuda Filosofia. A ideia nasceu no balcão da ótica, vendo gente afastar o papel, apertar os olhos ou enxergar a letra dobrada. Por isso a letra cresce sem limite, e cor, espaçamento e fonte se ajustam ao seu olho.
+
+Os livros vêm junto com o app: depois da primeira visita, ficam no seu aparelho e abrem mesmo sem internet.
+
+A seguir, um guia de qual ajuste costuma ajudar em cada caso.
 
 # Qual ajuste é melhor para mim
 
@@ -100,7 +104,7 @@ O mesmo programa simula as três formas de daltonismo e mede se duas cores conti
 
 # Sobre o acervo
 
-Os textos são de domínio público ou de tradução própria do projeto. Cada arquivo declara autor, idioma de origem, tradutor, licença e procedência.
+Os textos são de domínio público ou de licença livre. Cada arquivo declara autor, idioma de origem, tradutor, licença e procedência.
 
 O corpus é poliglota — grego antigo, hebraico, latim, português, inglês e mais — e nada é traduzido na tela: cada obra fica no idioma em que foi escrita. Tradução, aqui, é obra nova com endereço próprio.
 
@@ -109,3 +113,7 @@ O corpus é poliglota — grego antigo, hebraico, latim, português, inglês e m
 Quase nada. Ele não pede conta, não mostra anúncio e não segue ninguém. Só conta visitas, de forma anônima: quantas vezes foi aberto e quais obras foram abertas — sem cookies, sem guardar o endereço do seu aparelho, sem saber quem você é. Os números ficam à vista de todos, no [painel público](https://pedraangular.goatcounter.com). Se o seu navegador pede para não ser rastreado, o app nem conta; e quem preferir ficar de fora da conta abre uma vez `pedraangular.app.br/?contar=nao` no aparelho.
 
 No mais, é você e o texto.
+
+# Contato
+
+Dúvidas, correções, sugestões de obras ou um texto para o acervo: **[pedraangularapp@gmail.com](mailto:pedraangularapp@gmail.com)**.

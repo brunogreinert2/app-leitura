@@ -160,6 +160,7 @@ dt{font-weight:700}dd{margin:0;overflow-wrap:anywhere}
 .baixar{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.5rem;padding:.8rem 1.2rem;border-radius:12px;background:var(--accent);color:var(--btn-ink);font-weight:700;font-size:1.25rem;text-decoration:none;text-align:center}
 .peso{font-weight:400;font-size:1rem}
 .outros{display:flex;flex-wrap:wrap;gap:.6rem;margin:.9rem 0 1.6rem}
+.outros+.outros{margin-top:-.8rem}
 .outros a{flex:1 1 12rem;min-height:3rem;display:flex;align-items:center;justify-content:center;padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--surface);text-decoration:none;text-align:center}
 .apoio{border:2px solid var(--accent);border-radius:12px;padding:1rem 1.2rem;margin:0 0 1.6rem}
 .apoio h2{margin:0 0 .4rem;font-size:1.25rem}
@@ -171,7 +172,7 @@ footer{font-size:.95rem;border-top:1px solid var(--line);padding-top:.8rem}
 """
 
 
-def pagina(entrada: dict, meta: dict, epub_bytes: int | None, apoio: dict) -> str:
+def pagina(entrada: dict, meta: dict, epub_bytes: int | None, apoio: dict, md_bytes: int) -> str:
     e = html.escape
     oid = entrada['id']
     titulo = plano(meta.get('title')) or entrada.get('titulo') or oid
@@ -250,6 +251,7 @@ def pagina(entrada: dict, meta: dict, epub_bytes: int | None, apoio: dict) -> st
 {f'<p class="autor">{e(autor)}</p>' if autor else ''}
 <dl>{ficha}</dl>
 {botao}
+<div class="outros"><a href="/livros/{e(entrada['arquivo'])}" download>Baixar em Markdown (.md) <span class="peso">&nbsp;({tamanho(md_bytes)})</span></a></div>
 <div class="outros">
 <a href="{app}">Ler no app</a>
 <a href="/rolo/{e(oid)}.html">Ler sem o app</a>
@@ -296,7 +298,7 @@ def main() -> int:
         if not (a.sem_epub and destino.exists()):
             erro = gerar_epub(md, destino, meta)
         n = destino.stat().st_size if destino.exists() and not erro else None
-        (dir_pag / f"{entrada['id']}.html").write_text(pagina(entrada, meta, n, apoio), encoding='utf-8')
+        (dir_pag / f"{entrada['id']}.html").write_text(pagina(entrada, meta, n, apoio, md.stat().st_size), encoding='utf-8')
         return entrada['id'], erro, pode_anuncio(meta)
 
     t0 = time.time()
