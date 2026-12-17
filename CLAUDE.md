@@ -101,6 +101,9 @@ Os ◐ são pendentes conhecidos, cada um com o motivo no próprio caso.
   - No rolo: botão "Ir para o app" na barra, logo depois de A+ (2026-12-17). O
     Google indexa os rolos, não o app; o botão leva quem chega pela busca a
     `#/livro/<id>` (no índice e nas coleções, à biblioteca). `href_app()` no gerador.
+    Logo abaixo da barra, um aviso acolhedor diz o que é o rolo (página
+    simples, endereço que não muda, para buscador e IA) e chama quem veio ler
+    para o app (`aviso_rolo()`; pedido do Διαφορεύς no mesmo dia).
   - No app: "Copiar link para IA" na ficha da obra (obra inteira) e um toque no
     número do versículo ou no marcador canônico (passagem exata). Ambos passam
     por `src/lib/rolo.ts`.

@@ -1001,6 +1001,7 @@ def cabeca_leve(titulo: str, lang: str, prefixo: str = "../", descricao: str = "
         '<a class=pular href="#conteudo">Pular para o conteúdo</a>',
         barra_angular(prefixo, app),
         '<nav id="ui-sumario" class="sumario" hidden aria-label="Sumário desta página"></nav>',
+        aviso_rolo(app),
         '<div class=w id=conteudo>',
     ]
 
@@ -1272,6 +1273,7 @@ def gerar_obra(entrada: dict, raiz_corpus: Path, template: str, saida: Path, css
             "META_TAGS": meta_tags(meta) + "\n" + busca,
             "SLUG": atributo(slug),
             "APP_HREF": atributo(href_app(slug, site)),
+            "AVISO_ROLO": aviso_rolo(href_app(slug, site)),
             "MD_HREF": atributo(md_href),
             "FICHA": ficha_html(meta, slug, md_href, site),
             "CORPO": corpo,
@@ -1384,6 +1386,7 @@ def gerar_colecao(nome: str, entradas: list[dict], raiz_corpus: Path, template: 
             "META_TAGS": '<meta name="generator" content="gerador_rolo.py — Pedra Angular">',
             "SLUG": atributo(nome.lower()),
             "APP_HREF": atributo(href_app()),
+            "AVISO_ROLO": aviso_rolo(),
             "MD_HREF": atributo(f"{nome_bonito(nome)}.md"),
             "FICHA": f"        <dt>Obras</dt><dd>{len(entradas)}</dd>\n"
                      f"        <dt>Formato</dt><dd>rolo-coleção autocontido (fonte embutida, zero rede)</dd>",
@@ -1460,6 +1463,7 @@ pre{font-family:var(--ui-mono);font-size:calc(.78rem*var(--ui-escala-fonte));lin
 .ui-botao-barra--tema{font-family:var(--ui-mono);font-weight:400;
   font-size:calc(.78rem*var(--ui-escala-fonte));}
 .ui-botao-barra[aria-pressed=true]{background:var(--ui-superficie);}
+""" + CSS_AVISO_ROLO + """
 .ui-botao-barra--app{font-family:var(--ui-mono);font-weight:700;letter-spacing:.04em;
   text-transform:uppercase;font-size:calc(.78rem*var(--ui-escala-fonte));}
 .barra-espaco{flex:1 1 0;}
@@ -2040,6 +2044,43 @@ def botao_app(href: str, classe: str = "ui-botao-barra ui-botao-barra--app") -> 
             ' aria-label="Ir para o app: abrir esta obra no leitor Pedra Angular">Ir para o app</a>')
 
 
+def aviso_rolo(app: str = "") -> str:
+    """O aviso a quem caiu no rolo pela busca (pedido do Διαφορεύς, 2026-12-17):
+    dizer com clareza o que é esta página (HTML estático, endereço que não
+    muda, feito para buscador e IA lerem) e mandar o humano para o app.
+    Mesmo texto no rolo da obra (rolo_template.html, {{AVISO_ROLO}}), nas
+    partes e no índice. `app` vazio: o aviso aponta a biblioteca do app."""
+    obra = bool(app)
+    href = app or href_app()
+    return (
+        '<aside class="aviso-rolo" aria-label="Sobre esta página">'
+        '<p class="aviso-rolo-titulo">Que bom ter você aqui! '
+        + ('Esta é a obra em forma de rolo.' if obra else 'Estes são os rolos do Pedra Angular.')
+        + '</p>'
+        '<p>Um rolo é uma página simples, feita para durar: o texto inteiro está escrito '
+        'nela, num endereço que nunca muda, pronto para buscadores e inteligências '
+        'artificiais lerem. <strong>Para quem veio ler, o lugar é o app</strong>, com '
+        'sumário, notas, busca, letra do tamanho que você quiser e leitura em voz alta, '
+        'até sem internet. De graça e sem cadastro.</p>'
+        f'<p><a class="aviso-rolo-botao" href="{atributo(href)}">'
+        + ('Ler esta obra no app →' if obra else 'Abrir a biblioteca no app →') + '</a></p>'
+        '<p class="aviso-rolo-en" lang="en">A plain, permanent copy for search engines and AI. '
+        'Reading? The app is nicer.</p>'
+        '</aside>'
+    )
+
+CSS_AVISO_ROLO = """.aviso-rolo{max-width:760px;margin:.75rem auto 0;padding:.8rem 1rem;
+  border:2px solid var(--ui-acento);border-radius:.5rem;background:var(--ui-superficie);
+  font-size:calc(.95rem*var(--ui-escala-fonte));line-height:1.5;}
+.aviso-rolo p{margin:.3rem 0;}
+.aviso-rolo-titulo{font-weight:700;color:var(--ui-acento);}
+.aviso-rolo-botao{display:inline-flex;align-items:center;min-height:2.75rem;padding:.4rem .9rem;
+  border:2px solid var(--ui-acento);border-radius:.5rem;color:var(--ui-acento);font-weight:700;
+  text-decoration:none;}
+.aviso-rolo-en{font-size:.85em;opacity:.8;}
+@media print{.aviso-rolo{display:none;}}"""
+
+
 def barra_angular(prefixo: str = "", app: str = "") -> str:
     """A Barra Angular — Φ · A− · A+ · (temas) · Ξ.
 
@@ -2096,6 +2137,7 @@ def cabeca(titulo: str, prefixo: str = "", extra_head: str = "", descricao: str 
         '<a class=pular href="#conteudo">Pular para o conteúdo</a>',
         barra_angular(prefixo, app),
         '<nav id="ui-sumario" class="sumario" hidden aria-label="Sumário desta página"></nav>',
+        aviso_rolo(app),
         '<div class=w id=conteudo>',
     ]
 
