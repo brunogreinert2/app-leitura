@@ -98,6 +98,9 @@ Os ◐ são pendentes conhecidos, cada um com o motivo no próprio caso.
     `remarkMarkers.ts` calculam aqui. Não há tabela de conversão, de propósito.
     Se um dia essas regex divergirem, os links do app passam a apontar para o
     nada sem avisar — mexeu numa, confira a outra.
+  - No rolo: botão "Ir para o app" na barra, logo depois de A+ (2026-12-17). O
+    Google indexa os rolos, não o app; o botão leva quem chega pela busca a
+    `#/livro/<id>` (no índice e nas coleções, à biblioteca). `href_app()` no gerador.
   - No app: "Copiar link para IA" na ficha da obra (obra inteira) e um toque no
     número do versículo ou no marcador canônico (passagem exata). Ambos passam
     por `src/lib/rolo.ts`.

@@ -74,6 +74,9 @@ document.documentElement.classList.add('js');
     cursor:pointer;display:inline-flex;align-items:center;justify-content:center;
     text-decoration:none;-webkit-tap-highlight-color:transparent;}
   .ui-botao-barra:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  /* "Ir para o app": texto, não letra — corpo menor, mono, como os temas */
+  .barra-topo .ui-botao-barra--app{font-family:var(--mono);font-size:calc(.78rem*var(--font-scale));
+    letter-spacing:.04em;text-transform:uppercase;}
   .barra-espaco{flex:1 1 0;}
   .sumario{margin:.4rem 0 .8rem;padding:.6rem 1rem;background:var(--surface);
     border:1px solid var(--line);border-radius:10px;}
@@ -222,6 +225,8 @@ document.documentElement.classList.add('js');
       <a class="ui-botao-barra" href="index.html" aria-label="Abrir o índice dos rolos">Φ</a>
       <button class="ui-botao-barra" type="button" data-cmd="fonte:menos" aria-label="Diminuir a letra">A−</button>
       <button class="ui-botao-barra" type="button" data-cmd="fonte:mais" aria-label="Aumentar a letra">A+</button>
+      <a class="ui-botao-barra ui-botao-barra--app" href="{{APP_HREF}}"
+         aria-label="Ir para o app: abrir esta obra no leitor Pedra Angular">Ir para o app</a>
       <span class="barra-espaco"></span>
       <button class="ui-botao-barra" type="button" id="ui-xi" aria-label="Abrir sumário"
               aria-expanded="false" aria-controls="ui-sumario">Ξ</button>
