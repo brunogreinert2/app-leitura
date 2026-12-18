@@ -1611,6 +1611,7 @@ ROTULO_EN = {
     "Aramaico": "Aramaic",
     "Arabe": "Arabic",
     "Frances": "French",
+    "Alemao": "German",
     # escola e categoria (terceiro nível): substantivos comuns, traduzem limpo
     "Aristotelismo": "Aristotelianism",
     "Biografia e Doxografia": "Biography and Doxography",
@@ -1628,6 +1629,9 @@ ROTULO_EN = {
     # ALICERCES: o terceiro nível é a esfera de quem emitiu o texto
     "Internacional": "International",
     "Iluminismo": "Enlightenment",
+    "Idealismo Alemao": "German Idealism",
+    "Jovens Hegelianos": "Young Hegelians",
+    "Filosofia Analitica": "Analytic Philosophy",
     "Moderna": "Modern",
     "Moralistas": "Moralia",
     "Neoplatonismo e Tardia": "Neoplatonism and Late Antiquity",
