@@ -989,7 +989,7 @@ def cabeca_busca(descricao: str = "", canonico: str = "") -> str:
 
 
 def cabeca_leve(titulo: str, lang: str, prefixo: str = "../", descricao: str = "",
-                canonico: str = "") -> list[str]:
+                canonico: str = "", app: str = "") -> list[str]:
     """A casca de cabeca(), com CSS e JS em arquivo compartilhado."""
     return [
         f"<!DOCTYPE html><html lang={lang or 'pt-BR'} data-theme=noite><head><meta charset=UTF-8>",
@@ -999,8 +999,9 @@ def cabeca_leve(titulo: str, lang: str, prefixo: str = "../", descricao: str = "
         f'<link rel="stylesheet" href="{prefixo}casca.css"><script src="{prefixo}casca.js"></script>',
         "</head><body>",
         '<a class=pular href="#conteudo">Pular para o conteúdo</a>',
-        barra_angular(prefixo),
+        barra_angular(prefixo, app),
         '<nav id="ui-sumario" class="sumario" hidden aria-label="Sumário desta página"></nav>',
+        aviso_rolo(app),
         '<div class=w id=conteudo>',
     ]
 
@@ -1032,7 +1033,8 @@ def escrever_partes(partes, slug: str, titulo: str, meta: dict, md_href: str, la
                       + f". Parte {k + 1} de {len(partes)}; a obra inteira e as outras partes estão "
                       "no Pedra Angular, de graça e sem cadastro.")
         pagina = cabeca_leve(f"{rotulo} · {titulo_obra}", lang_html,
-                             descricao=desc_parte, canonico=f"{base}/{nome}.html") + [
+                             descricao=desc_parte, canonico=f"{base}/{nome}.html",
+                             app=href_app(slug, site)) + [
             f"<h1>{html.escape(titulo)}</h1>",
             f"<p class=n>{html.escape(autor)}{' · ' if autor else ''}{html.escape(rotulo)}</p>",
             barra, endereco,
@@ -1047,7 +1049,7 @@ def escrever_partes(partes, slug: str, titulo: str, meta: dict, md_href: str, la
                     descricao=f"Índice das {len(partes)} partes de {titulo}"
                     + (f", de {autor_txt}" if autor_txt else "") + (f", em {idioma}" if idioma else "")
                     + ": uma página por capítulo, livro ou seção.",
-                    canonico=f"{base}/index.html")
+                    canonico=f"{base}/index.html", app=href_app(slug, site))
     linhas.append(f"<h1>{html.escape(titulo)} — partes</h1>")
     linhas.append(
         f"<p>A obra inteira está em <a href=\"../{atributo(slug)}.html\">{html.escape(base)}.html</a>. "
@@ -1270,6 +1272,8 @@ def gerar_obra(entrada: dict, raiz_corpus: Path, template: str, saida: Path, css
             "DESCRICAO": atributo(descricao),
             "META_TAGS": meta_tags(meta) + "\n" + busca,
             "SLUG": atributo(slug),
+            "APP_HREF": atributo(href_app(slug, site)),
+            "AVISO_ROLO": aviso_rolo(href_app(slug, site)),
             "MD_HREF": atributo(md_href),
             "FICHA": ficha_html(meta, slug, md_href, site),
             "CORPO": corpo,
@@ -1381,6 +1385,8 @@ def gerar_colecao(nome: str, entradas: list[dict], raiz_corpus: Path, template: 
             "DESCRICAO": atributo(f"{nome_bonito(nome)} — {len(entradas)} obras · Pedra Angular"),
             "META_TAGS": '<meta name="generator" content="gerador_rolo.py — Pedra Angular">',
             "SLUG": atributo(nome.lower()),
+            "APP_HREF": atributo(href_app()),
+            "AVISO_ROLO": aviso_rolo(),
             "MD_HREF": atributo(f"{nome_bonito(nome)}.md"),
             "FICHA": f"        <dt>Obras</dt><dd>{len(entradas)}</dd>\n"
                      f"        <dt>Formato</dt><dd>rolo-coleção autocontido (fonte embutida, zero rede)</dd>",
@@ -1457,6 +1463,9 @@ pre{font-family:var(--ui-mono);font-size:calc(.78rem*var(--ui-escala-fonte));lin
 .ui-botao-barra--tema{font-family:var(--ui-mono);font-weight:400;
   font-size:calc(.78rem*var(--ui-escala-fonte));}
 .ui-botao-barra[aria-pressed=true]{background:var(--ui-superficie);}
+""" + CSS_AVISO_ROLO + """
+.ui-botao-barra--app{font-family:var(--ui-mono);font-weight:700;letter-spacing:.04em;
+  text-transform:uppercase;font-size:calc(.78rem*var(--ui-escala-fonte));}
 .barra-espaco{flex:1 1 0;}
 :focus-visible{outline:2px solid var(--ui-acento);outline-offset:2px;}
 .pular{position:absolute;left:-9999px;}
@@ -2020,7 +2029,63 @@ def gerar_pagina_abreviaturas(fichas: list[dict], saida: Path) -> int:
     return len(por_abrev)
 
 
-def barra_angular(prefixo: str = "") -> str:
+SITE_APP = "https://pedraangular.app.br"
+
+
+def href_app(slug: str = "", site: str = SITE_APP) -> str:
+    """O endereço da obra no app: `#/livro/<id>` (o id do catálogo é eterno).
+    Sem slug, a biblioteca do app. Absoluto de propósito: o rolo também anda
+    solto (pendrive, pasta), e de lá só o endereço inteiro chega ao app."""
+    raiz = site.rstrip("/") + "/"
+    return f"{raiz}#/livro/{slug}" if slug else raiz
+
+
+def botao_app(href: str, classe: str = "ui-botao-barra ui-botao-barra--app") -> str:
+    """"Ir para o app": o Google indexa os rolos, não o app (uma SPA entrega
+    casca vazia ao robô), então quem chega pela busca cai no rolo. Este botão
+    leva da página indexada ao leitor de verdade, já na obra."""
+    return (f'<a class="{classe}" href="{atributo(href)}"'
+            ' aria-label="Ir para o app: abrir esta obra no leitor Pedra Angular">Ir para o app</a>')
+
+
+def aviso_rolo(app: str = "") -> str:
+    """O aviso a quem caiu no rolo pela busca (pedido do Διαφορεύς, 2026-12-17):
+    dizer com clareza o que é esta página (HTML estático, endereço que não
+    muda, feito para buscador e IA lerem) e mandar o humano para o app.
+    Mesmo texto no rolo da obra (rolo_template.html, {{AVISO_ROLO}}), nas
+    partes e no índice. `app` vazio: o aviso aponta a biblioteca do app."""
+    obra = bool(app)
+    href = app or href_app()
+    return (
+        '<aside class="aviso-rolo" aria-label="Sobre esta página">'
+        '<p class="aviso-rolo-titulo">Que bom ter você aqui! '
+        + ('Esta é a obra em forma de rolo.' if obra else 'Estes são os rolos do Pedra Angular.')
+        + '</p>'
+        '<p>Um rolo é uma página simples, feita para durar: o texto inteiro está escrito '
+        'nela, num endereço que nunca muda, pronto para buscadores e inteligências '
+        'artificiais lerem. <strong>Para quem veio ler, o lugar é o app</strong>, com '
+        'sumário, notas, busca, letra do tamanho que você quiser e leitura em voz alta, '
+        'até sem internet. De graça e sem cadastro.</p>'
+        f'<p><a class="aviso-rolo-botao" href="{atributo(href)}">'
+        + ('Ler esta obra no app →' if obra else 'Abrir a biblioteca no app →') + '</a></p>'
+        '<p class="aviso-rolo-en" lang="en">A plain, permanent copy for search engines and AI. '
+        'Reading? The app is nicer.</p>'
+        '</aside>'
+    )
+
+CSS_AVISO_ROLO = """.aviso-rolo{max-width:760px;margin:.75rem auto 0;padding:.8rem 1rem;
+  border:2px solid var(--ui-acento);border-radius:.5rem;background:var(--ui-superficie);
+  font-size:calc(.95rem*var(--ui-escala-fonte));line-height:1.5;}
+.aviso-rolo p{margin:.3rem 0;}
+.aviso-rolo-titulo{font-weight:700;color:var(--ui-acento);}
+.aviso-rolo-botao{display:inline-flex;align-items:center;min-height:2.75rem;padding:.4rem .9rem;
+  border:2px solid var(--ui-acento);border-radius:.5rem;color:var(--ui-acento);font-weight:700;
+  text-decoration:none;}
+.aviso-rolo-en{font-size:.85em;opacity:.8;}
+@media print{.aviso-rolo{display:none;}}"""
+
+
+def barra_angular(prefixo: str = "", app: str = "") -> str:
     """A Barra Angular — Φ · A− · A+ · (temas) · Ξ.
 
     Ordem fixa e não negociável (NORMAS.md, LEI 8 e N61): Φ na extremidade
@@ -2029,7 +2094,10 @@ def barra_angular(prefixo: str = "") -> str:
 
     Φ é a coleção: leva ao índice-raiz dos rolos, de qualquer profundidade.
     Ξ é a estrutura desta página: o sumário montado pelo script da casca.
-    Os dois são LETRAS, não ícones — acompanham tema e corpo de graça."""
+    Os dois são LETRAS, não ícones — acompanham tema e corpo de graça.
+
+    "Ir para o app" vem logo depois de A+ (o específico fica entre A+ e Ξ):
+    `app` é o endereço da obra no app; vazio, a biblioteca do app."""
     return (
         '<nav class="barra-angular" aria-label="Controles de leitura"><div>'
         f'<a class="ui-botao-barra" href="{atributo(prefixo)}index.html"'
@@ -2038,6 +2106,7 @@ def barra_angular(prefixo: str = "") -> str:
         ' aria-label="Diminuir letra">A−</button>'
         '<button class="ui-botao-barra" id="ui-mais" type="button"'
         ' aria-label="Aumentar letra">A+</button>'
+        + botao_app(app or href_app()) +
         '<span class="barra-espaco"></span>'
         '<button class="ui-botao-barra ui-botao-barra--tema" type="button"'
         ' data-tema="noite" aria-pressed="false">Noite</button>'
@@ -2052,7 +2121,7 @@ def barra_angular(prefixo: str = "") -> str:
 
 
 def cabeca(titulo: str, prefixo: str = "", extra_head: str = "", descricao: str = "",
-           canonico: str = "") -> list[str]:
+           canonico: str = "", app: str = "") -> list[str]:
     """Abre a página de índice já com a casca inteira. Fecha com
     `</div></body></html>` — um `</div>` só, o do `.w`, como antes.
 
@@ -2070,8 +2139,9 @@ def cabeca(titulo: str, prefixo: str = "", extra_head: str = "", descricao: str 
         CASCA_JS,
         "</head><body>",
         '<a class=pular href="#conteudo">Pular para o conteúdo</a>',
-        barra_angular(prefixo),
+        barra_angular(prefixo, app),
         '<nav id="ui-sumario" class="sumario" hidden aria-label="Sumário desta página"></nav>',
+        aviso_rolo(app),
         '<div class=w id=conteudo>',
     ]
 
