@@ -11464,6 +11464,96 @@
       "titulo": "Sulpiciae elegiae",
       "autor": "Sulpicia",
       "arquivo": "LITERATURA/Latim/Elegia_Latina/Sulpicia/Elegias/Sulpicia_Elegias_lat_Mahoney.md"
+    },
+    {
+      "id": "frege-ueber-sinn-und-bedeutung-de-1892",
+      "titulo": "Über Sinn und Bedeutung",
+      "autor": "Gottlob Frege",
+      "arquivo": "FILOSOFIA/Alemao/Filosofia_Analitica/Frege/Ueber_Sinn_und_Bedeutung/Frege_Ueber_Sinn_und_Bedeutung_de_1892.md"
+    },
+    {
+      "id": "fichte-ueber-den-begriff-der-wissenschaftslehre-de-1794",
+      "titulo": "Ueber den Begriff der Wissenschaftslehre oder der sogenannten Philosophie",
+      "autor": "Johann Gottlieb Fichte",
+      "arquivo": "FILOSOFIA/Alemao/Idealismo_Alemao/Fichte/Ueber_den_Begriff_der_Wissenschaftslehre/Fichte_Ueber_den_Begriff_der_Wissenschaftslehre_de_1794.md"
+    },
+    {
+      "id": "hegel-phaenomenologie-des-geistes-de-1807",
+      "titulo": "System der Wissenschaft. Erster Theil, die Phänomenologie des Geistes",
+      "autor": "Georg Wilhelm Friedrich Hegel",
+      "arquivo": "FILOSOFIA/Alemao/Idealismo_Alemao/Hegel/Phaenomenologie_des_Geistes/Hegel_Phaenomenologie_des_Geistes_de_1807.md"
+    },
+    {
+      "id": "kant-critik-der-practischen-vernunft-de-1788",
+      "titulo": "Critik der practischen Vernunft",
+      "autor": "Immanuel Kant",
+      "arquivo": "FILOSOFIA/Alemao/Idealismo_Alemao/Kant/Critik_der_practischen_Vernunft/Kant_Critik_der_practischen_Vernunft_de_1788.md"
+    },
+    {
+      "id": "kant-critik-der-reinen-vernunft-de-1781",
+      "titulo": "Critik der reinen Vernunft",
+      "autor": "Immanuel Kant",
+      "arquivo": "FILOSOFIA/Alemao/Idealismo_Alemao/Kant/Critik_der_reinen_Vernunft/Kant_Critik_der_reinen_Vernunft_de_1781.md"
+    },
+    {
+      "id": "kant-critik-der-urtheilskraft-de-1790",
+      "titulo": "Critik der Urtheilskraft",
+      "autor": "Immanuel Kant",
+      "arquivo": "FILOSOFIA/Alemao/Idealismo_Alemao/Kant/Critik_der_Urtheilskraft/Kant_Critik_der_Urtheilskraft_de_1790.md"
+    },
+    {
+      "id": "kant-was-ist-aufklaerung-de-1784",
+      "titulo": "Beantwortung der Frage: Was ist Aufklärung?",
+      "autor": "Immanuel Kant",
+      "arquivo": "FILOSOFIA/Alemao/Idealismo_Alemao/Kant/Was_ist_Aufklaerung/Kant_Was_ist_Aufklaerung_de_1784.md"
+    },
+    {
+      "id": "nietzsche-also-sprach-zarathustra-de-1883-v01",
+      "titulo": "Also sprach Zarathustra. Ein Buch für Alle und Keinen",
+      "autor": "Friedrich Nietzsche",
+      "arquivo": "FILOSOFIA/Alemao/Idealismo_Alemao/Nietzsche/Also_sprach_Zarathustra/Nietzsche_Also_sprach_Zarathustra_de_1883_v01.md"
+    },
+    {
+      "id": "nietzsche-also-sprach-zarathustra-de-1883-v02",
+      "titulo": "Also sprach Zarathustra. Ein Buch für Alle und Keinen",
+      "autor": "Friedrich Nietzsche",
+      "arquivo": "FILOSOFIA/Alemao/Idealismo_Alemao/Nietzsche/Also_sprach_Zarathustra/Nietzsche_Also_sprach_Zarathustra_de_1883_v02.md"
+    },
+    {
+      "id": "nietzsche-also-sprach-zarathustra-de-1884-v03",
+      "titulo": "Also sprach Zarathustra. Ein Buch für Alle und Keinen",
+      "autor": "Friedrich Nietzsche",
+      "arquivo": "FILOSOFIA/Alemao/Idealismo_Alemao/Nietzsche/Also_sprach_Zarathustra/Nietzsche_Also_sprach_Zarathustra_de_1884_v03.md"
+    },
+    {
+      "id": "nietzsche-also-sprach-zarathustra-de-1891-v04",
+      "titulo": "Also sprach Zarathustra. Ein Buch für Alle und Keinen",
+      "autor": "Friedrich Nietzsche",
+      "arquivo": "FILOSOFIA/Alemao/Idealismo_Alemao/Nietzsche/Also_sprach_Zarathustra/Nietzsche_Also_sprach_Zarathustra_de_1891_v04.md"
+    },
+    {
+      "id": "nietzsche-die-geburt-der-tragoedie-de-1872",
+      "titulo": "Die Geburt der Tragödie aus dem Geiste der Musik",
+      "autor": "Friedrich Nietzsche",
+      "arquivo": "FILOSOFIA/Alemao/Idealismo_Alemao/Nietzsche/Die_Geburt_der_Tragoedie/Nietzsche_Die_Geburt_der_Tragoedie_de_1872.md"
+    },
+    {
+      "id": "mendelssohn-ueber-die-frage-was-heisst-aufklaeren-de-1784",
+      "titulo": "Ueber die Frage: was heißt aufklären?",
+      "autor": "Moses Mendelssohn",
+      "arquivo": "FILOSOFIA/Alemao/Iluminismo/Mendelssohn/Was_heisst_aufklaeren/Mendelssohn_Ueber_die_Frage_was_heisst_aufklaeren_de_1784.md"
+    },
+    {
+      "id": "feuerbach-das-wesen-des-christenthums-de-1841",
+      "titulo": "Das Wesen des Christenthums",
+      "autor": "Ludwig Feuerbach",
+      "arquivo": "FILOSOFIA/Alemao/Jovens_Hegelianos/Feuerbach/Das_Wesen_des_Christenthums/Feuerbach_Das_Wesen_des_Christenthums_de_1841.md"
+    },
+    {
+      "id": "stirner-der-einzige-und-sein-eigenthum-de-1845",
+      "titulo": "Der Einzige und sein Eigenthum",
+      "autor": "Max Stirner",
+      "arquivo": "FILOSOFIA/Alemao/Jovens_Hegelianos/Stirner/Der_Einzige_und_sein_Eigenthum/Stirner_Der_Einzige_und_sein_Eigenthum_de_1845.md"
     }
   ],
   "redirecionamentos": {

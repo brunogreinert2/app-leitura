@@ -713,6 +713,8 @@ ferreira-manual-do-cidadao-pt-1834-v01
 ferreira-manual-do-cidadao-pt-1834-v02
 ferreira-manual-do-cidadao-pt-1834-v03
 ferreira-preleccoes-philosophicas-pt-1813
+feuerbach-das-wesen-des-christenthums-de-1841
+fichte-ueber-den-begriff-der-wissenschaftslehre-de-1794
 filolau-fragmentos-grc-diels-1922
 filon-de-abrahamo-en-yonge-1854
 filon-de-abrahamo-grc-cohn-1902
@@ -776,6 +778,7 @@ filon-quod-deus-sit-immutabilis-en-yonge-1854
 filon-quod-deus-sit-immutabilis-grc-wendland-1897
 filon-quod-omnis-probus-liber-sit-en-yonge-1855
 filon-quod-omnis-probus-liber-sit-grc-cohn-reiter-1915
+frege-ueber-sinn-und-bedeutung-de-1892
 genesis-grc-lxx-swe
 gorgias-defesa-de-palamedes-grc-blass-1908
 gorgias-defesa-de-palamedes-pt-cavalcante-2016
@@ -785,6 +788,7 @@ gorgias-fragmentos-grc-diels-1922
 gorgias-testemunhos-grc-diels-1922
 habacuque-grc-lxx-swe
 hecateu-de-abdera-fragmentos-grc-diels-1922
+hegel-phaenomenologie-des-geistes-de-1807
 heraclito-fragmentos-grc-diels-1922
 hermas-the-shepherd-of-hermas-eng-kirsopp-lake-1913
 hermes-trismegisto-a-cratera-ou-a-monada-pt-cesar-2023
@@ -1034,6 +1038,10 @@ juliano-tlg011-grc-wilmer-cave-wright-1913
 juliano-tlg012-grc-wilmer-cave-wright-1913
 juliano-tlg017-grc-wilmer-cave-wright-1923
 kant-critica-da-razao-pura-pt-merege-2001
+kant-critik-der-practischen-vernunft-de-1788
+kant-critik-der-reinen-vernunft-de-1781
+kant-critik-der-urtheilskraft-de-1790
+kant-was-ist-aufklaerung-de-1784
 lactancio-de-mortibus-persecutorum-lat-latinlibrary-sd
 lactancio-divinae-institutiones-lat-latinlibrary-sd
 lamentacoes-grc-lxx-swe
@@ -1055,6 +1063,7 @@ martinho-de-braga-exhortatio-humilitatis-lat-latinlibrary-sd
 martinho-de-braga-formula-vitae-honestae-lat-latinlibrary-sd
 melisso-fragmentos-grc-diels-1922
 melisso-testemunhos-grc-diels-1922
+mendelssohn-ueber-die-frage-was-heisst-aufklaeren-de-1784
 miguel-de-efeso-in-de-incessu-animalium-grc-hayduck-1904
 miguel-de-efeso-in-de-motu-animalium-grc-hayduck-1904
 miguel-de-efeso-in-de-partibus-animalium-grc-hayduck-1904
@@ -1067,7 +1076,12 @@ musonio-rufo-cartas-espurias-grc-hense-1905
 musonio-rufo-diatribes-grc-hense-1905
 musonio-rufo-fragmentos-grc-hense-1905
 naum-grc-lxx-swe
+nietzsche-also-sprach-zarathustra-de-1883-v01
+nietzsche-also-sprach-zarathustra-de-1883-v02
+nietzsche-also-sprach-zarathustra-de-1884-v03
+nietzsche-also-sprach-zarathustra-de-1891-v04
 nietzsche-assim-falava-zaratustra-pt-mendesdesouza-2002
+nietzsche-die-geburt-der-tragoedie-de-1872
 numeros-grc-lxx-swe
 obadias-grc-lxx-swe
 odes-grc-lxx-swe
@@ -1637,6 +1651,7 @@ sophia-direitos-das-mulheres-fr-pt-gardeton-floresta-1833
 sophia-direitos-das-mulheres-pt-floresta-1833
 sophia-les-droits-des-femmes-fr-gardeton-1826
 spinoza-ethics-en-elwes-1883
+stirner-der-einzige-und-sein-eigenthum-de-1845
 sulpicia-elegias-lat-mahoney
 susana-grc-lxx-swe-og
 susana-grc-lxx-swe-teod
