@@ -23,6 +23,7 @@ status: draft
 project: pedra_angular
 related:
 - kant-der-streit-der-facultaeten-de-1798
+- kant-o-conflito-das-faculdades-pt-diaphoreus-2026
 scope: "The whole work, unit by unit: preface (with the royal rescript of 1794 and Kant's answer) and the three sections (theological, juridical and medical faculty), German above and Portuguese below, with all of Kant's footnotes in both languages; dedication, title pages and printed table of contents left out."
 urn_work: urn:cts:pedraAngular:pa0017.pa005
 urn: urn:cts:pedraAngular:pa0017.pa005.pa-por1

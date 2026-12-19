@@ -1043,6 +1043,7 @@ kant-critik-der-reinen-vernunft-de-1781
 kant-critik-der-urtheilskraft-de-1790
 kant-der-streit-der-facultaeten-de-1798
 kant-o-conflito-das-faculdades-de-pt-diaphoreus-2026
+kant-o-conflito-das-faculdades-pt-diaphoreus-2026
 kant-was-ist-aufklaerung-de-1784
 lactancio-de-mortibus-persecutorum-lat-latinlibrary-sd
 lactancio-divinae-institutiones-lat-latinlibrary-sd
