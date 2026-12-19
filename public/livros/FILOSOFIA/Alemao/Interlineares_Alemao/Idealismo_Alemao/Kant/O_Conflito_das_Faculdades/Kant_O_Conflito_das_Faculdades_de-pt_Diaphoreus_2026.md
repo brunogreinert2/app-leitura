@@ -705,7 +705,7 @@ cite_in: "KANT, Immanuel. O Conflito das Faculdades (Alemão–Português). Trad
 
 **Português**
 
-> Desta maneira bem poderia chegar-se um dia a que os últimos fossem os primeiros (a faculdade inferior, a superior)[^8IA]: não, decerto, no exercício do poder, mas no conselho a quem o detém (o governo), que encontraria na liberdade da faculdade de filosofia e na compreensão que dela lhe resulta, melhor do que na sua própria autoridade absoluta, meios para alcançar os seus fins.
+> Desta maneira bem poderia chegar-se um dia a que os últimos fossem os primeiros (a faculdade inferior, a superior)[^8IA]\: não, decerto, no exercício do poder, mas no conselho a quem o detém (o governo), que encontraria na liberdade da faculdade de filosofia e na compreensão que dela lhe resulta, melhor do que na sua própria autoridade absoluta, meios para alcançar os seus fins.
 ^por
 
 ### Resultado. · *Resultat.*
@@ -759,7 +759,7 @@ cite_in: "KANT, Immanuel. O Conflito das Faculdades (Alemão–Português). Trad
 
 **Português**
 
-> A este veículo (isto é, àquilo que se acrescenta ainda à doutrina da religião) pertence também o *método de ensino*, que se pode considerar como deixado aos próprios apóstolos, e não como revelação divina, mas pode-se tomá-lo como válido em relação ao modo de pensar daqueles tempos (*κατ᾿ ἄνθρωπον*) e não como pontos de doutrina em si mesmos (*κατ᾿ ἀλήθειαν*)[^pa14]: e isto, ou negativamente, como simples tolerância de certas opiniões então dominantes, em si errôneas, para não chocar uma ilusão dominante daquele tempo, que no essencial porém não se opunha à religião (por exemplo, a dos possessos); ou também positivamente, para se servir da predileção de um povo pela sua antiga fé eclesiástica, que agora devia ter fim, a fim de introduzir a nova. (Por exemplo, a interpretação da história da antiga aliança como prefiguração do que aconteceu na nova; a qual, como judaísmo, se for erroneamente acolhida na doutrina da fé como peça dela, bem nos pode arrancar o suspiro: *nunc istae reliquiae nos exercent*. *Cícero.*)[^pa15]
+> A este veículo (isto é, àquilo que se acrescenta ainda à doutrina da religião) pertence também o *método de ensino*, que se pode considerar como deixado aos próprios apóstolos, e não como revelação divina, mas pode-se tomá-lo como válido em relação ao modo de pensar daqueles tempos (*κατ᾿ ἄνθρωπον*) e não como pontos de doutrina em si mesmos (*κατ᾿ ἀλήθειαν*)[^pa14]\: e isto, ou negativamente, como simples tolerância de certas opiniões então dominantes, em si errôneas, para não chocar uma ilusão dominante daquele tempo, que no essencial porém não se opunha à religião (por exemplo, a dos possessos); ou também positivamente, para se servir da predileção de um povo pela sua antiga fé eclesiástica, que agora devia ter fim, a fim de introduzir a nova. (Por exemplo, a interpretação da história da antiga aliança como prefiguração do que aconteceu na nova; a qual, como judaísmo, se for erroneamente acolhida na doutrina da fé como peça dela, bem nos pode arrancar o suspiro: *nunc istae reliquiae nos exercent*. *Cícero.*)[^pa15]
 ^por
 
 ##### § 55
@@ -1609,7 +1609,7 @@ cite_in: "KANT, Immanuel. O Conflito das Faculdades (Alemão–Português). Trad
 
 **Português**
 
-> A *primeira* afirmação pode-se chamar o *terrorismo* moral; a *segunda*, o *eudemonismo* (que, visto o alvo do progresso numa perspectiva larga, também se chamaria *quiliasmo*); mas a *terceira*, o *abderitismo*[^35IA]: porque, como uma verdadeira estagnação no moral não é possível, uma subida em constante alternância, e recaídas igualmente frequentes e profundas (como que uma eterna oscilação), não dão mais do que se o sujeito tivesse ficado no mesmo lugar e parado.
+> A *primeira* afirmação pode-se chamar o *terrorismo* moral; a *segunda*, o *eudemonismo* (que, visto o alvo do progresso numa perspectiva larga, também se chamaria *quiliasmo*); mas a *terceira*, o *abderitismo*[^35IA]\: porque, como uma verdadeira estagnação no moral não é possível, uma subida em constante alternância, e recaídas igualmente frequentes e profundas (como que uma eterna oscilação), não dão mais do que se o sujeito tivesse ficado no mesmo lugar e parado.
 ^por
 
 #### a. Do modo terrorista de representar a história humana. · *a. Von der terroristischen Vorstellungsart der Menschengeschichte.*
