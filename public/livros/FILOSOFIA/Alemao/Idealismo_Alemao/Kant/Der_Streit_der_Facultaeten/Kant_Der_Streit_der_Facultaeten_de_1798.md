@@ -77,7 +77,11 @@ Auf Seiner Königl. Majestät allergnädigsten Specialbefehl.
 
 ab extra — Dem würdigen und hochgelahrten Unserem Professor auch lieben getreuen Kant zu Königsberg in Preußen.
 
-praesentat. d. 12. Oct. 1794. <!-- pa:pagina 18 -->Worauf meiner Seits folgende allerunterthänigste Antwort abgestattet wurde.
+praesentat. d. 12. Oct. 1794.
+
+<!-- pa:pagina 18 -->
+
+Worauf meiner Seits folgende allerunterthänigste Antwort abgestattet wurde.
 
 Allergnädigster etc. etc.
 
