@@ -1041,6 +1041,7 @@ kant-critica-da-razao-pura-pt-merege-2001
 kant-critik-der-practischen-vernunft-de-1788
 kant-critik-der-reinen-vernunft-de-1781
 kant-critik-der-urtheilskraft-de-1790
+kant-der-streit-der-facultaeten-de-1798
 kant-was-ist-aufklaerung-de-1784
 lactancio-de-mortibus-persecutorum-lat-latinlibrary-sd
 lactancio-divinae-institutiones-lat-latinlibrary-sd
