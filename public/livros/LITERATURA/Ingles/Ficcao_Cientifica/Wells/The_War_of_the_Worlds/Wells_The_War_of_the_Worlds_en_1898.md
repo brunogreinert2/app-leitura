@@ -17,8 +17,8 @@ tags:
 status: draft
 project: pedra_angular
 scope: 'Complete text of the novel as first published in book form: epigraph, dedication, Book I (chapters I to XVII) and Book II (chapters I to X). The printed table of contents, the running heads, the folios and the publisher''s advertisements at the end (PDF pages 318 to 334) are left out.'
-urn_work: urn:cts:pedraAngular:pa0064.pa001
-urn: urn:cts:pedraAngular:pa0064.pa001.pa-eng1
+urn_work: urn:cts:pedraAngular:pa0065.pa001
+urn: urn:cts:pedraAngular:pa0065.pa001.pa-eng1
 source: 'The War of the Worlds. London: William Heinemann, 1898. Robarts Library, University of Toronto, Internet Archive, https://archive.org/details/warofworlds00welluoft'
 license: public-domain
 pa_exclusive: true
