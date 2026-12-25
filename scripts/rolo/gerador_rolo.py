@@ -1626,6 +1626,7 @@ ROTULO_EN = {
     # LITERATURA: o terceiro nível é o gênero, não a escola
     "Tragedia Grega": "Greek Tragedy",
     "Epica Grega": "Greek Epic",
+    "Ficcao Cientifica": "Science Fiction",
     # ALICERCES: o terceiro nível é a esfera de quem emitiu o texto
     "Internacional": "International",
     "Iluminismo": "Enlightenment",
@@ -1643,6 +1644,7 @@ ROTULO_EN = {
     "Interlineares Hebraico": "Hebrew Interlinears",
     "Interlineares Latim": "Latin Interlinears",
     "Interlineares Frances": "French Interlinears",
+    "Interlineares Ingles": "English Interlinears",
     "Antigo Testamento Grego": "Greek Old Testament",
     "Novo Testamento Grego": "Greek New Testament",
     # NAO ENTRAM AQUI as edicoes -- Almeida 1911, Vulgata Clementina,
