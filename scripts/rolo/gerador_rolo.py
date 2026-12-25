@@ -1626,6 +1626,7 @@ ROTULO_EN = {
     # LITERATURA: o terceiro nível é o gênero, não a escola
     "Tragedia Grega": "Greek Tragedy",
     "Epica Grega": "Greek Epic",
+    "Ficcao Cientifica": "Science Fiction",
     # ALICERCES: o terceiro nível é a esfera de quem emitiu o texto
     "Internacional": "International",
     "Iluminismo": "Enlightenment",
