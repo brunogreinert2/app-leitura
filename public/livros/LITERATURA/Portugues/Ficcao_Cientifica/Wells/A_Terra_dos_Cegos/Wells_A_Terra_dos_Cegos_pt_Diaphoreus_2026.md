@@ -495,7 +495,7 @@ O clarão do poente passou, e veio a noite, e ele continuava deitado, em paz e c
 
 [^1IA]: O Parascotopetl é uma montanha inventada por Wells. O Chimborazo e o Cotopaxi, citados no começo, existem e ficam no Equador.
 
-[^2IA]: O provérbio é antigo. Erasmo de Roterdã já o recolheu em latim, em 1500, e existe em várias línguas. A tradução usa a forma corrente em português, e por isso o título é «A Terra dos Cegos», para que o conto e o provérbio digam a mesma palavra.
+[^2IA]: O provérbio é antigo. Erasmo de Roterdã já o recolheu em latim, em 1500, e existe em várias línguas. A tradução usa a forma corrente em português, e por isso o título é «A Terra dos Cegos», para que o conto e o provérbio digam a mesma palavra. No Brasil o conto também é conhecido como «O País dos Cegos», na tradução de Braulio Tavares (2014).
 
 [^3IA]: No começo do conto são quinze gerações; aqui, quatorze. A diferença é do livro e foi mantida.
 
