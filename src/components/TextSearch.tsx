@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type RefObject } from 'react'
 import type { HeadingInfo } from '../lib/markdown'
 import { useT } from './idiomaContext'
+import { BotaoDitado } from './Ditado'
 import {
   getBookIndex,
   searchSource,
@@ -259,6 +260,7 @@ export function TextSearch({
         placeholder={t('busca.dica')}
         aria-label={t('busca.rotulo')}
       />
+      <BotaoDitado aoTexto={setQuery} />
       <span className="text-search-count" aria-live="polite">
         {countLabel}
       </span>
