@@ -237,7 +237,13 @@ Os ◐ são pendentes conhecidos, cada um com o motivo no próprio caso.
   que ficam mudas sem avisar (bugs.webkit.org 321436): após 15 s sem palavra
   nenhuma, o recado aponta o microfone do teclado.
 - No Android cada fala é uma sessão (`continuous` desligado, para não repetir
-  palavras), reaberta sozinha; 30 s sem palavra nova fecham o microfone.
+  palavras), reaberta sozinha.
+- **No editor o ditado só acaba no Parar** (pedido do Διαφορεύς, 2026-12-28:
+  pensar em voz alta), ou ao salvar, sair do editor ou esconder a página. Após
+  30 s de silêncio a sessão é trocada por outra, sem desligar. Na pesquisa, uma
+  fala e fecha.
+- A tela não apaga com o leitor aberto (`useWakeLock`, no `Reader`, que segue
+  montado sob o editor): apagada, o ditado pararia.
 - Ligar o ditado cala a leitura em voz alta (`EVENTO_DITADO`).
 
 ## Documentos

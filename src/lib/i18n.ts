@@ -305,8 +305,8 @@ const PT = {
   'ditado.semIdioma': 'Este navegador não tem ditado para este idioma.',
   'ditado.semServico': 'Este navegador não oferece ditado aqui. No celular, use o microfone do teclado.',
   'ditado.useTeclado':
-    'O ditado não funcionou neste aparelho. Toque no campo e use o microfone do teclado do iPhone ou iPad.',
-  'ditado.nadaOuvido': 'Não ouvi nada. Confira se o microfone certo está ligado e toque de novo.',
+    'O ditado parece não funcionar neste aparelho. Toque no campo e use o microfone do teclado do iPhone ou iPad.',
+  'ditado.nadaOuvido': 'Não ouvi nada. Confira se o microfone certo está ligado.',
 
   // — voz —
   'voz.ouvir': 'Leitura em voz alta',
@@ -696,8 +696,8 @@ const EN: Record<Chave, string> = {
   'ditado.semIdioma': 'This browser has no dictation for this language.',
   'ditado.semServico': 'This browser does not offer dictation here. On a phone, use the keyboard’s microphone.',
   'ditado.useTeclado':
-    'Dictation did not work on this device. Tap the field and use the microphone on the iPhone or iPad keyboard.',
-  'ditado.nadaOuvido': 'I heard nothing. Check that the right microphone is on and tap again.',
+    'Dictation does not seem to work on this device. Tap the field and use the microphone on the iPhone or iPad keyboard.',
+  'ditado.nadaOuvido': 'I heard nothing. Check that the right microphone is on.',
 
   'voz.ouvir': 'Read aloud',
   'voz.parar': 'Stop reading',

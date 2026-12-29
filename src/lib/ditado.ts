@@ -49,7 +49,12 @@ export const ditadoSuportado = construtor() !== null
 export const EVENTO_DITADO = 'pa:ditado-comecou'
 
 const CHAVE_AVISO = 'ditado-aviso-visto'
-/** Sem nenhuma palavra nova por este tempo, o microfone se fecha sozinho. */
+/**
+ * Silêncio longo. Na pesquisa, fecha o microfone. No editor NÃO: quem pensa em
+ * voz alta para e pensa, e o ditado só acaba no Parar (pedido do Διαφορεύς,
+ * 2026-12-28). Lá, este tempo só troca a sessão por uma nova, porque o
+ * navegador pode ter deixado a antiga muda sem avisar.
+ */
 const SILENCIO_MAX = 30_000
 /**
  * No iOS 27 há sessões que começam e nunca mais avisam nada: nem resultado,
@@ -195,6 +200,8 @@ export function useDitado({ modo, aoTexto }: Opcoes) {
        sessão, reaberta em seguida (ver onend). */
     rec.continuous = modo === 'texto' && !ehAndroid()
     let gravados = 0
+    const abertaEm = Date.now()
+    let ouviuNesta = false
 
     rec.onstart = () => {
       setEstado('ouvindo')
@@ -205,7 +212,9 @@ export function useDitado({ modo, aoTexto }: Opcoes) {
     rec.onresult = (e) => {
       ultimoSomRef.current = Date.now()
       ouviuRef.current = true
-      if (!parandoRef.current) armar(SILENCIO_MAX, parar)
+      ouviuNesta = true
+      setAviso(null)
+      if (!parandoRef.current) armar(SILENCIO_MAX, semSinal)
       const lista = Array.from(e.results)
       if (rec.continuous) {
         while (gravados < lista.length && lista[gravados].isFinal) {
@@ -239,14 +248,14 @@ export function useDitado({ modo, aoTexto }: Opcoes) {
     }
     rec.onend = () => {
       entregarPrevia()
-      const calado = Date.now() - ultimoSomRef.current > SILENCIO_MAX
       if (parandoRef.current) return soltar()
-      if (modo === 'busca' || calado) {
+      if (modo === 'busca') {
         if (!ouviuRef.current) setAviso('ditado.nadaOuvido')
         return soltar()
       }
-      // Uma pausa encerrou a sessão, não o ditado: reabre.
-      armar(200, abrirSessao)
+      // Uma pausa encerrou a sessão, não o ditado: reabre. Sessão que morre ao
+      // nascer espera mais, para não martelar o serviço de voz.
+      armar(!ouviuNesta && Date.now() - abertaEm < 1000 ? 2000 : 200, abrirSessao)
     }
     try {
       rec.start()
@@ -258,7 +267,20 @@ export function useDitado({ modo, aoTexto }: Opcoes) {
 
   const semSinal = () => {
     if (!ouviuRef.current) setAviso(ehApple() ? 'ditado.useTeclado' : 'ditado.nadaOuvido')
-    concluirVivo.current()
+    if (modo === 'busca') return concluirVivo.current()
+    // Troca a sessão: guarda o que havia e abre outra, com o botão ainda ligado.
+    entregarPrevia()
+    const velha = recRef.current
+    if (velha) {
+      velha.onstart = velha.onresult = velha.onerror = velha.onend = null
+      try {
+        velha.abort()
+      } catch {
+        /* já tinha acabado */
+      }
+    }
+    ultimoSomRef.current = Date.now()
+    armar(300, abrirSessao)
   }
 
   const comecar = () => {

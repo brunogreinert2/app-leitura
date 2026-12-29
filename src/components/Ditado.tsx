@@ -8,25 +8,27 @@ import { IconeMicrofone } from './IconeMicrofone'
 export function RecadoDoDitado({ ditado }: { ditado: Ditado }) {
   const t = useT()
   const { estado, previa, aviso, primeiraVez, dispensarAviso } = ditado
-  if (aviso) {
-    return (
-      <div className="ditado-recado ditado-recado-erro" role="alert">
-        <span>{t(aviso)}</span>
-        <button onClick={dispensarAviso} aria-label={t('ditado.fecharAviso')}>
-          ✕
-        </button>
-      </div>
-    )
-  }
-  if (estado === 'parado') return null
-  return (
-    <div className="ditado-recado">
-      {/* Só o estado é anunciado: a prévia muda a cada palavra, e um leitor de
-          tela falando por cima entraria no microfone. */}
-      <strong role="status">{t(estado === 'pedindo' ? 'ditado.permita' : 'ditado.ouvindo')}</strong>
-      {previa && <span aria-hidden="true"> {previa}</span>}
-      {primeiraVez && <p className="ditado-privacidade">{t('ditado.privacidade')}</p>}
+  const alerta = aviso && (
+    <div className="ditado-recado ditado-recado-erro" role="alert">
+      <span>{t(aviso)}</span>
+      <button onClick={dispensarAviso} aria-label={t('ditado.fecharAviso')}>
+        ✕
+      </button>
     </div>
+  )
+  if (estado === 'parado') return alerta
+  // No editor o aviso de "não ouvi nada" convive com o microfone ligado.
+  return (
+    <>
+      {alerta}
+      <div className="ditado-recado">
+        {/* Só o estado é anunciado: a prévia muda a cada palavra, e um leitor de
+            tela falando por cima entraria no microfone. */}
+        <strong role="status">{t(estado === 'pedindo' ? 'ditado.permita' : 'ditado.ouvindo')}</strong>
+        {previa && <span aria-hidden="true"> {previa}</span>}
+        {primeiraVez && <p className="ditado-privacidade">{t('ditado.privacidade')}</p>}
+      </div>
+    </>
   )
 }
 
