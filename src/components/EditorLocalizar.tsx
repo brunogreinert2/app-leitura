@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useT } from './idiomaContext'
+import { BotaoDitado } from './Ditado'
 
 /** Um termo digitado é texto, não expressão regular: `1.` procura `1.`. */
 function escaparRegex(termo: string): string {
@@ -42,7 +43,7 @@ export function acharOcorrencias(texto: string, termo: string): Ocorrencia[] {
  * Onde o comando não existir, cai no caminho comum: melhor perder o desfazer
  * do que perder a substituição.
  */
-function escreverPreservandoDesfazer(
+export function escreverPreservandoDesfazer(
   area: HTMLTextAreaElement,
   inicio: number,
   fim: number,
@@ -334,6 +335,7 @@ export function EditorLocalizar({
           placeholder={t('editor.localizar')}
           aria-label={t('editor.localizar')}
         />
+        <BotaoDitado aoTexto={aoDigitar} />
         <span className="editor-localizar-contagem" role="status">
           {contagem}
         </span>

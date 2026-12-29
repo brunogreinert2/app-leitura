@@ -224,6 +224,22 @@ Os ◐ são pendentes conhecidos, cada um com o motivo no próprio caso.
   internet em qualquer navegador e tem vozes de grego antigo e latim, que hoje
   são puladas ou lidas com fonética emprestada. Decisão de projeto, não feita.
 
+## Ditado (a fala vira texto, 2026-12-29)
+
+- Microfone no editor (Novo texto e Editar), na pesquisa da biblioteca, na busca
+  no texto e no Localizar do editor. Motor: `src/lib/ditado.ts`; botão e recado:
+  `src/components/Ditado.tsx`. É o reconhecimento de voz do navegador, sem
+  biblioteca: **quem transcreve é o fabricante** (Google, Microsoft, Apple), em
+  geral com internet. O primeiro uso diz isso na tela; o app não vê o áudio.
+- **Fora dos dicionários de propósito:** não há reconhecimento de grego antigo
+  nem de latim.
+- Onde o navegador não oferece a API, o botão não aparece. No iPhone há sessões
+  que ficam mudas sem avisar (bugs.webkit.org 321436): após 15 s sem palavra
+  nenhuma, o recado aponta o microfone do teclado.
+- No Android cada fala é uma sessão (`continuous` desligado, para não repetir
+  palavras), reaberta sozinha; 30 s sem palavra nova fecham o microfone.
+- Ligar o ditado cala a leitura em voz alta (`EVENTO_DITADO`).
+
 ## Documentos
 
 - `docs/SPEC.md` — especificação consolidada (fonte: briefs do vault + decisões de 2026-07-02)

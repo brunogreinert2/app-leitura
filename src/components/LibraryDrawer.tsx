@@ -7,6 +7,7 @@ import { GregaMeandro } from './GregaMeandro'
 import { IconeAtualizar } from './IconeAtualizar'
 import { IconeLixeira } from './IconeLixeira'
 import { useT } from './idiomaContext'
+import { BotaoDitado } from './Ditado'
 
 interface Props {
   catalog: CatalogData | null
@@ -152,6 +153,7 @@ export function LibraryDrawer({
               ✕
             </button>
           )}
+          <BotaoDitado aoTexto={setQuery} ativo={open} />
         </div>
         <div className="lib-import">
           <button

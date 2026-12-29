@@ -1046,12 +1046,111 @@ button {
 }
 
 .editor-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   padding: 0.5rem 0.75rem;
   border-bottom: 1px solid var(--color-border);
 }
 
 .editor-toolbar .toc-action {
-  width: 100%;
+  flex: 1 1 auto;
+}
+
+/* ===== Ditado (a fala vira texto) ===== */
+
+.ditado-icone {
+  width: 1.4rem;
+  height: 1.4rem;
+  flex-shrink: 0;
+}
+
+.ditado-botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  color: var(--color-accent);
+}
+
+.toc-action.editor-ditar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/* Ligado: invertido E com outro desenho (quadrado), nunca só cor. */
+.ditado-botao.ditado-ligado,
+.toc-action.editor-ditar.ditado-ligado {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.ditado-recado {
+  padding: 0.6rem 0.75rem;
+  max-height: 35vh;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-borda-ui);
+}
+
+.ditado-recado-erro {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-left: 3px solid var(--color-error);
+}
+
+.ditado-recado-erro span {
+  flex: 1;
+}
+
+.ditado-recado-erro button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  color: var(--color-accent);
+}
+
+.ditado-privacidade {
+  margin: 0.4rem 0 0;
+  color: var(--color-muted);
+  font-size: 0.9em;
+}
+
+.ditado-balao {
+  position: fixed;
+  left: 0.75rem;
+  right: 0.75rem;
+  z-index: 90;
+  max-width: 26rem;
+  font-size: calc(var(--reading-font-size) * 0.9);
+  border: 2px solid var(--color-accent);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 4px 16px var(--shadow-color);
+}
+
+.ditado-balao .ditado-recado {
+  border-bottom: none;
+}
+
+/* No celular, com o microfone, a barra de busca não cabe numa linha: o campo
+   fica com a primeira inteira, e os botões descem. */
+@media (max-width: 34rem) {
+  .text-search:has(.ditado-botao),
+  .editor-localizar-linha:has(.ditado-botao) {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .text-search:has(.ditado-botao) input,
+  .editor-localizar-linha:has(.ditado-botao) .editor-localizar-campo {
+    flex-basis: calc(100% - 3.5rem);
+  }
 }
 
 /* A área de escrita usa as mesmas condições da leitura */

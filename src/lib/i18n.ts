@@ -265,7 +265,8 @@ const PT = {
   'editor.titulo': 'Título do texto',
   'editor.salvar': 'Salvar',
   'editor.cancelar': 'Cancelar',
-  'editor.colar': '📋 Colar da área de transferência',
+  'editor.colar': 'Colar da área de transferência',
+  'editor.colarCurto': '📋 Colar',
   'editor.dica':
     'Digite ou cole seu texto aqui. Pode ser texto simples ou markdown — títulos com #, negrito com **, tudo vira leitura bonita.',
   'editor.localizar': 'Localizar',
@@ -286,6 +287,26 @@ const PT = {
   'busca.fechar': 'Fechar busca',
   'busca.anterior': 'Ocorrência anterior',
   'busca.proxima': 'Próxima ocorrência',
+
+  // — ditado —
+  'ditado.ditar': 'Ditar',
+  'ditado.pararCurto': 'Parar',
+  'ditado.pesquisar': 'Pesquisar por voz',
+  'ditado.parar': 'Parar de ouvir',
+  'ditado.ouvindo': 'Ouvindo…',
+  'ditado.permita': 'Se o navegador perguntar, permita o microfone.',
+  'ditado.privacidade':
+    'Quem transforma a fala em texto é o seu navegador, em geral pelo serviço do fabricante (Google, Microsoft ou Apple). O Pedra Angular não recebe nem guarda o áudio.',
+  'ditado.fecharAviso': 'Fechar aviso',
+  'ditado.bloqueado':
+    'O microfone está bloqueado para este site. Libere nas permissões do navegador e toque de novo.',
+  'ditado.semMicrofone': 'Nenhum microfone encontrado neste aparelho.',
+  'ditado.semRede': 'O ditado não conseguiu falar com o serviço de voz do navegador. Confira a internet.',
+  'ditado.semIdioma': 'Este navegador não tem ditado para este idioma.',
+  'ditado.semServico': 'Este navegador não oferece ditado aqui. No celular, use o microfone do teclado.',
+  'ditado.useTeclado':
+    'O ditado não funcionou neste aparelho. Toque no campo e use o microfone do teclado do iPhone ou iPad.',
+  'ditado.nadaOuvido': 'Não ouvi nada. Confira se o microfone certo está ligado e toque de novo.',
 
   // — voz —
   'voz.ouvir': 'Leitura em voz alta',
@@ -637,7 +658,8 @@ const EN: Record<Chave, string> = {
   'editor.titulo': 'Title of the text',
   'editor.salvar': 'Save',
   'editor.cancelar': 'Cancel',
-  'editor.colar': '📋 Paste from clipboard',
+  'editor.colar': 'Paste from clipboard',
+  'editor.colarCurto': '📋 Paste',
   'editor.dica':
     'Type or paste your text here. Plain text or markdown — headings with #, bold with **, it all turns into proper reading.',
   'editor.localizar': 'Find',
@@ -657,6 +679,25 @@ const EN: Record<Chave, string> = {
   'busca.fechar': 'Close search',
   'busca.anterior': 'Previous match',
   'busca.proxima': 'Next match',
+
+  'ditado.ditar': 'Dictate',
+  'ditado.pararCurto': 'Stop',
+  'ditado.pesquisar': 'Search by voice',
+  'ditado.parar': 'Stop listening',
+  'ditado.ouvindo': 'Listening…',
+  'ditado.permita': 'If the browser asks, allow the microphone.',
+  'ditado.privacidade':
+    'Your browser turns speech into text, usually through its maker’s service (Google, Microsoft or Apple). Pedra Angular neither receives nor stores the audio.',
+  'ditado.fecharAviso': 'Close notice',
+  'ditado.bloqueado':
+    'The microphone is blocked for this site. Allow it in the browser’s permissions and tap again.',
+  'ditado.semMicrofone': 'No microphone found on this device.',
+  'ditado.semRede': 'Dictation could not reach the browser’s speech service. Check your connection.',
+  'ditado.semIdioma': 'This browser has no dictation for this language.',
+  'ditado.semServico': 'This browser does not offer dictation here. On a phone, use the keyboard’s microphone.',
+  'ditado.useTeclado':
+    'Dictation did not work on this device. Tap the field and use the microphone on the iPhone or iPad keyboard.',
+  'ditado.nadaOuvido': 'I heard nothing. Check that the right microphone is on and tap again.',
 
   'voz.ouvir': 'Read aloud',
   'voz.parar': 'Stop reading',

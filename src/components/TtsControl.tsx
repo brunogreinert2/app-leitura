@@ -7,6 +7,7 @@ import {
   type Escrita,
 } from '../motor/idioma'
 import { useT } from './idiomaContext'
+import { EVENTO_DITADO } from '../lib/ditado'
 
 /**
  * Leitura em voz alta via Web Speech API (SpeechSynthesis) — 100% do
@@ -208,6 +209,14 @@ export function TtsControl({ bodyRef, escritaPadrao }: Props) {
 
   // Livro trocou / componente saiu: silêncio
   useEffect(() => () => stop(), []) // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Microfone aberto, leitura calada: senão o ditado escreve o que o app lê.
+  useEffect(() => {
+    if (status === 'idle') return
+    const calar = () => stop()
+    window.addEventListener(EVENTO_DITADO, calar)
+    return () => window.removeEventListener(EVENTO_DITADO, calar)
+  }, [status]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const pickVoice = (): SpeechSynthesisVoice | null => {
     if (voiceURI) {

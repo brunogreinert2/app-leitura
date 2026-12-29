@@ -1,9 +1,13 @@
 import { useEffect, useImperativeHandle, useMemo, useRef, useState, type KeyboardEvent, type ReactNode, type Ref } from 'react'
+import { flushSync } from 'react-dom'
 import { useDialogoAcessivel } from '../lib/useDialogoAcessivel'
 import type { HeadingInfo } from '../lib/titulos'
 import { pedirTitulos, dispensarTitulos } from '../lib/pedirTitulos'
 import { useT } from './idiomaContext'
-import { EditorLocalizar, topoDoPonto } from './EditorLocalizar'
+import { EditorLocalizar, escreverPreservandoDesfazer, topoDoPonto } from './EditorLocalizar'
+import { ditadoSuportado, encaixar, useDitado } from '../lib/ditado'
+import { RecadoDoDitado } from './Ditado'
+import { IconeMicrofone } from './IconeMicrofone'
 import { Sidebar } from './Sidebar'
 
 export interface TextEditorHandle {
@@ -138,6 +142,10 @@ export function TextEditor({
   const [titulo, setTitulo] = useState(initialTitle)
   const [conteudo, setConteudo] = useState(initialContent)
   const areaRef = useRef<HTMLTextAreaElement>(null)
+  // O texto mais recente, mesmo antes de o React redesenhar: salvar e cancelar
+  // concluem o ditado e precisam já contar com a última frase.
+  const conteudoRef = useRef(conteudo)
+  conteudoRef.current = conteudo
   const draftTargetRef = useRef<string>('novo')
   const draftTimer = useRef<number | undefined>(undefined)
   // null = fechada; false = só localizar (Ctrl+F); true = com substituir (Ctrl+H)
@@ -203,6 +211,38 @@ export function TextEditor({
     return () => cancelAnimationFrame(frame)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [sessaoEdicao, initialTitle, initialContent, fileId])
+
+  /** A frase ditada entra onde está o cursor (ou no lugar da seleção). */
+  const inserirDitado = (dito: string) => {
+    const area = areaRef.current
+    if (!area) return
+    const { selectionStart: inicio, selectionEnd: fim, value } = area
+    const trecho = encaixar(value.slice(0, inicio), dito, value.slice(fim))
+    const escrever = (novo: string) => flushSync(() => setConteudo(novo))
+    // Com o foco no texto, entra na pilha do Ctrl+Z. Sem ele, NÃO se dá o foco:
+    // no celular isso levantaria o teclado no meio da fala.
+    if (document.activeElement === area) {
+      escreverPreservandoDesfazer(area, inicio, fim, trecho, escrever)
+    } else {
+      escrever(value.slice(0, inicio) + trecho + value.slice(fim))
+    }
+    conteudoRef.current = area.value
+    const pos = inicio + trecho.length
+    area.setSelectionRange(pos, pos)
+    const topo = topoDoPonto(area, pos)
+    if (topo < area.scrollTop || topo > area.scrollTop + area.clientHeight - 64) {
+      area.scrollTop = Math.max(0, topo - area.clientHeight / 2)
+    }
+  }
+  const ditado = useDitado({ modo: 'texto', aoTexto: inserirDitado })
+  const ditando = ditado.estado !== 'parado'
+
+  useEffect(() => {
+    if (open) return
+    ditado.soltar()
+    ditado.dispensarAviso()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [open])
 
   /**
    * Os títulos do sumário, tirados do texto em edição.
@@ -293,9 +333,9 @@ export function TextEditor({
     return () => window.clearTimeout(draftTimer.current)
   }, [open, titulo, conteudo])
 
-  const dirty = conteudo !== initialContent || titulo !== initialTitle
-
   const descartarEdicao = () => {
+    ditado.concluir()
+    const dirty = conteudoRef.current !== initialContent || titulo !== initialTitle
     if (dirty && !window.confirm(t('editor.descartar'))) return false
     window.clearTimeout(draftTimer.current)
     clearDraft()
@@ -310,13 +350,15 @@ export function TextEditor({
   if (!open) return <div><div>{children}</div></div>
 
   const save = () => {
+    ditado.concluir()
+    const texto = conteudoRef.current
     const nome =
       titulo.trim() ||
-      sugerirTitulo?.(conteudo) ||
+      sugerirTitulo?.(texto) ||
       t('editor.textoDe', { data: new Date().toLocaleDateString() })
     clearDraft()
     const area = areaRef.current
-    onSave(nome, conteudo, area ? linhaDoPonto(area.value, area.selectionStart) : 1)
+    onSave(nome, texto, area ? linhaDoPonto(area.value, area.selectionStart) : 1)
   }
 
   /** Cola a área de transferência na posição do cursor. */
@@ -452,7 +494,7 @@ export function TextEditor({
           placeholder={t('editor.titulo')}
           aria-label={t('editor.titulo')}
         />
-        <button className="editor-save" onClick={save} disabled={!conteudo.trim()}>
+        <button className="editor-save" onClick={save} disabled={!conteudo.trim() && !ditado.previa}>
           {t('editor.salvar')}
         </button>
         {/* O mesmo Ξ, no mesmo canto da barra de leitura: última coisa à direita. */}
@@ -476,10 +518,22 @@ export function TextEditor({
         onConteudo={setConteudo}
       />
       <div className="editor-toolbar">
-        <button className="toc-action" onClick={pasteFromClipboard}>
-          {t('editor.colar')}
+        <button className="toc-action" onClick={pasteFromClipboard} aria-label={t('editor.colar')}>
+          {t('editor.colarCurto')}
         </button>
+        {ditadoSuportado && (
+          <button
+            className={`toc-action editor-ditar${ditando ? ' ditado-ligado' : ''}`}
+            // O toque não tira o cursor do texto: é lá que a fala vai entrar.
+            onPointerDown={(e) => e.preventDefault()}
+            onClick={ditado.alternar}
+          >
+            <IconeMicrofone parar={ditando} />
+            {t(ditando ? 'ditado.pararCurto' : 'ditado.ditar')}
+          </button>
+        )}
       </div>
+      <RecadoDoDitado ditado={ditado} />
       <textarea
         ref={areaRef}
         className="editor-area"
